@@ -23,9 +23,9 @@ jobs:
         run: |
           pip install requests beautifulsoup4 curl_cffi
 
-      - name: Ejecutar scraper
+      - name: Ejecutar scraper unificado
         run: |
-          python digitalworld_ps5.py
+          python digitalworld/digitalworld.py
 
       - name: Guardar resultados
         run: |
