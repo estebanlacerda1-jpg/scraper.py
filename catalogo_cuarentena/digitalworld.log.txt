@@ -142,7 +142,7 @@ HTTP 200 | HTML 285151 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 36: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/36/?v=1b23f8a4c97c
-HTTP 200 | HTML 285486 bytes
+HTTP 200 | HTML 285384 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 37: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/37/?v=1b23f8a4c97c
@@ -592,6 +592,7 @@ HTTP 404: fin de paginación
 [DigitalWorld Fortnite] Página 1: https://digitalworldpsn.com/fortnite/?v=1b23f8a4c97c
 HTTP 200 | HTML 256620 bytes
 Productos detectados: 0
+DigitalWorld Fortnite: categoría vacía; 0 productos es un resultado válido
 
 ===== RESUMEN =====
 DigitalWorld PS4: 687 productos | OK
@@ -600,7 +601,6 @@ DigitalWorld Switch: 108 productos | OK
 DigitalWorld VR: 24 productos | OK
 DigitalWorld Xbox One: 43 productos | OK
 DigitalWorld Xbox Series: 67 productos | OK
-DigitalWorld Fortnite: 0 productos | ERROR
-  Motivo: Página 1 respondió 200 pero no se detectaron productos; no se toma como fin porque se espera un 404
+DigitalWorld Fortnite: 0 productos | OK
 TOTAL: 1629 productos
 JSON: catalogo_cuarentena/digitalworld.json
