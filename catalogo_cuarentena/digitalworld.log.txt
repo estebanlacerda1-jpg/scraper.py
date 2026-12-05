@@ -2,341 +2,605 @@ DIGITALWORLD - PRUEBA DE CUARENTENA
 
 ===== DigitalWorld PS4 =====
 [DigitalWorld PS4] Página 1: https://digitalworldpsn.com/es/juegos-digitales-ps4/?v=1b23f8a4c97c
-HTTP 200 | HTML 287160 bytes
+HTTP 200 | HTML 287457 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 2: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/2/?v=1b23f8a4c97c
-HTTP 200 | HTML 287687 bytes
+HTTP 200 | HTML 287984 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 3: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/3/?v=1b23f8a4c97c
-HTTP 200 | HTML 285172 bytes
+HTTP 200 | HTML 285469 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 4: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/4/?v=1b23f8a4c97c
-HTTP 200 | HTML 284687 bytes
+HTTP 200 | HTML 284984 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 5: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/5/?v=1b23f8a4c97c
-HTTP 200 | HTML 286883 bytes
+HTTP 200 | HTML 287180 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 6: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/6/?v=1b23f8a4c97c
-HTTP 200 | HTML 285326 bytes
+HTTP 200 | HTML 285623 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 7: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/7/?v=1b23f8a4c97c
-HTTP 200 | HTML 283605 bytes
+HTTP 200 | HTML 283902 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 8: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/8/?v=1b23f8a4c97c
-HTTP 200 | HTML 284523 bytes
+HTTP 200 | HTML 284820 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 9: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/9/?v=1b23f8a4c97c
-HTTP 200 | HTML 283832 bytes
+HTTP 200 | HTML 284129 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 10: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/10/?v=1b23f8a4c97c
-HTTP 200 | HTML 285203 bytes
+HTTP 200 | HTML 285500 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 11: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/11/?v=1b23f8a4c97c
-HTTP 200 | HTML 285210 bytes
+HTTP 200 | HTML 285507 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 12: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/12/?v=1b23f8a4c97c
-HTTP 200 | HTML 285843 bytes
+HTTP 200 | HTML 286140 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 13: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/13/?v=1b23f8a4c97c
-HTTP 200 | HTML 286754 bytes
+HTTP 200 | HTML 287051 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 14: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/14/?v=1b23f8a4c97c
-HTTP 200 | HTML 284045 bytes
+HTTP 200 | HTML 284342 bytes
 Productos detectados: 11
 Productos nuevos: 11
 [DigitalWorld PS4] Página 15: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/15/?v=1b23f8a4c97c
-HTTP 200 | HTML 285237 bytes
+HTTP 200 | HTML 285534 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 16: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/16/?v=1b23f8a4c97c
-HTTP 200 | HTML 283468 bytes
+HTTP 200 | HTML 283765 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 17: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/17/?v=1b23f8a4c97c
-HTTP 200 | HTML 285701 bytes
+HTTP 200 | HTML 285998 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 18: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/18/?v=1b23f8a4c97c
-HTTP 200 | HTML 285034 bytes
+HTTP 200 | HTML 285331 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 19: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/19/?v=1b23f8a4c97c
-HTTP 200 | HTML 285328 bytes
+HTTP 200 | HTML 285625 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 20: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/20/?v=1b23f8a4c97c
-HTTP 200 | HTML 285584 bytes
+HTTP 200 | HTML 285881 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 21: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/21/?v=1b23f8a4c97c
-HTTP 200 | HTML 284953 bytes
+HTTP 200 | HTML 285250 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 22: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/22/?v=1b23f8a4c97c
-HTTP 200 | HTML 285593 bytes
+HTTP 200 | HTML 285890 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 23: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/23/?v=1b23f8a4c97c
-HTTP 200 | HTML 285982 bytes
+HTTP 200 | HTML 286279 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 24: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/24/?v=1b23f8a4c97c
-HTTP 200 | HTML 286100 bytes
+HTTP 200 | HTML 286397 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 25: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/25/?v=1b23f8a4c97c
-HTTP 200 | HTML 285820 bytes
+HTTP 200 | HTML 286117 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 26: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/26/?v=1b23f8a4c97c
-HTTP 200 | HTML 284783 bytes
+HTTP 200 | HTML 285080 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 27: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/27/?v=1b23f8a4c97c
-HTTP 200 | HTML 285693 bytes
+HTTP 200 | HTML 285990 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 28: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/28/?v=1b23f8a4c97c
-HTTP 200 | HTML 286860 bytes
+HTTP 200 | HTML 287157 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 29: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/29/?v=1b23f8a4c97c
-HTTP 200 | HTML 284827 bytes
+HTTP 200 | HTML 285124 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS4] Página 30: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/30/?v=1b23f8a4c97c
-HTTP 200 | HTML 285513 bytes
+HTTP 200 | HTML 285810 bytes
 Productos detectados: 12
 Productos nuevos: 12
-Se alcanzó el límite de seguridad (30 páginas)
+[DigitalWorld PS4] Página 31: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/31/?v=1b23f8a4c97c
+HTTP 200 | HTML 285623 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 32: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/32/?v=1b23f8a4c97c
+HTTP 200 | HTML 283508 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 33: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/33/?v=1b23f8a4c97c
+HTTP 200 | HTML 285488 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 34: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/34/?v=1b23f8a4c97c
+HTTP 200 | HTML 286060 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 35: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/35/?v=1b23f8a4c97c
+HTTP 200 | HTML 285151 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 36: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/36/?v=1b23f8a4c97c
+HTTP 200 | HTML 285486 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 37: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/37/?v=1b23f8a4c97c
+HTTP 200 | HTML 285969 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 38: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/38/?v=1b23f8a4c97c
+HTTP 200 | HTML 286194 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 39: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/39/?v=1b23f8a4c97c
+HTTP 200 | HTML 286906 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 40: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/40/?v=1b23f8a4c97c
+HTTP 200 | HTML 286780 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 41: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/41/?v=1b23f8a4c97c
+HTTP 200 | HTML 284980 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 42: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/42/?v=1b23f8a4c97c
+HTTP 200 | HTML 287150 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 43: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/43/?v=1b23f8a4c97c
+HTTP 200 | HTML 284027 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 44: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/44/?v=1b23f8a4c97c
+HTTP 200 | HTML 286636 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 45: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/45/?v=1b23f8a4c97c
+HTTP 200 | HTML 285149 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 46: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/46/?v=1b23f8a4c97c
+HTTP 200 | HTML 286292 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 47: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/47/?v=1b23f8a4c97c
+HTTP 200 | HTML 285775 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 48: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/48/?v=1b23f8a4c97c
+HTTP 200 | HTML 285794 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 49: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/49/?v=1b23f8a4c97c
+HTTP 200 | HTML 285470 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 50: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/50/?v=1b23f8a4c97c
+HTTP 200 | HTML 285244 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 51: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/51/?v=1b23f8a4c97c
+HTTP 200 | HTML 286231 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 52: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/52/?v=1b23f8a4c97c
+HTTP 200 | HTML 285201 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 53: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/53/?v=1b23f8a4c97c
+HTTP 200 | HTML 284027 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 54: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/54/?v=1b23f8a4c97c
+HTTP 200 | HTML 284848 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 55: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/55/?v=1b23f8a4c97c
+HTTP 200 | HTML 283750 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 56: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/56/?v=1b23f8a4c97c
+HTTP 200 | HTML 283998 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 57: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/57/?v=1b23f8a4c97c
+HTTP 200 | HTML 284586 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS4] Página 58: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/58/?v=1b23f8a4c97c
+HTTP 200 | HTML 259843 bytes
+Productos detectados: 4
+Productos nuevos: 4
+[DigitalWorld PS4] Página 59: https://digitalworldpsn.com/es/juegos-digitales-ps4/page/59/?v=1b23f8a4c97c
+curl_cffi HTTP 404; probando requests
+HTTP 404 | HTML 201718 bytes
+HTTP 404: fin de paginación
 
 ===== DigitalWorld PS5 =====
 [DigitalWorld PS5] Página 1: https://digitalworldpsn.com/es/juegos-digitales-ps5/?v=1b23f8a4c97c
-HTTP 200 | HTML 276957 bytes
+HTTP 200 | HTML 277254 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 2: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/2/?v=1b23f8a4c97c
-HTTP 200 | HTML 275701 bytes
+HTTP 200 | HTML 275998 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 3: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/3/?v=1b23f8a4c97c
-HTTP 200 | HTML 280012 bytes
+HTTP 200 | HTML 280309 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 4: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/4/?v=1b23f8a4c97c
-HTTP 200 | HTML 276067 bytes
+HTTP 200 | HTML 276364 bytes
 Productos detectados: 11
 Productos nuevos: 11
 [DigitalWorld PS5] Página 5: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/5/?v=1b23f8a4c97c
-HTTP 200 | HTML 277082 bytes
+HTTP 200 | HTML 277379 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 6: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/6/?v=1b23f8a4c97c
-HTTP 200 | HTML 279034 bytes
+HTTP 200 | HTML 279331 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 7: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/7/?v=1b23f8a4c97c
-HTTP 200 | HTML 278017 bytes
+HTTP 200 | HTML 278314 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 8: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/8/?v=1b23f8a4c97c
-HTTP 200 | HTML 276524 bytes
+HTTP 200 | HTML 276821 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 9: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/9/?v=1b23f8a4c97c
-HTTP 200 | HTML 277078 bytes
+HTTP 200 | HTML 277407 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 10: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/10/?v=1b23f8a4c97c
-HTTP 200 | HTML 277675 bytes
+HTTP 200 | HTML 277972 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 11: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/11/?v=1b23f8a4c97c
-HTTP 200 | HTML 278227 bytes
+HTTP 200 | HTML 278524 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 12: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/12/?v=1b23f8a4c97c
-HTTP 200 | HTML 278786 bytes
+HTTP 200 | HTML 279083 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 13: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/13/?v=1b23f8a4c97c
-HTTP 200 | HTML 279206 bytes
+HTTP 200 | HTML 279503 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 14: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/14/?v=1b23f8a4c97c
-HTTP 200 | HTML 278953 bytes
+HTTP 200 | HTML 279250 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 15: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/15/?v=1b23f8a4c97c
-HTTP 200 | HTML 278284 bytes
+HTTP 200 | HTML 278581 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 16: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/16/?v=1b23f8a4c97c
-HTTP 200 | HTML 277765 bytes
+HTTP 200 | HTML 278062 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 17: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/17/?v=1b23f8a4c97c
-HTTP 200 | HTML 278677 bytes
+HTTP 200 | HTML 278974 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 18: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/18/?v=1b23f8a4c97c
-HTTP 200 | HTML 278070 bytes
+HTTP 200 | HTML 278367 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 19: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/19/?v=1b23f8a4c97c
-HTTP 200 | HTML 277728 bytes
+HTTP 200 | HTML 278025 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 20: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/20/?v=1b23f8a4c97c
-HTTP 200 | HTML 278483 bytes
+HTTP 200 | HTML 278780 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 21: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/21/?v=1b23f8a4c97c
-HTTP 200 | HTML 277895 bytes
+HTTP 200 | HTML 278192 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 22: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/22/?v=1b23f8a4c97c
-HTTP 200 | HTML 277741 bytes
+HTTP 200 | HTML 278038 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 23: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/23/?v=1b23f8a4c97c
-HTTP 200 | HTML 277727 bytes
+HTTP 200 | HTML 278024 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 24: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/24/?v=1b23f8a4c97c
-HTTP 200 | HTML 278257 bytes
+HTTP 200 | HTML 278554 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 25: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/25/?v=1b23f8a4c97c
-HTTP 200 | HTML 279704 bytes
+HTTP 200 | HTML 280001 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 26: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/26/?v=1b23f8a4c97c
-HTTP 200 | HTML 278312 bytes
+HTTP 200 | HTML 278609 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 27: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/27/?v=1b23f8a4c97c
-HTTP 200 | HTML 278383 bytes
+HTTP 200 | HTML 278680 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 28: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/28/?v=1b23f8a4c97c
-HTTP 200 | HTML 278531 bytes
+HTTP 200 | HTML 278828 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 29: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/29/?v=1b23f8a4c97c
-HTTP 200 | HTML 279355 bytes
+HTTP 200 | HTML 279652 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld PS5] Página 30: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/30/?v=1b23f8a4c97c
-HTTP 200 | HTML 276195 bytes
+HTTP 200 | HTML 276492 bytes
 Productos detectados: 12
 Productos nuevos: 12
-Se alcanzó el límite de seguridad (30 páginas)
+[DigitalWorld PS5] Página 31: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/31/?v=1b23f8a4c97c
+HTTP 200 | HTML 278039 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 32: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/32/?v=1b23f8a4c97c
+HTTP 200 | HTML 279334 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 33: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/33/?v=1b23f8a4c97c
+HTTP 200 | HTML 278020 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 34: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/34/?v=1b23f8a4c97c
+HTTP 200 | HTML 277118 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 35: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/35/?v=1b23f8a4c97c
+HTTP 200 | HTML 277525 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 36: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/36/?v=1b23f8a4c97c
+HTTP 200 | HTML 277894 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 37: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/37/?v=1b23f8a4c97c
+HTTP 200 | HTML 277576 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 38: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/38/?v=1b23f8a4c97c
+HTTP 200 | HTML 277569 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 39: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/39/?v=1b23f8a4c97c
+HTTP 200 | HTML 278643 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 40: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/40/?v=1b23f8a4c97c
+HTTP 200 | HTML 277414 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 41: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/41/?v=1b23f8a4c97c
+HTTP 200 | HTML 279913 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 42: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/42/?v=1b23f8a4c97c
+HTTP 200 | HTML 277108 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 43: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/43/?v=1b23f8a4c97c
+HTTP 200 | HTML 276596 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 44: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/44/?v=1b23f8a4c97c
+HTTP 200 | HTML 276403 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 45: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/45/?v=1b23f8a4c97c
+HTTP 200 | HTML 278736 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 46: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/46/?v=1b23f8a4c97c
+HTTP 200 | HTML 277087 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 47: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/47/?v=1b23f8a4c97c
+HTTP 200 | HTML 277471 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 48: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/48/?v=1b23f8a4c97c
+HTTP 200 | HTML 278321 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 49: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/49/?v=1b23f8a4c97c
+HTTP 200 | HTML 278286 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 50: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/50/?v=1b23f8a4c97c
+HTTP 200 | HTML 278496 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 51: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/51/?v=1b23f8a4c97c
+HTTP 200 | HTML 278475 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 52: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/52/?v=1b23f8a4c97c
+HTTP 200 | HTML 277375 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 53: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/53/?v=1b23f8a4c97c
+HTTP 200 | HTML 277651 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 54: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/54/?v=1b23f8a4c97c
+HTTP 200 | HTML 277259 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 55: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/55/?v=1b23f8a4c97c
+HTTP 200 | HTML 277640 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 56: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/56/?v=1b23f8a4c97c
+HTTP 200 | HTML 276684 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 57: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/57/?v=1b23f8a4c97c
+HTTP 200 | HTML 277811 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 58: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/58/?v=1b23f8a4c97c
+HTTP 200 | HTML 278430 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld PS5] Página 59: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/59/?v=1b23f8a4c97c
+HTTP 200 | HTML 256173 bytes
+Productos detectados: 5
+Productos nuevos: 5
+[DigitalWorld PS5] Página 60: https://digitalworldpsn.com/es/juegos-digitales-ps5/page/60/?v=1b23f8a4c97c
+curl_cffi HTTP 404; probando requests
+HTTP 404 | HTML 201718 bytes
+HTTP 404: fin de paginación
 
 ===== DigitalWorld Switch =====
 [DigitalWorld Switch] Página 1: https://digitalworldpsn.com/es/juegos-digitales-switch/?v=1b23f8a4c97c
-HTTP 200 | HTML 277764 bytes
+HTTP 200 | HTML 278061 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld Switch] Página 2: https://digitalworldpsn.com/es/juegos-digitales-switch/page/2/?v=1b23f8a4c97c
-HTTP 200 | HTML 279105 bytes
+HTTP 200 | HTML 279402 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld Switch] Página 3: https://digitalworldpsn.com/es/juegos-digitales-switch/page/3/?v=1b23f8a4c97c
-HTTP 200 | HTML 278086 bytes
+HTTP 200 | HTML 278383 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld Switch] Página 4: https://digitalworldpsn.com/es/juegos-digitales-switch/page/4/?v=1b23f8a4c97c
-HTTP 200 | HTML 278245 bytes
+HTTP 200 | HTML 278542 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld Switch] Página 5: https://digitalworldpsn.com/es/juegos-digitales-switch/page/5/?v=1b23f8a4c97c
-HTTP 200 | HTML 277451 bytes
+HTTP 200 | HTML 277750 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld Switch] Página 6: https://digitalworldpsn.com/es/juegos-digitales-switch/page/6/?v=1b23f8a4c97c
-HTTP 200 | HTML 277144 bytes
+HTTP 200 | HTML 277441 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld Switch] Página 7: https://digitalworldpsn.com/es/juegos-digitales-switch/page/7/?v=1b23f8a4c97c
-HTTP 200 | HTML 278359 bytes
+HTTP 200 | HTML 278656 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld Switch] Página 8: https://digitalworldpsn.com/es/juegos-digitales-switch/page/8/?v=1b23f8a4c97c
-HTTP 200 | HTML 277994 bytes
+HTTP 200 | HTML 278291 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld Switch] Página 9: https://digitalworldpsn.com/es/juegos-digitales-switch/page/9/?v=1b23f8a4c97c
-HTTP 200 | HTML 277295 bytes
+HTTP 200 | HTML 277591 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld Switch] Página 10: https://digitalworldpsn.com/es/juegos-digitales-switch/page/10/?v=1b23f8a4c97c
 curl_cffi HTTP 404; probando requests
-HTTP 404 | HTML 201424 bytes
+HTTP 404 | HTML 201721 bytes
 HTTP 404: fin de paginación
 
 ===== DigitalWorld VR =====
 [DigitalWorld VR] Página 1: https://digitalworldpsn.com/es/juegos-ps-vr-vr2/?v=1b23f8a4c97c
-HTTP 200 | HTML 272643 bytes
+HTTP 200 | HTML 272940 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld VR] Página 2: https://digitalworldpsn.com/es/juegos-ps-vr-vr2/page/2/?v=1b23f8a4c97c
-HTTP 200 | HTML 272694 bytes
+HTTP 200 | HTML 272991 bytes
 Productos detectados: 12
 Productos nuevos: 12
 [DigitalWorld VR] Página 3: https://digitalworldpsn.com/es/juegos-ps-vr-vr2/page/3/?v=1b23f8a4c97c
 curl_cffi HTTP 404; probando requests
-HTTP 404 | HTML 201416 bytes
+HTTP 404 | HTML 201713 bytes
 HTTP 404: fin de paginación
 
-===== DigitalWorld Xbox =====
-[DigitalWorld Xbox] Página 1: https://digitalworldpsn.com/es/juegos-digitales-xbox/?v=1b23f8a4c97c
-HTTP 200 | HTML 284021 bytes
+===== DigitalWorld Xbox One =====
+[DigitalWorld Xbox One] Página 1: https://digitalworldpsn.com/es/juegos-digitales-xbox-one/?v=1b23f8a4c97c
+HTTP 200 | HTML 280518 bytes
 Productos detectados: 12
 Productos nuevos: 12
-[DigitalWorld Xbox] Página 2: https://digitalworldpsn.com/es/juegos-digitales-xbox/page/2/?v=1b23f8a4c97c
-HTTP 200 | HTML 282504 bytes
+[DigitalWorld Xbox One] Página 2: https://digitalworldpsn.com/es/juegos-digitales-xbox-one/page/2/?v=1b23f8a4c97c
+HTTP 200 | HTML 279182 bytes
 Productos detectados: 12
 Productos nuevos: 12
-[DigitalWorld Xbox] Página 3: https://digitalworldpsn.com/es/juegos-digitales-xbox/page/3/?v=1b23f8a4c97c
-HTTP 200 | HTML 280369 bytes
+[DigitalWorld Xbox One] Página 3: https://digitalworldpsn.com/es/juegos-digitales-xbox-one/page/3/?v=1b23f8a4c97c
+HTTP 200 | HTML 278151 bytes
 Productos detectados: 12
 Productos nuevos: 12
-[DigitalWorld Xbox] Página 4: https://digitalworldpsn.com/es/juegos-digitales-xbox/page/4/?v=1b23f8a4c97c
-HTTP 200 | HTML 280487 bytes
-Productos detectados: 12
-Productos nuevos: 12
-[DigitalWorld Xbox] Página 5: https://digitalworldpsn.com/es/juegos-digitales-xbox/page/5/?v=1b23f8a4c97c
-HTTP 200 | HTML 279627 bytes
-Productos detectados: 12
-Productos nuevos: 12
-[DigitalWorld Xbox] Página 6: https://digitalworldpsn.com/es/juegos-digitales-xbox/page/6/?v=1b23f8a4c97c
-HTTP 200 | HTML 248885 bytes
-Productos detectados: 2
-Productos nuevos: 2
-[DigitalWorld Xbox] Página 7: https://digitalworldpsn.com/es/juegos-digitales-xbox/page/7/?v=1b23f8a4c97c
+[DigitalWorld Xbox One] Página 4: https://digitalworldpsn.com/es/juegos-digitales-xbox-one/page/4/?v=1b23f8a4c97c
+HTTP 200 | HTML 262024 bytes
+Productos detectados: 7
+Productos nuevos: 7
+[DigitalWorld Xbox One] Página 5: https://digitalworldpsn.com/es/juegos-digitales-xbox-one/page/5/?v=1b23f8a4c97c
 curl_cffi HTTP 404; probando requests
-HTTP 404 | HTML 201421 bytes
+HTTP 404 | HTML 201722 bytes
 HTTP 404: fin de paginación
+
+===== DigitalWorld Xbox Series =====
+[DigitalWorld Xbox Series] Página 1: https://digitalworldpsn.com/es/juegos-digitales-xbox-series/?v=1b23f8a4c97c
+HTTP 200 | HTML 282289 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld Xbox Series] Página 2: https://digitalworldpsn.com/es/juegos-digitales-xbox-series/page/2/?v=1b23f8a4c97c
+HTTP 200 | HTML 280561 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld Xbox Series] Página 3: https://digitalworldpsn.com/es/juegos-digitales-xbox-series/page/3/?v=1b23f8a4c97c
+HTTP 200 | HTML 279174 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld Xbox Series] Página 4: https://digitalworldpsn.com/es/juegos-digitales-xbox-series/page/4/?v=1b23f8a4c97c
+HTTP 200 | HTML 278838 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld Xbox Series] Página 5: https://digitalworldpsn.com/es/juegos-digitales-xbox-series/page/5/?v=1b23f8a4c97c
+HTTP 200 | HTML 278655 bytes
+Productos detectados: 12
+Productos nuevos: 12
+[DigitalWorld Xbox Series] Página 6: https://digitalworldpsn.com/es/juegos-digitales-xbox-series/page/6/?v=1b23f8a4c97c
+HTTP 200 | HTML 262438 bytes
+Productos detectados: 7
+Productos nuevos: 7
+[DigitalWorld Xbox Series] Página 7: https://digitalworldpsn.com/es/juegos-digitales-xbox-series/page/7/?v=1b23f8a4c97c
+curl_cffi HTTP 404; probando requests
+HTTP 404 | HTML 201725 bytes
+HTTP 404: fin de paginación
+
+===== DigitalWorld Fortnite =====
+[DigitalWorld Fortnite] Página 1: https://digitalworldpsn.com/fortnite/?v=1b23f8a4c97c
+HTTP 200 | HTML 256620 bytes
+Productos detectados: 0
 
 ===== RESUMEN =====
-DigitalWorld PS4: 359 productos | OK
-DigitalWorld PS5: 359 productos | OK
+DigitalWorld PS4: 687 productos | OK
+DigitalWorld PS5: 700 productos | OK
 DigitalWorld Switch: 108 productos | OK
 DigitalWorld VR: 24 productos | OK
-DigitalWorld Xbox: 62 productos | OK
-TOTAL: 912 productos
+DigitalWorld Xbox One: 43 productos | OK
+DigitalWorld Xbox Series: 67 productos | OK
+DigitalWorld Fortnite: 0 productos | ERROR
+  Motivo: Página 1 respondió 200 pero no se detectaron productos; no se toma como fin porque se espera un 404
+TOTAL: 1629 productos
 JSON: catalogo_cuarentena/digitalworld.json
