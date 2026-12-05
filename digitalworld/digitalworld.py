@@ -119,9 +119,11 @@ def detectar_moneda(texto, moneda_por_defecto=MONEDA_POR_DEFECTO):
         return "USD"
     if any(m in valor for m in ("UYU", "UY$", "U$")):
         return "UYU"
-    if "$" in valor:
+    # El símbolo "$" es ambiguo y solo se acepta por la configuración
+    # explícita del proveedor. Cualquier otro formato queda sin clasificar.
+    if "$" in valor and moneda_por_defecto in TASAS_A_UYU:
         return moneda_por_defecto
-    return moneda_por_defecto
+    return "DESCONOCIDA"
 
 
 def convertir_a_uyu(precio, moneda):
@@ -253,6 +255,18 @@ def scrapear_categoria(categoria, base_url, logger=print, session=None):
         productos_pagina = extraer_productos(html, categoria, url)
         _log(f"Productos detectados: {len(productos_pagina)}", logger)
 
+        monedas_desconocidas = [
+            p for p in productos_pagina if p.get("moneda") == "DESCONOCIDA"
+        ]
+        for producto in monedas_desconocidas:
+            _log(
+                "MONEDA DESCONOCIDA: "
+                f"{producto['nombre']} | precio original: "
+                f"{producto['precio_original']} | categoría: {categoria} | "
+                f"página: {pagina}. Se conserva el producto sin convertir.",
+                logger,
+            )
+
         if not productos_pagina:
             if pagina == 1 and categoria in CATEGORIAS_VACIAS_VALIDAS:
                 _log(
@@ -339,7 +353,9 @@ def main():
             )
             if datos["error"]:
                 logger(f"  Motivo: {datos['error']}")
+        desconocidas = [p for p in productos if p.get("moneda") == "DESCONOCIDA"]
         logger(f"TOTAL: {len(productos)} productos")
+        logger(f"PRODUCTOS CON MONEDA DESCONOCIDA: {len(desconocidas)}")
         logger(f"JSON: {json_path}")
 
 
