@@ -1,10 +1,6 @@
 name: ZonaDigital - Cuarentena
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - "zonadigital/zonadigital.py"
-      - ".github/workflows/zonadigital.yml"
 permissions:
   contents: read
 jobs:
