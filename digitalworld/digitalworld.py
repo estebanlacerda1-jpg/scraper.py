@@ -31,6 +31,17 @@ CATEGORIAS = {
 }
 PARAM = "?v=1b23f8a4c97c"
 PAUSA_SEGUNDOS = 1
+
+# DigitalWorld Uruguay muestra los importes con "$" sin código ISO.
+# El usuario confirmó que ese símbolo corresponde a UYU en este proveedor.
+MONEDA_POR_DEFECTO = "UYU"
+TASAS_A_UYU = {
+    "UYU": 1.0,
+    "USD": 40.0,
+    "ARS": 0.035,
+}
+CATEGORIAS_VACIAS_VALIDAS = {"DigitalWorld Fortnite"}
+
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -93,6 +104,32 @@ def extraer_precio_real(card):
             if texto:
                 return texto
     return None
+
+
+def detectar_moneda(texto, moneda_por_defecto=MONEDA_POR_DEFECTO):
+    """
+    Detecta códigos/símbolos explícitos. "$" solo es ambiguo:
+    en DigitalWorld se interpreta según MONEDA_POR_DEFECTO (UYU).
+    Para otro proveedor se debe configurar su moneda por defecto.
+    """
+    valor = str(texto or "").upper().replace(" ", "")
+    if any(m in valor for m in ("ARS", "AR$", "ARG$")):
+        return "ARS"
+    if any(m in valor for m in ("USD", "US$", "U$S")):
+        return "USD"
+    if any(m in valor for m in ("UYU", "UY$", "U$")):
+        return "UYU"
+    if "$" in valor:
+        return moneda_por_defecto
+    return moneda_por_defecto
+
+
+def convertir_a_uyu(precio, moneda):
+    """Convierte únicamente monedas con tipo de cambio configurado."""
+    tasa = TASAS_A_UYU.get(moneda)
+    if precio is None or tasa is None:
+        return None
+    return round(precio * tasa, 2)
 
 
 def limpiar_numero(texto):
@@ -166,12 +203,15 @@ def extraer_productos(html, categoria, url_pagina):
             if imagen:
                 imagen = urljoin(url_pagina, imagen)
 
+            moneda = detectar_moneda(precio_original)
+            precio_uyu = convertir_a_uyu(precio, moneda)
+
             productos.append({
                 "nombre": nombre,
                 "precio_original": precio_original,
                 "precio": precio,
-                "moneda": "UYU",
-                "precio_uyu": round(precio, 2),
+                "moneda": moneda,
+                "precio_uyu": precio_uyu,
                 "link": link,
                 "imagen": imagen,
                 "categoria": categoria,
@@ -214,6 +254,12 @@ def scrapear_categoria(categoria, base_url, logger=print, session=None):
         _log(f"Productos detectados: {len(productos_pagina)}", logger)
 
         if not productos_pagina:
+            if pagina == 1 and categoria in CATEGORIAS_VACIAS_VALIDAS:
+                _log(
+                    f"{categoria}: categoría vacía; 0 productos es un resultado válido",
+                    logger,
+                )
+                return productos_categoria, True, ""
             return productos_categoria, False, (
                 f"Página {pagina} respondió 200 pero no se detectaron productos; "
                 "no se toma como fin porque se espera un 404"
@@ -245,7 +291,8 @@ def scrapear_categoria(categoria, base_url, logger=print, session=None):
 def scrapear_todo(logger=print, session=None):
     """
     Interfaz para el catálogo central.
-    Devuelve (productos, reporte), sin escribir archivos ni convertir monedas.
+    Devuelve (productos, reporte), sin escribir archivos; conserva precio original
+    y moneda detectada, y calcula precio_uyu con las tasas configuradas.
     """
     todos = []
     reporte = {}
