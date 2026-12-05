@@ -1,12 +1,16 @@
 import re
 import sys
 import time
+import json
+from pathlib import Path
 from urllib.parse import urljoin, urlparse, urlunparse, parse_qsl, urlencode
 
 import requests
 from bs4 import BeautifulSoup
 
 BASE_URL = "https://zonadigitalmd.com"
+RESULTADOS_DIR = Path(__file__).resolve().parent / "resultados"
+RESULTADOS_DIR.mkdir(parents=True, exist_ok=True)
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 "
@@ -271,7 +275,10 @@ def main():
         for categoria, error in errores:
             print(f"- {categoria}: {error}")
 
-    print("\nPrueba terminada. No se generaron archivos.")
+    json_path = RESULTADOS_DIR / "zonadigital.json"
+    json_path.write_text(json.dumps(list(catalogo_global.values()), ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"JSON guardado: {json_path}")
+    print("\nPrueba terminada.")
 
     # Una ejecución sin productos no debe aparecer como exitosa en Actions.
     if not catalogo_global:
@@ -279,5 +286,26 @@ def main():
         sys.exit(1)
 
 
+class Tee:
+    def __init__(self, *streams):
+        self.streams = streams
+
+    def write(self, data):
+        for stream in self.streams:
+            stream.write(data)
+            stream.flush()
+
+    def flush(self):
+        for stream in self.streams:
+            stream.flush()
+
+
 if __name__ == "__main__":
-    main()
+    log_path = RESULTADOS_DIR / "zonadigital.log.txt"
+    with log_path.open("w", encoding="utf-8") as log_file:
+        original_stdout = sys.stdout
+        sys.stdout = Tee(original_stdout, log_file)
+        try:
+            main()
+        finally:
+            sys.stdout = original_stdout
