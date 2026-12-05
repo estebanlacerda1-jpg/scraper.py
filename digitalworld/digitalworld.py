@@ -25,10 +25,11 @@ CATEGORIAS = {
     "DigitalWorld PS5": "https://digitalworldpsn.com/es/juegos-digitales-ps5/",
     "DigitalWorld Switch": "https://digitalworldpsn.com/es/juegos-digitales-switch/",
     "DigitalWorld VR": "https://digitalworldpsn.com/es/juegos-ps-vr-vr2/",
-    "DigitalWorld Xbox": "https://digitalworldpsn.com/es/juegos-digitales-xbox/",
+    "DigitalWorld Xbox One": "https://digitalworldpsn.com/es/juegos-digitales-xbox-one/",
+    "DigitalWorld Xbox Series": "https://digitalworldpsn.com/es/juegos-digitales-xbox-series/",
+    "DigitalWorld Fortnite": "https://digitalworldpsn.com/fortnite/",
 }
 PARAM = "?v=1b23f8a4c97c"
-MAX_PAGINAS = 30
 PAUSA_SEGUNDOS = 1
 HEADERS = {
     "User-Agent": (
@@ -188,7 +189,8 @@ def scrapear_categoria(categoria, base_url, logger=print, session=None):
     productos_categoria = []
     vistos = set()
 
-    for pagina in range(1, MAX_PAGINAS + 1):
+    pagina = 1
+    while True:
         if pagina == 1:
             url = base_url.rstrip("/") + "/" + PARAM
         else:
@@ -198,13 +200,13 @@ def scrapear_categoria(categoria, base_url, logger=print, session=None):
         html, status = obtener_html(url, logger=logger, session=session)
         _log(f"HTTP {status} | HTML {len(html)} bytes", logger)
 
-        if pagina == 1 and status != 200:
-            return productos_categoria, False, (
-                f"Página inicial con HTTP {status}"
-            )
-        if pagina > 1 and status in (403, 404):
-            _log(f"HTTP {status}: fin de paginación", logger)
+        # El 404 es la señal normal de fin de paginación.
+        if pagina > 1 and status == 404:
+            _log("HTTP 404: fin de paginación", logger)
             break
+
+        # Un 403 u otro error no significa que el catálogo haya terminado:
+        # se marca la categoría como incompleta para no ocultar páginas faltantes.
         if status != 200:
             return productos_categoria, False, f"HTTP {status} en página {pagina}"
 
@@ -212,12 +214,10 @@ def scrapear_categoria(categoria, base_url, logger=print, session=None):
         _log(f"Productos detectados: {len(productos_pagina)}", logger)
 
         if not productos_pagina:
-            if pagina == 1:
-                return productos_categoria, False, (
-                    "La página inicial respondió 200 pero no se detectaron productos"
-                )
-            _log("Página sin productos: fin de paginación", logger)
-            break
+            return productos_categoria, False, (
+                f"Página {pagina} respondió 200 pero no se detectaron productos; "
+                "no se toma como fin porque se espera un 404"
+            )
 
         nuevos = 0
         for producto in productos_pagina:
@@ -231,13 +231,13 @@ def scrapear_categoria(categoria, base_url, logger=print, session=None):
 
         _log(f"Productos nuevos: {nuevos}", logger)
         if nuevos == 0:
-            _log("La página repite productos: fin de paginación", logger)
-            break
+            return productos_categoria, False, (
+                f"La página {pagina} repitió todos los productos; "
+                "se detiene para evitar un bucle y se marca como incompleta"
+            )
 
-        if pagina < MAX_PAGINAS:
-            time.sleep(PAUSA_SEGUNDOS)
-    else:
-        _log(f"Se alcanzó el límite de seguridad ({MAX_PAGINAS} páginas)", logger)
+        pagina += 1
+        time.sleep(PAUSA_SEGUNDOS)
 
     return productos_categoria, True, ""
 
