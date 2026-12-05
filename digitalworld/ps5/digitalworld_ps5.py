@@ -22,7 +22,7 @@ CATEGORIAS = {
 
 PARAM = "?v=1b23f8a4c97c"
 
-OUTPUT_DIR = Path("catalogo_cuarentena")
+OUTPUT_DIR = Path(__file__).resolve().parent
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 JSON_PATH = OUTPUT_DIR / "digitalworld.json"

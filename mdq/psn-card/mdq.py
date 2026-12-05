@@ -3,12 +3,14 @@ import re
 import time
 import requests
 from bs4 import BeautifulSoup
+from pathlib import Path
 
 URL = "https://mdqstore.com/categoria-producto/psn-card/"
 CATEGORIA = "PSN Card"
 
-CSV_SALIDA = "catalogo_cuarentena/mdq.csv"
-LOG_SALIDA = "catalogo_cuarentena/mdq.log.txt"
+BASE_DIR = Path(__file__).resolve().parent
+CSV_SALIDA = str(BASE_DIR / "mdq.csv")
+LOG_SALIDA = str(BASE_DIR / "mdq.log.txt" )
 
 HEADERS = {
     "User-Agent": (

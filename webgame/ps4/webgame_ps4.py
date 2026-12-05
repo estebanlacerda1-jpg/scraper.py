@@ -11,7 +11,7 @@ from bs4 import BeautifulSoup
 
 BASE_URL = "https://web-game.net/categoria/juegos-ps4/"
 
-OUTPUT_DIR = Path("data/quarantine/webgame_ps4")
+OUTPUT_DIR = Path(__file__).resolve().parent
 OUTPUT_JSON = OUTPUT_DIR / "webgame_ps4.json"
 OUTPUT_LOG = OUTPUT_DIR / "webgame_ps4.log"
 

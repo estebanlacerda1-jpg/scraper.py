@@ -12,7 +12,7 @@ from bs4 import BeautifulSoup
 BASE_URL = "https://web-game.net/categoria/juegos-ps5/"
 CATEGORY = "PS5"
 
-OUTPUT_DIR = Path("data/quarantine/webgame_ps5")
+OUTPUT_DIR = Path(__file__).resolve().parent
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 JSON_PATH = OUTPUT_DIR / "webgame_ps5.json"

@@ -12,7 +12,7 @@ from bs4 import BeautifulSoup
 BASE_URL = "https://web-game.net/categoria/gift-card/"
 CATEGORY = "GiftCards"
 
-OUTPUT_DIR = Path("data/quarantine/webgame_giftcards")
+OUTPUT_DIR = Path(__file__).resolve().parent
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 JSON_PATH = OUTPUT_DIR / "webgame_giftcards.json"

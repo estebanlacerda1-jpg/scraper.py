@@ -326,7 +326,7 @@ def scrapear_todo(logger=print, session=None):
 
 
 def main():
-    salida = Path("catalogo_cuarentena")
+    salida = Path(__file__).resolve().parent
     salida.mkdir(parents=True, exist_ok=True)
     log_path = salida / "digitalworld.log.txt"
     json_path = salida / "digitalworld.json"
