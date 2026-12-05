@@ -14,7 +14,7 @@ jobs:
       - run: |
           python -m pip install --upgrade pip
           pip install requests beautifulsoup4 curl_cffi playwright
-          python -m playwright install chromium
+          python -m playwright install --with-deps chromium
       - name: Ejecutar PortalGames PS3
         working-directory: portalgames/ps3
         run: python portalps3.py
@@ -30,6 +30,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add portalgames/ps3/*.log.txt portalgames/ps3/*.csv portalgames/ps3/*.json
+          git add -A portalgames/ps3/
           git diff --cached --quiet || git commit -m "Cuarentena: actualizar PortalGames PS3"
           git push
