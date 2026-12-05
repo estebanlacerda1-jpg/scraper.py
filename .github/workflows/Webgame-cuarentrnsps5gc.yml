@@ -1,69 +1,42 @@
-name: ABC Gaming - Web Game PS5 + GiftCards (Quarantine)
-
+name: Web Game PS5 + GiftCards - Cuarentena
 on:
-  schedule:
-    - cron: "30 9 * * *"   # 06:30 en Uruguay
-  workflow_dispatch: {}
-
+  workflow_dispatch:
 permissions:
   contents: write
-
 jobs:
-  scrape-webgame-quarantine:
+  scrape:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Instalar dependencias
-        run: |
+      - run: |
           python -m pip install --upgrade pip
           pip install requests beautifulsoup4 curl_cffi playwright
           playwright install --with-deps chromium
-
-      - name: Ejecutar scraper Web Game PS5
+      - name: Ejecutar Web Game PS5
         continue-on-error: true
-        run: |
-          python webgame_ps5.py
-
-      - name: Mostrar resultado PS5
-        if: always()
-        run: |
-          echo "===== LOG WEB GAME PS5 ====="
-          cat data/quarantine/webgame_ps5/webgame_ps5.log || true
-
-          echo "===== JSON WEB GAME PS5 ====="
-          cat data/quarantine/webgame_ps5/webgame_ps5.json || true
-
-      - name: Ejecutar scraper Web Game GiftCards
+        run: python webgame/ps5/webgame_ps5.py
+      - name: Ejecutar Web Game GiftCards
         continue-on-error: true
-        run: |
-          python webgame_giftcards.py
-
-      - name: Mostrar resultado GiftCards
+        run: python webgame/giftcards/webgame_giftcards.py
+      - name: Subir resultados
         if: always()
-        run: |
-          echo "===== LOG WEB GAME GIFTCARDS ====="
-          cat data/quarantine/webgame_giftcards/webgame_giftcards.log || true
-
-          echo "===== JSON WEB GAME GIFTCARDS ====="
-          cat data/quarantine/webgame_giftcards/webgame_giftcards.json || true
-
+        uses: actions/upload-artifact@v4
+        with:
+          name: webgame-ps5-giftcards-cuarentena
+          path: |
+            webgame/ps5/*.json
+            webgame/ps5/*.log
+            webgame/giftcards/*.json
+            webgame/giftcards/*.log
+          if-no-files-found: ignore
       - name: Guardar resultados
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add data/quarantine/webgame_ps5/
-          git add data/quarantine/webgame_giftcards/
-
-          git diff --cached --quiet || git commit -m "Actualizar cuarentena Web Game PS5 y GiftCards"
-
+          git add webgame/ps5/*.json webgame/ps5/*.log webgame/giftcards/*.json webgame/giftcards/*.log
+          git diff --cached --quiet || git commit -m "Cuarentena: Web Game PS5 y GiftCards"
           git push

@@ -1,57 +1,33 @@
-name: ABC Gaming - Catálogo diario
-
+name: ABC Gaming - Catálogo de prueba (Cuarentena)
 on:
-  schedule:
-    - cron: "0 9 * * *"
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   actualizar-catalogo:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Descargar el repo
-        uses: actions/checkout@v4
-
-      - name: Instalar Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-
-      - name: Instalar dependencias
-        run: |
+      - run: |
           python -m pip install --upgrade pip
           pip install pandas openpyxl requests playwright rapidfuzz beautifulsoup4
-
-      - name: Instalar navegador para Playwright
-        run: |
           playwright install --with-deps chromium
-
-      # --- 1. Scraping ---
-      - name: Correr el scraper
-        run: |
-          python scraper.py
-
-      # --- 2. Filtrar tendencias ---
-      - name: Filtrar lo más vendible (tendencias)
-        run: |
-          python filtro_vendibles.py --catalogo catalogo_completo_abc_gaming.xlsx
+      - name: Ejecutar scraper principal
+        run: python comandos/scraper.py
+      - name: Filtrar tendencias
         env:
           RAWG_API_KEY: ${{ secrets.RAWG_API_KEY }}
-
-      # --- 3. Clasificación comercial ---
-      - name: Clasificar catálogo y calcular score comercial
-        run: |
-          python filtrar_catalogo_abc_gaming_CORREGIDO.py
-
-      # --- 4. Subir resultados como artifact ---
-      - name: Subir catálogos generados
+        run: python comandos/filtro_vendibles.py --catalogo catalogo_completo_abc_gaming.xlsx
+      - name: Clasificar catálogo
+        run: python comandos/filtrar_catalogo_abc_gaming_CORREGIDO.py
+      - name: Subir resultados
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: catalogos-${{ github.run_number }}
+          name: catalogo-abc-gaming-cuarentena
           path: |
             catalogo_completo_abc_gaming.xlsx
             catalogo_completo_abc_gaming.csv
@@ -61,24 +37,12 @@ jobs:
             demanda_abc_gaming.csv
             ABC_Gaming_filtrado/
           retention-days: 14
-
-      # --- 5. Publicar CSV en data/ ---
-      - name: Publicar CSV en el repo (carpeta data/)
+          if-no-files-found: ignore
+      - name: Publicar resultados de prueba en cuarentena
+        if: success()
         run: |
-          mkdir -p data
-
-          cp vendibles.csv data/ 2>/dev/null || true
-          cp demanda_abc_gaming.csv data/ 2>/dev/null || true
-          cp ABC_Gaming_filtrado/*.csv data/ 2>/dev/null || true
-
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-
-          git add data/
-
-          if git diff --cached --quiet; then
-            echo "Sin cambios en los catálogos, no hay nada para commitear."
-          else
-            git commit -m "Actualizar catálogos $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push
-          fi
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalogo_completo_abc_gaming.xlsx catalogo_completo_abc_gaming.csv reporte_corrida.csv vendibles.csv posts_redes.txt demanda_abc_gaming.csv ABC_Gaming_filtrado/
+          git diff --cached --quiet || git commit -m "Cuarentena: catálogo ABC Gaming"
+          git push

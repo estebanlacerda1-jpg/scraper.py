@@ -1,35 +1,30 @@
-
-name: ZonaDigital - Prueba de scraper
-
+name: ZonaDigital - Cuarentena
 on:
   workflow_dispatch:
   push:
     paths:
-      - "zonadigital.py"
+      - "zonadigital/zonadigital.py"
       - ".github/workflows/zonadigital.yml"
-
 permissions:
   contents: read
-
 jobs:
   probar-zonadigital:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-
     steps:
-      - name: Descargar repositorio
-        uses: actions/checkout@v4
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-
-      - name: Instalar dependencias
-        run: |
+      - run: |
           python -m pip install --upgrade pip
           pip install requests beautifulsoup4
-
-      - name: Ejecutar scraper de prueba
-        run: python -u zonadigital.py
-        
+      - name: Ejecutar ZonaDigital
+        run: python zonadigital/zonadigital.py
+      - name: Subir resultados
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zonadigital-cuarentena
+          path: zonadigital/
+          if-no-files-found: ignore

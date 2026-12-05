@@ -1,39 +1,24 @@
 name: DixGamer PS4 - Cuarentena
-
 on:
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   scrape:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Descargar repositorio
-        uses: actions/checkout@v4
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-
-      - name: Instalar dependencias
-        run: |
-          pip install requests beautifulsoup4
-
-      - name: Ejecutar scraper DixGamer PS4
-        run: |
-          python dixgamer_ps4.py
-
+      - run: pip install requests beautifulsoup4
+      - name: Ejecutar DixGamer PS4
+        working-directory: dixgamer/ps4
+        run: python dixgamer_ps4.py
       - name: Guardar resultados
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add dixgamer_ps4.json
-
+          git add dixgamer/ps4/dixgamer_ps4.json
           git diff --cached --quiet || git commit -m "Cuarentena: DixGamer PS4"
-
           git push
