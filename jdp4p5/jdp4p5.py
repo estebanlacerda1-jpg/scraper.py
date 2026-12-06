@@ -48,58 +48,27 @@ def limpiar_texto(texto):
 
 
 def precio_a_numero(texto):
-    """
-    Convierte:
-        $34.510 -> 34510
-        $82.110 -> 82110
-        $1.490  -> 1490
-        $34.510,50 -> 34510.50
-
-    No utiliza data-product-price porque queremos
-    conservar exactamente el precio visible de la tienda.
-    """
+    """Convierte importes con separadores de miles y decimales habituales."""
     if not texto:
         return ""
 
-    texto = texto.strip()
-
-    # Dejar solamente números, punto y coma decimal
-    limpio = re.sub(r"[^\d.,]", "", texto)
-
+    limpio = re.sub(r"[^\\d.,]", "", str(texto).strip())
     if not limpio:
         return ""
 
-    # Caso 34.510,50
-    if "," in limpio and "." in limpio:
-        limpio = limpio.replace(".", "").replace(",", ".")
-
-    # Caso 34.510 -> miles
-    elif "." in limpio:
-        partes = limpio.split(".")
-        if len(partes[-1]) == 3:
-            limpio = limpio.replace(".", "")
-        else:
-            limpio = limpio.replace(",", "")
-
-    # Caso 34510,50
-    elif "," in limpio:
-        partes = limpio.split(",")
-        if len(partes[-1]) == 2:
-            limpio = limpio.replace(",", ".")
-        else:
-            limpio = limpio.replace(",", "")
+    ultimo_sep = max(limpio.rfind("."), limpio.rfind(","))
+    if ultimo_sep >= 0 and len(limpio) - ultimo_sep - 1 in (1, 2):
+        parte_entera = re.sub(r"[.,]", "", limpio[:ultimo_sep])
+        parte_decimal = limpio[ultimo_sep + 1:]
+        normalizado = parte_entera + "." + parte_decimal
+    else:
+        normalizado = re.sub(r"[.,]", "", limpio)
 
     try:
-        numero = float(limpio)
-
-        if numero.is_integer():
-            return int(numero)
-
-        return numero
-
+        numero = float(normalizado)
+        return int(numero) if numero.is_integer() else numero
     except ValueError:
         return ""
-
 
 def obtener_pagina(session, url):
     try:
