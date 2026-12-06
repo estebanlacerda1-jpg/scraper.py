@@ -238,19 +238,15 @@ def procesar_categoria(session, categoria, url):
         # REGLA GENERAL:
         # 403/404 después de página 1 = fin de categoría
         # ------------------------------------------------
-        if status in (403, 404):
-
+        if status == 404:  # 404 posterior a la primera pagina: fin normal
             if pagina > 1:
-                logger.info(
-                    f"FIN PAGINACION | HTTP {status} "
-                    f"en pagina {pagina}"
-                )
-                break
+                logger.info(f"FIN PAGINACION | HTTP 404 en pagina {pagina}")
+            else:
+                logger.error(f"ERROR REAL | HTTP 404 en primera pagina de {categoria}")
+            break
 
-            logger.error(
-                f"ERROR REAL | HTTP {status} "
-                f"en primera pagina de {categoria}"
-            )
+        if status == 403:
+            logger.error(f"ERROR REAL | HTTP 403: posible bloqueo anti-bot | {categoria} | pagina {pagina}")
             break
 
         if status != 200:
@@ -267,9 +263,9 @@ def procesar_categoria(session, categoria, url):
         )
 
         if not productos:
-
-            logger.info(
-                f"FIN PAGINACION | 0 productos en pagina {pagina}"
+            logger.error(
+                f"POSIBLE ERROR DE EXTRACCION | HTTP 200 pero 0 productos "
+                f"en {categoria}, pagina {pagina}. Revisar HTML/selectores."
             )
             break
 
@@ -351,7 +347,6 @@ def main():
     session = requests.Session()
 
     todos_productos = []
-    urls_globales = set()
 
     for categoria, url in CATEGORIAS.items():
 
@@ -361,26 +356,21 @@ def main():
             url,
         )
 
-        # Dedupe global por URL
-        for producto in productos:
-
-            if producto["url"] in urls_globales:
-                continue
-
-            urls_globales.add(producto["url"])
-            todos_productos.append(producto)
+        # Deduplicación dentro de cada categoría solamente.
+        # No eliminar coincidencias entre PS4, PS5 o membresías.
+        todos_productos.extend(productos)
 
     guardar_csv(todos_productos)
 
     logger.info("=" * 70)
     logger.info(
         f"JDP4P5 | FINALIZADO | "
-        f"{len(todos_productos)} productos únicos"
+        f"{len(todos_productos)} registros recolectados en {len(CATEGORIAS)} categorias"
     )
 
     print("=" * 60)
     print("JDP4P5 FINALIZADO")
-    print(f"Productos únicos: {len(todos_productos)}")
+    print(f"Registros recolectados: {len(todos_productos)}")
     print(f"CSV: {CSV_FILE}")
     print(f"Log: {LOG_FILE}")
     print("=" * 60)
