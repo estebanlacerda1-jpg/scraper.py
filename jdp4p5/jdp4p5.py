@@ -48,58 +48,27 @@ def limpiar_texto(texto):
 
 
 def precio_a_numero(texto):
-    """
-    Convierte:
-        $34.510 -> 34510
-        $82.110 -> 82110
-        $1.490  -> 1490
-        $34.510,50 -> 34510.50
-
-    No utiliza data-product-price porque queremos
-    conservar exactamente el precio visible de la tienda.
-    """
+    """Convierte importes con separadores de miles y decimales habituales."""
     if not texto:
         return ""
 
-    texto = texto.strip()
-
-    # Dejar solamente números, punto y coma decimal
-    limpio = re.sub(r"[^\d.,]", "", texto)
-
+    limpio = re.sub(r"[^\d.,]", "", str(texto).strip())
     if not limpio:
         return ""
 
-    # Caso 34.510,50
-    if "," in limpio and "." in limpio:
-        limpio = limpio.replace(".", "").replace(",", ".")
-
-    # Caso 34.510 -> miles
-    elif "." in limpio:
-        partes = limpio.split(".")
-        if len(partes[-1]) == 3:
-            limpio = limpio.replace(".", "")
-        else:
-            limpio = limpio.replace(",", "")
-
-    # Caso 34510,50
-    elif "," in limpio:
-        partes = limpio.split(",")
-        if len(partes[-1]) == 2:
-            limpio = limpio.replace(",", ".")
-        else:
-            limpio = limpio.replace(",", "")
+    ultimo_sep = max(limpio.rfind("."), limpio.rfind(","))
+    if ultimo_sep >= 0 and len(limpio) - ultimo_sep - 1 in (1, 2):
+        parte_entera = re.sub(r"[.,]", "", limpio[:ultimo_sep])
+        parte_decimal = limpio[ultimo_sep + 1:]
+        normalizado = parte_entera + "." + parte_decimal
+    else:
+        normalizado = re.sub(r"[.,]", "", limpio)
 
     try:
-        numero = float(limpio)
-
-        if numero.is_integer():
-            return int(numero)
-
-        return numero
-
+        numero = float(normalizado)
+        return int(numero) if numero.is_integer() else numero
     except ValueError:
         return ""
-
 
 def obtener_pagina(session, url):
     try:
@@ -238,19 +207,15 @@ def procesar_categoria(session, categoria, url):
         # REGLA GENERAL:
         # 403/404 después de página 1 = fin de categoría
         # ------------------------------------------------
-        if status in (403, 404):
-
+        if status == 404:  # 404 posterior a la primera pagina: fin normal
             if pagina > 1:
-                logger.info(
-                    f"FIN PAGINACION | HTTP {status} "
-                    f"en pagina {pagina}"
-                )
-                break
+                logger.info(f"FIN PAGINACION | HTTP 404 en pagina {pagina}")
+            else:
+                logger.error(f"ERROR REAL | HTTP 404 en primera pagina de {categoria}")
+            break
 
-            logger.error(
-                f"ERROR REAL | HTTP {status} "
-                f"en primera pagina de {categoria}"
-            )
+        if status == 403:
+            logger.error(f"ERROR REAL | HTTP 403: posible bloqueo anti-bot | {categoria} | pagina {pagina}")
             break
 
         if status != 200:
@@ -267,9 +232,9 @@ def procesar_categoria(session, categoria, url):
         )
 
         if not productos:
-
             logger.info(
-                f"FIN PAGINACION | 0 productos en pagina {pagina}"
+                f"FIN PAGINACION | HTTP 200 sin productos en "
+                f"{categoria}, pagina {pagina}"
             )
             break
 
@@ -351,7 +316,6 @@ def main():
     session = requests.Session()
 
     todos_productos = []
-    urls_globales = set()
 
     for categoria, url in CATEGORIAS.items():
 
@@ -361,26 +325,21 @@ def main():
             url,
         )
 
-        # Dedupe global por URL
-        for producto in productos:
-
-            if producto["url"] in urls_globales:
-                continue
-
-            urls_globales.add(producto["url"])
-            todos_productos.append(producto)
+        # Deduplicación dentro de cada categoría solamente.
+        # No eliminar coincidencias entre PS4, PS5 o membresías.
+        todos_productos.extend(productos)
 
     guardar_csv(todos_productos)
 
     logger.info("=" * 70)
     logger.info(
         f"JDP4P5 | FINALIZADO | "
-        f"{len(todos_productos)} productos únicos"
+        f"{len(todos_productos)} registros recolectados en {len(CATEGORIAS)} categorias"
     )
 
     print("=" * 60)
     print("JDP4P5 FINALIZADO")
-    print(f"Productos únicos: {len(todos_productos)}")
+    print(f"Registros recolectados: {len(todos_productos)}")
     print(f"CSV: {CSV_FILE}")
     print(f"Log: {LOG_FILE}")
     print("=" * 60)
