@@ -52,7 +52,7 @@ def precio_a_numero(texto):
     if not texto:
         return ""
 
-    limpio = re.sub(r"[^\\d.,]", "", str(texto).strip())
+    limpio = re.sub(r"[^\d.,]", "", str(texto).strip())
     if not limpio:
         return ""
 
