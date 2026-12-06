@@ -232,9 +232,9 @@ def procesar_categoria(session, categoria, url):
         )
 
         if not productos:
-            logger.error(
-                f"POSIBLE ERROR DE EXTRACCION | HTTP 200 pero 0 productos "
-                f"en {categoria}, pagina {pagina}. Revisar HTML/selectores."
+            logger.info(
+                f"FIN PAGINACION | HTTP 200 sin productos en "
+                f"{categoria}, pagina {pagina}"
             )
             break
 
