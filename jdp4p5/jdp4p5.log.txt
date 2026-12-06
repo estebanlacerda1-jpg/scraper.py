@@ -1,0 +1,241 @@
+2026-12-06 13:42:54,600 | INFO | ======================================================================
+2026-12-06 13:42:54,600 | INFO | JDP4P5 | INICIO DEL SCRAPER
+2026-12-06 13:42:54,600 | INFO | ======================================================================
+2026-12-06 13:42:54,600 | INFO | INICIANDO | Juegos PS4 | https://juegosdigitalesps4ps5.com/juegos-ps4/
+2026-12-06 13:42:54,600 | INFO | PAGINA 1 | https://juegosdigitalesps4ps5.com/juegos-ps4/
+2026-12-06 13:42:54,917 | INFO | HTTP 200 | pagina 1
+2026-12-06 13:42:55,143 | INFO | PAGINA 1 | productos HTML: 12 | nuevos: 12 | total acumulado: 12
+2026-12-06 13:42:56,144 | INFO | PAGINA 2 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=2
+2026-12-06 13:42:56,608 | INFO | HTTP 200 | pagina 2
+2026-12-06 13:42:56,752 | INFO | PAGINA 2 | productos HTML: 12 | nuevos: 12 | total acumulado: 24
+2026-12-06 13:42:57,752 | INFO | PAGINA 3 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=3
+2026-12-06 13:42:58,181 | INFO | HTTP 200 | pagina 3
+2026-12-06 13:42:58,302 | INFO | PAGINA 3 | productos HTML: 12 | nuevos: 12 | total acumulado: 36
+2026-12-06 13:42:59,302 | INFO | PAGINA 4 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=4
+2026-12-06 13:42:59,715 | INFO | HTTP 200 | pagina 4
+2026-12-06 13:42:59,838 | INFO | PAGINA 4 | productos HTML: 12 | nuevos: 12 | total acumulado: 48
+2026-12-06 13:43:00,838 | INFO | PAGINA 5 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=5
+2026-12-06 13:43:01,272 | INFO | HTTP 200 | pagina 5
+2026-12-06 13:43:01,394 | INFO | PAGINA 5 | productos HTML: 12 | nuevos: 12 | total acumulado: 60
+2026-12-06 13:43:02,394 | INFO | PAGINA 6 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=6
+2026-12-06 13:43:02,790 | INFO | HTTP 200 | pagina 6
+2026-12-06 13:43:02,949 | INFO | PAGINA 6 | productos HTML: 12 | nuevos: 12 | total acumulado: 72
+2026-12-06 13:43:03,949 | INFO | PAGINA 7 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=7
+2026-12-06 13:43:04,442 | INFO | HTTP 200 | pagina 7
+2026-12-06 13:43:04,561 | INFO | PAGINA 7 | productos HTML: 12 | nuevos: 12 | total acumulado: 84
+2026-12-06 13:43:05,562 | INFO | PAGINA 8 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=8
+2026-12-06 13:43:05,991 | INFO | HTTP 200 | pagina 8
+2026-12-06 13:43:06,111 | INFO | PAGINA 8 | productos HTML: 12 | nuevos: 12 | total acumulado: 96
+2026-12-06 13:43:07,111 | INFO | PAGINA 9 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=9
+2026-12-06 13:43:07,547 | INFO | HTTP 200 | pagina 9
+2026-12-06 13:43:07,661 | INFO | PAGINA 9 | productos HTML: 12 | nuevos: 12 | total acumulado: 108
+2026-12-06 13:43:08,662 | INFO | PAGINA 10 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=10
+2026-12-06 13:43:09,069 | INFO | HTTP 200 | pagina 10
+2026-12-06 13:43:09,226 | INFO | PAGINA 10 | productos HTML: 12 | nuevos: 12 | total acumulado: 120
+2026-12-06 13:43:10,227 | INFO | PAGINA 11 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=11
+2026-12-06 13:43:10,641 | INFO | HTTP 200 | pagina 11
+2026-12-06 13:43:10,759 | INFO | PAGINA 11 | productos HTML: 12 | nuevos: 12 | total acumulado: 132
+2026-12-06 13:43:11,759 | INFO | PAGINA 12 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=12
+2026-12-06 13:43:12,196 | INFO | HTTP 200 | pagina 12
+2026-12-06 13:43:12,313 | INFO | PAGINA 12 | productos HTML: 12 | nuevos: 12 | total acumulado: 144
+2026-12-06 13:43:13,313 | INFO | PAGINA 13 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=13
+2026-12-06 13:43:13,749 | INFO | HTTP 200 | pagina 13
+2026-12-06 13:43:13,868 | INFO | PAGINA 13 | productos HTML: 12 | nuevos: 12 | total acumulado: 156
+2026-12-06 13:43:14,868 | INFO | PAGINA 14 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=14
+2026-12-06 13:43:15,294 | INFO | HTTP 200 | pagina 14
+2026-12-06 13:43:15,447 | INFO | PAGINA 14 | productos HTML: 12 | nuevos: 12 | total acumulado: 168
+2026-12-06 13:43:16,447 | INFO | PAGINA 15 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=15
+2026-12-06 13:43:16,875 | INFO | HTTP 200 | pagina 15
+2026-12-06 13:43:16,994 | INFO | PAGINA 15 | productos HTML: 12 | nuevos: 12 | total acumulado: 180
+2026-12-06 13:43:17,994 | INFO | PAGINA 16 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=16
+2026-12-06 13:43:18,403 | INFO | HTTP 200 | pagina 16
+2026-12-06 13:43:18,522 | INFO | PAGINA 16 | productos HTML: 12 | nuevos: 12 | total acumulado: 192
+2026-12-06 13:43:19,522 | INFO | PAGINA 17 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=17
+2026-12-06 13:43:19,998 | INFO | HTTP 200 | pagina 17
+2026-12-06 13:43:20,113 | INFO | PAGINA 17 | productos HTML: 12 | nuevos: 12 | total acumulado: 204
+2026-12-06 13:43:21,113 | INFO | PAGINA 18 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=18
+2026-12-06 13:43:21,550 | INFO | HTTP 200 | pagina 18
+2026-12-06 13:43:21,706 | INFO | PAGINA 18 | productos HTML: 12 | nuevos: 12 | total acumulado: 216
+2026-12-06 13:43:22,706 | INFO | PAGINA 19 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=19
+2026-12-06 13:43:23,113 | INFO | HTTP 200 | pagina 19
+2026-12-06 13:43:23,228 | INFO | PAGINA 19 | productos HTML: 12 | nuevos: 12 | total acumulado: 228
+2026-12-06 13:43:24,228 | INFO | PAGINA 20 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=20
+2026-12-06 13:43:24,633 | INFO | HTTP 200 | pagina 20
+2026-12-06 13:43:24,745 | INFO | PAGINA 20 | productos HTML: 12 | nuevos: 12 | total acumulado: 240
+2026-12-06 13:43:25,746 | INFO | PAGINA 21 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=21
+2026-12-06 13:43:26,138 | INFO | HTTP 200 | pagina 21
+2026-12-06 13:43:26,257 | INFO | PAGINA 21 | productos HTML: 12 | nuevos: 12 | total acumulado: 252
+2026-12-06 13:43:27,258 | INFO | PAGINA 22 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=22
+2026-12-06 13:43:27,699 | INFO | HTTP 200 | pagina 22
+2026-12-06 13:43:27,851 | INFO | PAGINA 22 | productos HTML: 12 | nuevos: 12 | total acumulado: 264
+2026-12-06 13:43:28,851 | INFO | PAGINA 23 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=23
+2026-12-06 13:43:29,299 | INFO | HTTP 200 | pagina 23
+2026-12-06 13:43:29,413 | INFO | PAGINA 23 | productos HTML: 12 | nuevos: 12 | total acumulado: 276
+2026-12-06 13:43:30,414 | INFO | PAGINA 24 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=24
+2026-12-06 13:43:30,806 | INFO | HTTP 200 | pagina 24
+2026-12-06 13:43:30,921 | INFO | PAGINA 24 | productos HTML: 12 | nuevos: 12 | total acumulado: 288
+2026-12-06 13:43:31,921 | INFO | PAGINA 25 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=25
+2026-12-06 13:43:32,340 | INFO | HTTP 200 | pagina 25
+2026-12-06 13:43:32,448 | INFO | PAGINA 25 | productos HTML: 12 | nuevos: 12 | total acumulado: 300
+2026-12-06 13:43:33,449 | INFO | PAGINA 26 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=26
+2026-12-06 13:43:33,871 | INFO | HTTP 200 | pagina 26
+2026-12-06 13:43:34,026 | INFO | PAGINA 26 | productos HTML: 12 | nuevos: 12 | total acumulado: 312
+2026-12-06 13:43:35,026 | INFO | PAGINA 27 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=27
+2026-12-06 13:43:35,434 | INFO | HTTP 200 | pagina 27
+2026-12-06 13:43:35,552 | INFO | PAGINA 27 | productos HTML: 12 | nuevos: 12 | total acumulado: 324
+2026-12-06 13:43:36,552 | INFO | PAGINA 28 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=28
+2026-12-06 13:43:36,965 | INFO | HTTP 200 | pagina 28
+2026-12-06 13:43:37,085 | INFO | PAGINA 28 | productos HTML: 12 | nuevos: 12 | total acumulado: 336
+2026-12-06 13:43:38,085 | INFO | PAGINA 29 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=29
+2026-12-06 13:43:38,479 | INFO | HTTP 200 | pagina 29
+2026-12-06 13:43:38,584 | INFO | PAGINA 29 | productos HTML: 9 | nuevos: 9 | total acumulado: 345
+2026-12-06 13:43:39,585 | INFO | PAGINA 30 | https://juegosdigitalesps4ps5.com/juegos-ps4/?page=30
+2026-12-06 13:43:39,854 | INFO | HTTP 200 | pagina 30
+2026-12-06 13:43:39,916 | ERROR | POSIBLE ERROR DE EXTRACCION | HTTP 200 pero 0 productos en Juegos PS4, pagina 30. Revisar HTML/selectores.
+2026-12-06 13:43:39,916 | INFO | FINALIZADA | Juegos PS4 | 345 productos
+2026-12-06 13:43:39,916 | INFO | ======================================================================
+2026-12-06 13:43:39,916 | INFO | INICIANDO | Juegos PS5 | https://juegosdigitalesps4ps5.com/juegos-ps5/
+2026-12-06 13:43:39,916 | INFO | PAGINA 1 | https://juegosdigitalesps4ps5.com/juegos-ps5/
+2026-12-06 13:43:40,004 | INFO | HTTP 200 | pagina 1
+2026-12-06 13:43:40,137 | INFO | PAGINA 1 | productos HTML: 12 | nuevos: 12 | total acumulado: 12
+2026-12-06 13:43:41,137 | INFO | PAGINA 2 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=2
+2026-12-06 13:43:41,595 | INFO | HTTP 200 | pagina 2
+2026-12-06 13:43:41,728 | INFO | PAGINA 2 | productos HTML: 12 | nuevos: 12 | total acumulado: 24
+2026-12-06 13:43:42,728 | INFO | PAGINA 3 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=3
+2026-12-06 13:43:43,138 | INFO | HTTP 200 | pagina 3
+2026-12-06 13:43:43,268 | INFO | PAGINA 3 | productos HTML: 12 | nuevos: 12 | total acumulado: 36
+2026-12-06 13:43:44,268 | INFO | PAGINA 4 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=4
+2026-12-06 13:43:44,646 | INFO | HTTP 200 | pagina 4
+2026-12-06 13:43:44,809 | INFO | PAGINA 4 | productos HTML: 12 | nuevos: 12 | total acumulado: 48
+2026-12-06 13:43:45,809 | INFO | PAGINA 5 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=5
+2026-12-06 13:43:46,199 | INFO | HTTP 200 | pagina 5
+2026-12-06 13:43:46,326 | INFO | PAGINA 5 | productos HTML: 12 | nuevos: 12 | total acumulado: 60
+2026-12-06 13:43:47,326 | INFO | PAGINA 6 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=6
+2026-12-06 13:43:47,764 | INFO | HTTP 200 | pagina 6
+2026-12-06 13:43:47,892 | INFO | PAGINA 6 | productos HTML: 12 | nuevos: 12 | total acumulado: 72
+2026-12-06 13:43:48,892 | INFO | PAGINA 7 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=7
+2026-12-06 13:43:49,321 | INFO | HTTP 200 | pagina 7
+2026-12-06 13:43:49,486 | INFO | PAGINA 7 | productos HTML: 12 | nuevos: 12 | total acumulado: 84
+2026-12-06 13:43:50,486 | INFO | PAGINA 8 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=8
+2026-12-06 13:43:50,930 | INFO | HTTP 200 | pagina 8
+2026-12-06 13:43:51,058 | INFO | PAGINA 8 | productos HTML: 12 | nuevos: 12 | total acumulado: 96
+2026-12-06 13:43:52,058 | INFO | PAGINA 9 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=9
+2026-12-06 13:43:52,455 | INFO | HTTP 200 | pagina 9
+2026-12-06 13:43:52,585 | INFO | PAGINA 9 | productos HTML: 12 | nuevos: 12 | total acumulado: 108
+2026-12-06 13:43:53,585 | INFO | PAGINA 10 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=10
+2026-12-06 13:43:53,974 | INFO | HTTP 200 | pagina 10
+2026-12-06 13:43:54,101 | INFO | PAGINA 10 | productos HTML: 12 | nuevos: 12 | total acumulado: 120
+2026-12-06 13:43:55,101 | INFO | PAGINA 11 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=11
+2026-12-06 13:43:55,535 | INFO | HTTP 200 | pagina 11
+2026-12-06 13:43:55,705 | INFO | PAGINA 11 | productos HTML: 12 | nuevos: 12 | total acumulado: 132
+2026-12-06 13:43:56,706 | INFO | PAGINA 12 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=12
+2026-12-06 13:43:57,158 | INFO | HTTP 200 | pagina 12
+2026-12-06 13:43:57,281 | INFO | PAGINA 12 | productos HTML: 12 | nuevos: 12 | total acumulado: 144
+2026-12-06 13:43:58,281 | INFO | PAGINA 13 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=13
+2026-12-06 13:43:58,755 | INFO | HTTP 200 | pagina 13
+2026-12-06 13:43:58,881 | INFO | PAGINA 13 | productos HTML: 12 | nuevos: 12 | total acumulado: 156
+2026-12-06 13:43:59,881 | INFO | PAGINA 14 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=14
+2026-12-06 13:44:00,349 | INFO | HTTP 200 | pagina 14
+2026-12-06 13:44:00,475 | INFO | PAGINA 14 | productos HTML: 12 | nuevos: 12 | total acumulado: 168
+2026-12-06 13:44:01,476 | INFO | PAGINA 15 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=15
+2026-12-06 13:44:01,887 | INFO | HTTP 200 | pagina 15
+2026-12-06 13:44:02,056 | INFO | PAGINA 15 | productos HTML: 12 | nuevos: 12 | total acumulado: 180
+2026-12-06 13:44:03,056 | INFO | PAGINA 16 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=16
+2026-12-06 13:44:03,455 | INFO | HTTP 200 | pagina 16
+2026-12-06 13:44:03,578 | INFO | PAGINA 16 | productos HTML: 12 | nuevos: 12 | total acumulado: 192
+2026-12-06 13:44:04,578 | INFO | PAGINA 17 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=17
+2026-12-06 13:44:05,008 | INFO | HTTP 200 | pagina 17
+2026-12-06 13:44:05,133 | INFO | PAGINA 17 | productos HTML: 12 | nuevos: 12 | total acumulado: 204
+2026-12-06 13:44:06,133 | INFO | PAGINA 18 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=18
+2026-12-06 13:44:06,628 | INFO | HTTP 200 | pagina 18
+2026-12-06 13:44:06,789 | INFO | PAGINA 18 | productos HTML: 12 | nuevos: 12 | total acumulado: 216
+2026-12-06 13:44:07,789 | INFO | PAGINA 19 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=19
+2026-12-06 13:44:08,188 | INFO | HTTP 200 | pagina 19
+2026-12-06 13:44:08,311 | INFO | PAGINA 19 | productos HTML: 12 | nuevos: 12 | total acumulado: 228
+2026-12-06 13:44:09,311 | INFO | PAGINA 20 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=20
+2026-12-06 13:44:09,740 | INFO | HTTP 200 | pagina 20
+2026-12-06 13:44:09,864 | INFO | PAGINA 20 | productos HTML: 12 | nuevos: 12 | total acumulado: 240
+2026-12-06 13:44:10,865 | INFO | PAGINA 21 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=21
+2026-12-06 13:44:11,276 | INFO | HTTP 200 | pagina 21
+2026-12-06 13:44:11,403 | INFO | PAGINA 21 | productos HTML: 12 | nuevos: 12 | total acumulado: 252
+2026-12-06 13:44:12,403 | INFO | PAGINA 22 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=22
+2026-12-06 13:44:12,774 | INFO | HTTP 200 | pagina 22
+2026-12-06 13:44:12,942 | INFO | PAGINA 22 | productos HTML: 12 | nuevos: 12 | total acumulado: 264
+2026-12-06 13:44:13,942 | INFO | PAGINA 23 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=23
+2026-12-06 13:44:14,331 | INFO | HTTP 200 | pagina 23
+2026-12-06 13:44:14,454 | INFO | PAGINA 23 | productos HTML: 12 | nuevos: 12 | total acumulado: 276
+2026-12-06 13:44:15,454 | INFO | PAGINA 24 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=24
+2026-12-06 13:44:15,844 | INFO | HTTP 200 | pagina 24
+2026-12-06 13:44:15,971 | INFO | PAGINA 24 | productos HTML: 12 | nuevos: 12 | total acumulado: 288
+2026-12-06 13:44:16,971 | INFO | PAGINA 25 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=25
+2026-12-06 13:44:17,414 | INFO | HTTP 200 | pagina 25
+2026-12-06 13:44:17,575 | INFO | PAGINA 25 | productos HTML: 12 | nuevos: 12 | total acumulado: 300
+2026-12-06 13:44:18,576 | INFO | PAGINA 26 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=26
+2026-12-06 13:44:18,933 | INFO | HTTP 200 | pagina 26
+2026-12-06 13:44:19,058 | INFO | PAGINA 26 | productos HTML: 12 | nuevos: 12 | total acumulado: 312
+2026-12-06 13:44:20,059 | INFO | PAGINA 27 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=27
+2026-12-06 13:44:20,478 | INFO | HTTP 200 | pagina 27
+2026-12-06 13:44:20,601 | INFO | PAGINA 27 | productos HTML: 12 | nuevos: 12 | total acumulado: 324
+2026-12-06 13:44:21,601 | INFO | PAGINA 28 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=28
+2026-12-06 13:44:22,264 | INFO | HTTP 200 | pagina 28
+2026-12-06 13:44:22,391 | INFO | PAGINA 28 | productos HTML: 12 | nuevos: 12 | total acumulado: 336
+2026-12-06 13:44:23,391 | INFO | PAGINA 29 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=29
+2026-12-06 13:44:23,821 | INFO | HTTP 200 | pagina 29
+2026-12-06 13:44:23,987 | INFO | PAGINA 29 | productos HTML: 12 | nuevos: 12 | total acumulado: 348
+2026-12-06 13:44:24,987 | INFO | PAGINA 30 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=30
+2026-12-06 13:44:25,394 | INFO | HTTP 200 | pagina 30
+2026-12-06 13:44:25,517 | INFO | PAGINA 30 | productos HTML: 12 | nuevos: 12 | total acumulado: 360
+2026-12-06 13:44:26,517 | INFO | PAGINA 31 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=31
+2026-12-06 13:44:26,873 | INFO | HTTP 200 | pagina 31
+2026-12-06 13:44:26,996 | INFO | PAGINA 31 | productos HTML: 12 | nuevos: 12 | total acumulado: 372
+2026-12-06 13:44:27,997 | INFO | PAGINA 32 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=32
+2026-12-06 13:44:28,385 | INFO | HTTP 200 | pagina 32
+2026-12-06 13:44:28,504 | INFO | PAGINA 32 | productos HTML: 12 | nuevos: 12 | total acumulado: 384
+2026-12-06 13:44:29,504 | INFO | PAGINA 33 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=33
+2026-12-06 13:44:29,952 | INFO | HTTP 200 | pagina 33
+2026-12-06 13:44:30,115 | INFO | PAGINA 33 | productos HTML: 12 | nuevos: 12 | total acumulado: 396
+2026-12-06 13:44:31,115 | INFO | PAGINA 34 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=34
+2026-12-06 13:44:31,515 | INFO | HTTP 200 | pagina 34
+2026-12-06 13:44:31,640 | INFO | PAGINA 34 | productos HTML: 12 | nuevos: 12 | total acumulado: 408
+2026-12-06 13:44:32,640 | INFO | PAGINA 35 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=35
+2026-12-06 13:44:33,063 | INFO | HTTP 200 | pagina 35
+2026-12-06 13:44:33,188 | INFO | PAGINA 35 | productos HTML: 12 | nuevos: 12 | total acumulado: 420
+2026-12-06 13:44:34,188 | INFO | PAGINA 36 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=36
+2026-12-06 13:44:34,559 | INFO | HTTP 200 | pagina 36
+2026-12-06 13:44:34,720 | INFO | PAGINA 36 | productos HTML: 12 | nuevos: 12 | total acumulado: 432
+2026-12-06 13:44:35,720 | INFO | PAGINA 37 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=37
+2026-12-06 13:44:36,100 | INFO | HTTP 200 | pagina 37
+2026-12-06 13:44:36,219 | INFO | PAGINA 37 | productos HTML: 12 | nuevos: 12 | total acumulado: 444
+2026-12-06 13:44:37,220 | INFO | PAGINA 38 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=38
+2026-12-06 13:44:37,604 | INFO | HTTP 200 | pagina 38
+2026-12-06 13:44:37,696 | INFO | PAGINA 38 | productos HTML: 3 | nuevos: 3 | total acumulado: 447
+2026-12-06 13:44:38,696 | INFO | PAGINA 39 | https://juegosdigitalesps4ps5.com/juegos-ps5/?page=39
+2026-12-06 13:44:38,959 | INFO | HTTP 200 | pagina 39
+2026-12-06 13:44:38,984 | ERROR | POSIBLE ERROR DE EXTRACCION | HTTP 200 pero 0 productos en Juegos PS5, pagina 39. Revisar HTML/selectores.
+2026-12-06 13:44:38,984 | INFO | FINALIZADA | Juegos PS5 | 447 productos
+2026-12-06 13:44:38,984 | INFO | ======================================================================
+2026-12-06 13:44:38,984 | INFO | INICIANDO | PS Plus | https://juegosdigitalesps4ps5.com/membresias-ps-plus/
+2026-12-06 13:44:38,984 | INFO | PAGINA 1 | https://juegosdigitalesps4ps5.com/membresias-ps-plus/
+2026-12-06 13:44:39,068 | INFO | HTTP 200 | pagina 1
+2026-12-06 13:44:39,142 | INFO | PAGINA 1 | productos HTML: 12 | nuevos: 12 | total acumulado: 12
+2026-12-06 13:44:40,143 | INFO | PAGINA 2 | https://juegosdigitalesps4ps5.com/membresias-ps-plus/?page=2
+2026-12-06 13:44:40,478 | INFO | HTTP 200 | pagina 2
+2026-12-06 13:44:40,544 | INFO | PAGINA 2 | productos HTML: 12 | nuevos: 12 | total acumulado: 24
+2026-12-06 13:44:41,544 | INFO | PAGINA 3 | https://juegosdigitalesps4ps5.com/membresias-ps-plus/?page=3
+2026-12-06 13:44:41,860 | INFO | HTTP 200 | pagina 3
+2026-12-06 13:44:41,946 | INFO | PAGINA 3 | productos HTML: 6 | nuevos: 6 | total acumulado: 30
+2026-12-06 13:44:42,946 | INFO | PAGINA 4 | https://juegosdigitalesps4ps5.com/membresias-ps-plus/?page=4
+2026-12-06 13:44:43,215 | INFO | HTTP 200 | pagina 4
+2026-12-06 13:44:43,240 | ERROR | POSIBLE ERROR DE EXTRACCION | HTTP 200 pero 0 productos en PS Plus, pagina 4. Revisar HTML/selectores.
+2026-12-06 13:44:43,240 | INFO | FINALIZADA | PS Plus | 30 productos
+2026-12-06 13:44:43,240 | INFO | ======================================================================
+2026-12-06 13:44:43,240 | INFO | INICIANDO | Game Pass | https://juegosdigitalesps4ps5.com/membresias-game-pass/
+2026-12-06 13:44:43,240 | INFO | PAGINA 1 | https://juegosdigitalesps4ps5.com/membresias-game-pass/
+2026-12-06 13:44:43,313 | INFO | HTTP 200 | pagina 1
+2026-12-06 13:44:43,365 | INFO | PAGINA 1 | productos HTML: 6 | nuevos: 6 | total acumulado: 6
+2026-12-06 13:44:44,365 | INFO | PAGINA 2 | https://juegosdigitalesps4ps5.com/membresias-game-pass/?page=2
+2026-12-06 13:44:44,632 | INFO | HTTP 200 | pagina 2
+2026-12-06 13:44:44,658 | ERROR | POSIBLE ERROR DE EXTRACCION | HTTP 200 pero 0 productos en Game Pass, pagina 2. Revisar HTML/selectores.
+2026-12-06 13:44:44,658 | INFO | FINALIZADA | Game Pass | 6 productos
+2026-12-06 13:44:44,680 | INFO | ======================================================================
+2026-12-06 13:44:44,680 | INFO | JDP4P5 | FINALIZADO | 828 registros recolectados en 4 categorias
