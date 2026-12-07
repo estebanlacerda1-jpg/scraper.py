@@ -334,7 +334,9 @@ def obtener_productos():
         subset = [p for p in todos if p["categoria"] == categoria]
         log.append(
             f"{categoria}: {len(subset)} productos; "
-            f"{sum(1 for p in subset if p['precio'] != '')} con precio transferencia"
+            f"{sum(1 for p in subset if p['precio_credito'] != '')} con precio crédito; "
+            f"{sum(1 for p in subset if p['precio_transferencia'] != '')} con precio transferencia; "
+            f"{sum(1 for p in subset if p['precio_cuotas'] != '')} con precio por cuota"
         )
     log.append(f"TOTAL GENERAL: {len(todos)}")
     log.append(f"RECORRIDO COMPLETO: {'SI' if recorrido_completo else 'NO'}")
