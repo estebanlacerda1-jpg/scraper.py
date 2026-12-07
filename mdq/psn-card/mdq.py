@@ -134,7 +134,7 @@ FICHAS_PRECIO_ESPECIALES = {
 def obtener_precio_ficha(producto_url, session, log, nombre):
     """Consulta exclusivamente las dos fichas FC 27 Ultimate autorizadas."""
     if producto_url not in FICHAS_PRECIO_ESPECIALES:
-        return "", ""
+        return {}
 
     try:
         time.sleep(2.0)
@@ -143,13 +143,13 @@ def obtener_precio_ficha(producto_url, session, log, nombre):
         log.append(f"  Ficha especial {nombre}: HTTP {response.status_code}")
         if response.status_code != 200:
             log.append(f"  ERROR: no se pudo consultar ficha especial ({response.status_code}).")
-            return "", ""
+            return {}
         soup = BeautifulSoup(response.text, "html.parser")
         texto = texto_limpio(soup)
-        return extraer_precio_transferencia(texto)
+        return extraer_modalidades_precio(texto)
     except requests.RequestException as exc:
         log.append(f"  ERROR ficha especial {nombre}: {exc}")
-        return "", ""
+        return {}
 
 
 def obtener_siguiente_pagina(soup, url_actual):
@@ -248,11 +248,15 @@ def procesar_categoria(nombre_categoria, url_inicial, session, log):
             precio = modalidades["precio_transferencia"]
             precio_mostrado = modalidades["precio_transferencia_mostrado"]
             if precio == "" and producto_url in FICHAS_PRECIO_ESPECIALES:
-                precio, precio_mostrado = obtener_precio_ficha(
+                modalidades_ficha = obtener_precio_ficha(
                     producto_url, session, log, nombre
                 )
-                modalidades["precio_transferencia"] = precio
-                modalidades["precio_transferencia_mostrado"] = precio_mostrado
+                if modalidades_ficha:
+                    for clave in modalidades:
+                        if modalidades_ficha.get(clave, "") != "":
+                            modalidades[clave] = modalidades_ficha[clave]
+                    precio = modalidades["precio_transferencia"]
+                    precio_mostrado = modalidades["precio_transferencia_mostrado"]
                 if precio != "":
                     log.append(f"  Precio transferencia recuperado en ficha especial: {nombre} = {precio_mostrado}")
 
