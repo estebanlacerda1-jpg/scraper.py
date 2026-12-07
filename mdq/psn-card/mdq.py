@@ -1,16 +1,25 @@
 import csv
 import re
 import time
+from decimal import Decimal, InvalidOperation
+from pathlib import Path
+from urllib.parse import urljoin, urlparse
+
 import requests
 from bs4 import BeautifulSoup
-from pathlib import Path
-
-URL = "https://mdqstore.com/categoria-producto/psn-card/"
-CATEGORIA = "PSN Card"
 
 BASE_DIR = Path(__file__).resolve().parent
-CSV_SALIDA = str(BASE_DIR / "mdq.csv")
-LOG_SALIDA = str(BASE_DIR / "mdq.log.txt" )
+CSV_SALIDA = BASE_DIR / "mdq.csv"
+LOG_SALIDA = BASE_DIR / "mdq.log.txt"
+
+CATEGORIAS = {
+    "Juegos PS3": "https://mdqstore.com/categoria-producto/juegos-ps3/",
+    "Juegos PS4": "https://mdqstore.com/categoria-producto/juegos-ps4/",
+    "Juegos PS5": "https://mdqstore.com/categoria-producto/juegos-ps5/",
+    "Fortnite": "https://mdqstore.com/categoria-producto/fornite/",
+    "PS Plus": "https://mdqstore.com/categoria-producto/playstation-plus/",
+    "PSN Card": "https://mdqstore.com/categoria-producto/psn-card/",
+}
 
 HEADERS = {
     "User-Agent": (
@@ -18,161 +27,187 @@ HEADERS = {
         "AppleWebKit/537.36 (KHTML, like Gecko) "
         "Chrome/131.0.0.0 Safari/537.36"
     ),
-    "Accept-Language": "es-UY,es;q=0.9,en;q=0.8",
+    "Accept-Language": "es-AR,es;q=0.9,en;q=0.8",
 }
+TIMEOUT = 30
+PAUSA = 0.7
 
 
-def limpiar_precio(texto):
-    """
-    Convierte precios visibles como:
-    $ 12.345,67
-    $ 12.345
-    $ 12345
-    a número.
-    """
+def normalizar_numero(texto):
+    """Convierte importes argentinos (19.500,00 o 19500.00) a número."""
     if not texto:
         return ""
-
-    texto = texto.replace("\xa0", " ").strip()
-
-    # Dejamos solamente números, puntos y comas
-    valor = re.sub(r"[^\d.,]", "", texto)
-
+    valor = re.sub(r"[^0-9.,]", "", str(texto)).strip()
     if not valor:
         return ""
-
-    # Formato latino: 12.345,67
-    if "." in valor and "," in valor:
-        valor = valor.replace(".", "").replace(",", ".")
-
-    # 12,50
+    if "," in valor and "." in valor:
+        if valor.rfind(",") > valor.rfind("."):
+            valor = valor.replace(".", "").replace(",", ".")
+        else:
+            valor = valor.replace(",", "")
     elif "," in valor:
-        valor = valor.replace(",", ".")
-
-    # 12.345 puede ser miles o decimal.
-    # En este caso conservamos el valor mostrado como texto
-    # y solamente convertimos si es claramente numérico.
+        valor = valor.replace(".", "").replace(",", ".")
+    elif "." in valor:
+        partes = valor.split(".")
+        if len(partes[-1]) == 3 and all(p.isdigit() for p in partes):
+            valor = "".join(partes)
     try:
-        return float(valor)
-    except ValueError:
+        return float(Decimal(valor))
+    except (InvalidOperation, ValueError):
         return ""
+
+
+def texto_limpio(nodo):
+    return nodo.get_text(" ", strip=True) if nodo else ""
+
+
+def extraer_precio_transferencia(texto):
+    """
+    Solo devuelve el importe asociado explícitamente a TRANSFERENCIA.
+    Nunca sustituye por tarjeta, cuotas ni el menor valor de un rango.
+    """
+    plano = re.sub(r"\s+", " ", texto or "")
+    patrones = [
+        r"TRANSFERENCIA\s*(?:·|\-|:)?\s*(?:\d+\s*%\s*OFF\s*)?\$?\s*([\d.,]+)",
+        r"PRECIO\s+FINAL\s+CON\s+TRANSFERENCIA[^$\d]{0,80}\$?\s*([\d.,]+)",
+    ]
+    for patron in patrones:
+        match = re.search(patron, plano, flags=re.IGNORECASE)
+        if match:
+            mostrado = match.group(1)
+            return normalizar_numero(mostrado), mostrado
+    return "", ""
+
+
+def obtener_siguiente_pagina(soup, url_actual):
+    selectores = [
+        "a.next.page-numbers",
+        "a.page-numbers.next",
+        "a.next",
+        "link[rel='next']",
+    ]
+    for selector in selectores:
+        nodo = soup.select_one(selector)
+        href = nodo.get("href") if nodo else None
+        if href:
+            siguiente = urljoin(url_actual, href)
+            if urlparse(siguiente).path != urlparse(url_actual).path:
+                return siguiente
+    return None
+
+
+def procesar_categoria(nombre_categoria, url_inicial, session, log):
+    productos = []
+    urls_vistas = set()
+    paginas_vistas = set()
+    url = url_inicial
+    numero_pagina = 0
+
+    log.append("")
+    log.append(f"=== {nombre_categoria.upper()} ===")
+    log.append(f"URL inicial: {url_inicial}")
+
+    while url and url not in paginas_vistas:
+        paginas_vistas.add(url)
+        numero_pagina += 1
+
+        try:
+            response = session.get(url, timeout=TIMEOUT)
+            log.append(f"HTTP página {numero_pagina}: {response.status_code} - {url}")
+        except requests.RequestException as exc:
+            log.append(f"ERROR conexión página {numero_pagina}: {exc}")
+            break
+
+        if response.status_code != 200:
+            log.append(f"ERROR HTTP {response.status_code}; se detiene esta categoría.")
+            break
+
+        soup = BeautifulSoup(response.text, "html.parser")
+        contenedores = soup.select(".product-small")
+        if not contenedores:
+            contenedores = soup.select("li.product, .products .product")
+        log.append(f"Contenedores página {numero_pagina}: {len(contenedores)}")
+
+        nuevos = 0
+        for tarjeta in contenedores:
+            enlace = tarjeta.select_one('a[href*="/producto/"]')
+            if not enlace:
+                continue
+            producto_url = urljoin(url, enlace.get("href", "").strip())
+            if not producto_url or producto_url in urls_vistas:
+                continue
+            urls_vistas.add(producto_url)
+
+            nombre_tag = tarjeta.select_one(
+                ".product-title a, .woocommerce-loop-product__title, h2, h3"
+            )
+            nombre = texto_limpio(nombre_tag)
+            if not nombre:
+                nombre = texto_limpio(enlace)
+
+            texto_tarjeta = texto_limpio(tarjeta)
+            precio, precio_mostrado = extraer_precio_transferencia(texto_tarjeta)
+
+            moneda_tag = tarjeta.select_one(".woocommerce-Price-currencySymbol")
+            moneda = texto_limpio(moneda_tag)
+            if not moneda and ("$" in texto_tarjeta or precio != ""):
+                moneda = "$"
+
+            categoria_tag = tarjeta.select_one(".product-cat")
+            categoria_visible = texto_limpio(categoria_tag) or nombre_categoria
+
+            productos.append({
+                "fuente": "MDQ Store",
+                "nombre": nombre,
+                "categoria": nombre_categoria,
+                "categoria_visible": categoria_visible,
+                "precio": precio,
+                "precio_mostrado": precio_mostrado,
+                "moneda": moneda,
+                "url": producto_url,
+                "pagina": numero_pagina,
+            })
+            nuevos += 1
+
+        log.append(f"Productos nuevos página {numero_pagina}: {nuevos}")
+        siguiente = obtener_siguiente_pagina(soup, url)
+        if not siguiente or siguiente in paginas_vistas:
+            break
+        url = siguiente
+        time.sleep(PAUSA)
+
+    sin_precio = sum(1 for p in productos if p["precio"] == "")
+    log.append(f"Total únicos {nombre_categoria}: {len(productos)}")
+    log.append(f"Sin precio explícito de transferencia: {sin_precio}")
+    return productos
 
 
 def obtener_productos():
-    log = []
+    log = [
+        "=== MDQ STORE - SCRAPER MULTICATEGORÍA ===",
+        "Criterio de precio: exclusivamente transferencia.",
+        "No se usan precios con tarjeta, cuotas ni mínimos de rangos.",
+    ]
+    session = requests.Session()
+    session.headers.update(HEADERS)
 
-    log.append("=== MDQ STORE - PSN CARD ===")
-    log.append(f"URL: {URL}")
+    todos = []
+    for categoria, url in CATEGORIAS.items():
+        productos = procesar_categoria(categoria, url, session, log)
+        todos.extend(productos)
+        time.sleep(PAUSA)
 
-    try:
-        response = requests.get(
-            URL,
-            headers=HEADERS,
-            timeout=30
-        )
-    except Exception as e:
-        log.append(f"ERROR conexión: {e}")
-        return [], log
-
-    log.append(f"HTTP página 1: {response.status_code}")
-
-    if response.status_code in (403, 404):
+    # Resumen por categoría
+    log.append("")
+    log.append("=== RESUMEN ===")
+    for categoria in CATEGORIAS:
+        subset = [p for p in todos if p["categoria"] == categoria]
         log.append(
-            "ERROR REAL: 403/404 en la página inicial. "
-            "No se continúa."
+            f"{categoria}: {len(subset)} productos; "
+            f"{sum(1 for p in subset if p['precio'] != '')} con precio transferencia"
         )
-        return [], log
-
-    if response.status_code != 200:
-        log.append(f"ERROR HTTP: {response.status_code}")
-        return [], log
-
-    soup = BeautifulSoup(response.text, "html.parser")
-
-    productos = []
-    urls_vistas = set()
-
-    containers = soup.select(".product-small")
-
-    log.append(f"Contenedores encontrados: {len(containers)}")
-
-    for producto in containers:
-
-        # URL
-        enlace = producto.select_one(
-            'a[href*="/producto/"]'
-        )
-
-        if not enlace:
-            continue
-
-        url = enlace.get("href", "").strip()
-
-        if not url or url in urls_vistas:
-            continue
-
-        urls_vistas.add(url)
-
-        # Nombre
-        nombre_tag = producto.select_one(
-            ".product-title a"
-        )
-
-        nombre = (
-            nombre_tag.get_text(" ", strip=True)
-            if nombre_tag
-            else ""
-        )
-
-        # Precio
-        precio_tag = producto.select_one(
-            ".woocommerce-Price-amount"
-        )
-
-        precio_texto = (
-            precio_tag.get_text(" ", strip=True)
-            if precio_tag
-            else ""
-        )
-
-        precio = limpiar_precio(precio_texto)
-
-        # Moneda
-        moneda_tag = producto.select_one(
-            ".woocommerce-Price-currencySymbol"
-        )
-
-        moneda = (
-            moneda_tag.get_text(" ", strip=True)
-            if moneda_tag
-            else ""
-        )
-
-        # Categoría visible
-        categoria_tag = producto.select_one(
-            ".product-cat"
-        )
-
-        categoria = (
-            categoria_tag.get_text(" ", strip=True)
-            if categoria_tag
-            else CATEGORIA
-        )
-
-        productos.append({
-            "fuente": "MDQ Store",
-            "nombre": nombre,
-            "categoria": categoria,
-            "precio": precio,
-            "precio_mostrado": precio_texto,
-            "moneda": moneda,
-            "url": url,
-            "pagina": 1,
-        })
-
-    log.append(f"Productos únicos encontrados: {len(productos)}")
-
-    return productos, log
+    log.append(f"TOTAL GENERAL: {len(todos)}")
+    return todos, log
 
 
 def guardar_csv(productos):
@@ -180,48 +215,29 @@ def guardar_csv(productos):
         "fuente",
         "nombre",
         "categoria",
+        "categoria_visible",
         "precio",
         "precio_mostrado",
         "moneda",
         "url",
         "pagina",
     ]
-
-    with open(
-        CSV_SALIDA,
-        "w",
-        newline="",
-        encoding="utf-8"
-    ) as f:
-
-        writer = csv.DictWriter(
-            f,
-            fieldnames=campos
-        )
-
+    with open(CSV_SALIDA, "w", newline="", encoding="utf-8-sig") as archivo:
+        writer = csv.DictWriter(archivo, fieldnames=campos)
         writer.writeheader()
         writer.writerows(productos)
 
 
 def guardar_log(log):
-    with open(
-        LOG_SALIDA,
-        "w",
-        encoding="utf-8"
-    ) as f:
-        f.write("\n".join(log))
+    LOG_SALIDA.write_text("\n".join(log) + "\n", encoding="utf-8")
 
 
 def main():
-
     productos, log = obtener_productos()
-
     guardar_csv(productos)
     guardar_log(log)
-
     print("\n".join(log))
-    print()
-    print(f"CSV generado: {CSV_SALIDA}")
+    print(f"\nCSV generado: {CSV_SALIDA}")
     print(f"Total productos: {len(productos)}")
 
 
