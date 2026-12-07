@@ -71,8 +71,8 @@ def extraer_precio_transferencia(texto):
 
     # En las tarjetas suele aparecer directamente el importe tras la etiqueta.
     patrones_tarjeta = [
-        r"TRANSFERENCIA\s*(?:·|\-|:)?\s*\$?\s*([\d.,]+)(?!\s*%)",
-        r"PRECIO\s+FINAL\s+CON\s+TRANSFERENCIA[^$\d]{0,80}\$?\s*([\d.,]+)(?!\s*%)",
+        r"TRANSFERENCIA\s*(?:·|\-|:)?\s*\$?\s*([\d.,]+)(?![\d.,]|\s*%)",
+        r"PRECIO\s+FINAL\s+CON\s+TRANSFERENCIA[^$\d]{0,80}\$?\s*([\d.,]+)(?![\d.,]|\s*%)",
     ]
     for patron in patrones_tarjeta:
         match = re.search(patron, plano, flags=re.IGNORECASE)
