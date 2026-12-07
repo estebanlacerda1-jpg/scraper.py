@@ -67,7 +67,7 @@ def extraer_modalidades_precio(texto):
     precio con tarjeta, transferencia y valor de cada cuota.
     No convierte porcentajes de descuento en precios.
     """
-    plano = re.sub(r"\\s+", " ", texto or " ").strip()
+    plano = re.sub(r"\s+", " ", texto or " ").strip()
 
     def buscar(patrones):
         for patron in patrones:
@@ -80,24 +80,24 @@ def extraer_modalidades_precio(texto):
         return "", ""
 
     credito = buscar([
-        r"PRECIO\\s+CON\\s+TARJETA\\s*(?:Desde\\s*)?\\$\\s*([\\d.,]+)",
+        r"PRECIO\s+CON\s+TARJETA\s*(?:Desde\s*)?\$\s*([\d.,]+)",
     ])
 
     transferencia = buscar([
-        r"TRANSFERENCIA\\s*(?:·|\\-|:)?\\s*\\d+\\s*%\\s*OFF\\s*(?:Desde\\s*)?\\$\\s*([\\d.,]+)",
-        r"TRANSFERENCIA\\s*(?:·|\\-|:)?\\s*(?:Desde\\s*)?\\$\\s*([\\d.,]+)",
-        r"PRECIO\\s+FINAL\\s+CON\\s+TRANSFERENCIA[^$\\d]{0,80}\\$\\s*([\\d.,]+)",
+        r"TRANSFERENCIA\s*(?:·|\-|:)?\s*\d+\s*%\s*OFF\s*(?:Desde\s*)?\$\s*([\d.,]+)",
+        r"TRANSFERENCIA\s*(?:·|\-|:)?\s*(?:Desde\s*)?\$\s*([\d.,]+)",
+        r"PRECIO\s+FINAL\s+CON\s+TRANSFERENCIA[^$\d]{0,80}\$\s*([\d.,]+)",
     ])
 
     cuotas = buscar([
-        r"(?:\\d+)\\s*CUOTAS?\\s*SIN\\s*INTER[ÉE]S[^$]{0,120}?(?:Desde\\s*)?\\$\\s*([\\d.,]+)",
-        r"CUOTAS?\\s*SIN\\s*INTER[ÉE]S[^$]{0,120}?\\d+\\s*[x×]\\s*\\$\\s*([\\d.,]+)",
-        r"\\d+\\s*[x×]\\s*\\$\\s*([\\d.,]+)",
+        r"(?:\d+)\s*CUOTAS?\s*SIN\s*INTER[ÉE]S[^$]{0,120}?(?:Desde\s*)?\$\s*([\d.,]+)",
+        r"CUOTAS?\s*SIN\s*INTER[ÉE]S[^$]{0,120}?\d+\s*[x×]\s*\$\s*([\d.,]+)",
+        r"\d+\s*[x×]\s*\$\s*([\d.,]+)",
     ])
 
     cantidad_cuotas = ""
     match_cantidad = re.search(
-        r"(\\d+)\\s*CUOTAS?\\s*SIN\\s*INTER[ÉE]S|CUOTAS?\\s*SIN\\s*INTER[ÉE]S[^$]{0,120}?(\\d+)\\s*[x×]",
+        r"(\d+)\s*CUOTAS?\s*SIN\s*INTER[ÉE]S|CUOTAS?\s*SIN\s*INTER[ÉE]S[^$]{0,120}?(\d+)\s*[x×]",
         plano,
         flags=re.IGNORECASE,
     )
