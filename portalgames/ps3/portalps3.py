@@ -96,12 +96,12 @@ def parse_amount(raw):
     upper = text.upper()
     if "U$S" in upper or "USD" in upper or "US$" in upper:
         currency = "USD"
+    elif "UYU" in upper or "$U" in upper:
+        currency = "UYU"
     elif "ARS" in upper or "$" in text:
         # El dominio y la tienda son argentinos; el símbolo $ sin otra marca
         # se interpreta como ARS, nunca como UYU.
         currency = "ARS"
-    elif "UYU" in upper or "$U" in upper:
-        currency = "UYU"
     else:
         return None, "NO_IDENTIFICADA"
 
@@ -261,6 +261,13 @@ async def fetch_page(page, url):
 
             html = await page.content()
             title = await page.title()
+            if last_status in (403, 429, 503) and not BeautifulSoup(html, "html.parser").select_one(".product-small, li.product, .product"):
+                log(f"HTTP {last_status} sin tarjetas de producto; respuesta bloqueada o incompleta.")
+                if attempt < RETRIES_PER_PAGE:
+                    await asyncio.sleep(random.randint(12, 22))
+                    continue
+                return None, last_status, f"HTTP_{last_status}_SIN_PRODUCTOS"
+
             if cloudflare_detected(html, title):
                 log(f"Cloudflare/desafío detectado. Esperando hasta {CHALLENGE_WAIT_SECONDS}s.")
                 solved = await wait_for_challenge(page)
