@@ -172,8 +172,9 @@ def procesar_categoria(nombre_categoria, url_inicial, session, log):
 
             moneda_tag = tarjeta.select_one(".woocommerce-Price-currencySymbol")
             moneda = texto_limpio(moneda_tag)
-            if not moneda and ("$" in texto_tarjeta or precio != ""):
-                moneda = "$"
+            if moneda == "$" or (not moneda and ("$" in texto_tarjeta or precio != "")):
+                # El selector de moneda de MDQ muestra ARS como moneda predeterminada.
+                moneda = "ARS"
 
             categoria_tag = tarjeta.select_one(".product-cat")
             categoria_visible = texto_limpio(categoria_tag) or nombre_categoria
