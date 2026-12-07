@@ -1,0 +1,409 @@
+﻿fuente,nombre,categoria,categoria_visible,precio,precio_mostrado,precio_credito,precio_credito_mostrado,precio_transferencia,precio_transferencia_mostrado,precio_cuotas,precio_cuotas_mostrado,cantidad_cuotas,moneda,url,pagina
+MDQ Store,GTA V (OFFLINE) PS3,Juegos PS3,JUEGOS PS3,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/grand-theft-auto-v-2/,1
+MDQ Store,Bully (SOLO ING),Juegos PS3,JUEGOS PS3,15500.0,"15.500,00",22165.0,"22.165,00",15500.0,"15.500,00",3694.17,"3.694,17",6,ARS,https://mdqstore.com/producto/bully-solo-ing/,1
+MDQ Store,Crash Bandicoot Collection (4 JUEGOS),Juegos PS3,JUEGOS PS3,19900.0,"19.900,00",28457.0,"28.457,00",19900.0,"19.900,00",4742.83,"4.742,83",6,ARS,https://mdqstore.com/producto/crash-bandicoot-collection-4-juegos/,1
+MDQ Store,Call of Duty: Ghosts,Juegos PS3,JUEGOS PS3,17500.0,"17.500,00",25025.0,"25.025,00",17500.0,"17.500,00",4170.83,"4.170,83",6,ARS,https://mdqstore.com/producto/call-of-duty-ghosts/,1
+MDQ Store,Call of Duty: Modern Warfare Trilogy (ESP),Juegos PS3,JUEGOS PS3,19900.0,"19.900,00",28457.0,"28.457,00",19900.0,"19.900,00",4742.83,"4.742,83",6,ARS,https://mdqstore.com/producto/call-of-duty-modern-warfare-trilogy-esp/,1
+MDQ Store,Call of Duty: Advance Warfare,Juegos PS3,JUEGOS PS3,16500.0,"16.500,00",23595.0,"23.595,00",16500.0,"16.500,00",3932.5,"3.932,50",6,ARS,https://mdqstore.com/producto/call-of-duty-advance-warfare/,1
+MDQ Store,Cars 2,Juegos PS3,JUEGOS PS3,15500.0,"15.500,00",22165.0,"22.165,00",15500.0,"15.500,00",3694.17,"3.694,17",6,ARS,https://mdqstore.com/producto/cars-2/,1
+MDQ Store,Castle Crashers,Juegos PS3,JUEGOS PS3,15500.0,"15.500,00",22165.0,"22.165,00",15500.0,"15.500,00",3694.17,"3.694,17",6,ARS,https://mdqstore.com/producto/castle-crashers/,1
+MDQ Store,Counter Strike: Global Offensive,Juegos PS3,JUEGOS PS3,16500.0,"16.500,00",23595.0,"23.595,00",16500.0,"16.500,00",3932.5,"3.932,50",6,ARS,https://mdqstore.com/producto/counter-strike-global-offensive/,1
+MDQ Store,Dantes Inferno,Juegos PS3,JUEGOS PS3,14900.0,"14.900,00",21307.0,"21.307,00",14900.0,"14.900,00",3551.17,"3.551,17",6,ARS,https://mdqstore.com/producto/dantes-inferno/,1
+MDQ Store,Call of Duty: Modern Warfare Trilogy (ING),Juegos PS3,JUEGOS PS3,17500.0,"17.500,00",25025.0,"25.025,00",17500.0,"17.500,00",4170.83,"4.170,83",6,ARS,https://mdqstore.com/producto/call-of-duty-modern-warfare-trilogy-ing/,1
+MDQ Store,Call of Duty: Black Ops 3 (ING),Juegos PS3,JUEGOS PS3,17500.0,"17.500,00",25025.0,"25.025,00",17500.0,"17.500,00",4170.83,"4.170,83",6,ARS,https://mdqstore.com/producto/call-of-duty-black-ops-3-ing/,1
+MDQ Store,Call of Duty: Black Ops 3 (ESP),Juegos PS3,JUEGOS PS3,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/call-of-duty-black-ops-3-esp/,1
+MDQ Store,Call of Duty: Black Ops 2 (ING),Juegos PS3,JUEGOS PS3,16800.0,"16.800,00",24024.0,"24.024,00",16800.0,"16.800,00",4004.0,"4.004,00",6,ARS,https://mdqstore.com/producto/call-of-duty-black-ops-2-ing/,1
+MDQ Store,Call of Duty: Black Ops 2 (ESP),Juegos PS3,JUEGOS PS3,18500.0,"18.500,00",26455.0,"26.455,00",18500.0,"18.500,00",4409.17,"4.409,17",6,ARS,https://mdqstore.com/producto/call-of-duty-black-ops-2-esp/,1
+MDQ Store,Call of Duty: Black Ops 1 (ING),Juegos PS3,JUEGOS PS3,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/call-of-duty-black-ops-1-ing/,1
+MDQ Store,Call of Duty: Black Ops 1 (ESP),Juegos PS3,JUEGOS PS3,21500.0,"21.500,00",30745.0,"30.745,00",21500.0,"21.500,00",5124.17,"5.124,17",6,ARS,https://mdqstore.com/producto/call-of-duty-black-ops-1-esp/,1
+MDQ Store,Alien: Colonial Marines,Juegos PS3,JUEGOS PS3,16500.0,"16.500,00",23595.0,"23.595,00",16500.0,"16.500,00",3932.5,"3.932,50",6,ARS,https://mdqstore.com/producto/alien-colonial-marines/,1
+MDQ Store,Alien: Isolation,Juegos PS3,JUEGOS PS3,15500.0,"15.500,00",22165.0,"22.165,00",15500.0,"15.500,00",3694.17,"3.694,17",6,ARS,https://mdqstore.com/producto/alien-isolation/,1
+MDQ Store,Army of Two: The Devils Cartel,Juegos PS3,JUEGOS PS3,16500.0,"16.500,00",23595.0,"23.595,00",16500.0,"16.500,00",3932.5,"3.932,50",6,ARS,https://mdqstore.com/producto/army-of-two-the-devils-cartel/,1
+MDQ Store,Assassins Creed Rogue,Juegos PS3,JUEGOS PS3,15800.0,"15.800,00",22594.0,"22.594,00",15800.0,"15.800,00",3765.67,"3.765,67",6,ARS,https://mdqstore.com/producto/assassins-creed-rogue/,1
+MDQ Store,Assassins Creed Heritage Collection,Juegos PS3,JUEGOS PS3,18500.0,"18.500,00",26455.0,"26.455,00",18500.0,"18.500,00",4409.17,"4.409,17",6,ARS,https://mdqstore.com/producto/assassins-creed-heritage-collection/,1
+MDQ Store,Attack on Titan (SOLO INGLES),Juegos PS3,JUEGOS PS3,17500.0,"17.500,00",25025.0,"25.025,00",17500.0,"17.500,00",4170.83,"4.170,83",6,ARS,https://mdqstore.com/producto/attack-on-titan-solo-ingles/,1
+MDQ Store,Batman Arkham Collection,Juegos PS3,JUEGOS PS3,16500.0,"16.500,00",23595.0,"23.595,00",16500.0,"16.500,00",3932.5,"3.932,50",6,ARS,https://mdqstore.com/producto/batman-arkham-collection/,1
+MDQ Store,Battlefield Hardline,Juegos PS3,JUEGOS PS3,17500.0,"17.500,00",25025.0,"25.025,00",17500.0,"17.500,00",4170.83,"4.170,83",6,ARS,https://mdqstore.com/producto/battlefield-hardline/,1
+MDQ Store,Battlefield 3,Juegos PS3,JUEGOS PS3,17500.0,"17.500,00",25025.0,"25.025,00",17500.0,"17.500,00",4170.83,"4.170,83",6,ARS,https://mdqstore.com/producto/battlefield-3/,1
+MDQ Store,Battlefield 4 (Offline),Juegos PS3,JUEGOS PS3,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/battlefield-4/,1
+MDQ Store,Bioshock Trilogy,Juegos PS3,JUEGOS PS3,16500.0,"16.500,00",23595.0,"23.595,00",16500.0,"16.500,00",3932.5,"3.932,50",6,ARS,https://mdqstore.com/producto/bioshock-trilogy/,1
+MDQ Store,Bolt Disney,Juegos PS3,JUEGOS PS3,15500.0,"15.500,00",22165.0,"22.165,00",15500.0,"15.500,00",3694.17,"3.694,17",6,ARS,https://mdqstore.com/producto/bolt-disney/,1
+MDQ Store,Beyond Two Souls (INGLES),Juegos PS3,JUEGOS PS3,16500.0,"16.500,00",23595.0,"23.595,00",16500.0,"16.500,00",3932.5,"3.932,50",6,ARS,https://mdqstore.com/producto/beyond-two-souls-ingles/,1
+MDQ Store,Beyond Two Souls (ESPAÑOL),Juegos PS3,JUEGOS PS3,18500.0,"18.500,00",26455.0,"26.455,00",18500.0,"18.500,00",4409.17,"4.409,17",6,ARS,https://mdqstore.com/producto/beyond-two-souls-espanol/,1
+MDQ Store,Mortal Kombat 9: Komplete Edition,Juegos PS3,JUEGOS PS3,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/mortal-kombat-9-komplete-edition/,1
+MDQ Store,GTA V PS4,Juegos PS4,JUEGOS PS4,17500.0,"17.500,00",25025.0,"25.025,00",17500.0,"17.500,00",4170.83,"4.170,83",6,ARS,https://mdqstore.com/producto/gta-v-ps4/,1
+MDQ Store,EA SPORTS FC 24,Juegos PS4,JUEGOS PS4,30500.0,"30.500,00",43615.0,"43.615,00",30500.0,"30.500,00",7269.17,"7.269,17",6,ARS,https://mdqstore.com/producto/ea-sports-fc-24/,1
+MDQ Store,EA SPORTS FC 25 PS4,Juegos PS4,JUEGOS PS4,24999.0,"24.999,00",35748.57,"35.748,57",24999.0,"24.999,00",5958.1,"5.958,10",6,ARS,https://mdqstore.com/producto/ea-sports-fc-25-ps4/,1
+MDQ Store,EA SPORTS FC 26 PS4,Juegos PS4,JUEGOS PS4,29999.0,"29.999,00",42898.57,"42.898,57",29999.0,"29.999,00",7149.76,"7.149,76",6,ARS,https://mdqstore.com/producto/ea-sports-fc-26-preventa/,1
+MDQ Store,Red Dead Redeption 2,Juegos PS4,JUEGOS PS4,18900.0,"18.900,00",27027.0,"27.027,00",18900.0,"18.900,00",4504.5,"4.504,50",6,ARS,https://mdqstore.com/producto/red-read-redeption-2/,1
+MDQ Store,EA SPORTS FC 27 PS4,Juegos PS4,JUEGOS PS4,34999.0,"34.999,00",50048.57,"50.048,57",34999.0,"34.999,00",8341.43,"8.341,43",6,ARS,https://mdqstore.com/producto/preventa-ea-sports-fc-27-ps4/,1
+MDQ Store,FIFA 23 (LATINO),Juegos PS4,JUEGOS PS4,35500.0,"35.500,00",50765.0,"50.765,00",35500.0,"35.500,00",8460.83,"8.460,83",6,ARS,https://mdqstore.com/producto/fifa-23-latino/,1
+MDQ Store,Injustice 2,Juegos PS4,JUEGOS PS4,19900.0,"19.900,00",28457.0,"28.457,00",19900.0,"19.900,00",4742.83,"4.742,83",6,ARS,https://mdqstore.com/producto/injustice-2/,1
+MDQ Store,Minecraft PS4 & PS5,Juegos PS4,JUEGOS PS4,19990.0,"19.990,00",28585.7,"28.585,70",19990.0,"19.990,00",4764.28,"4.764,28",6,ARS,https://mdqstore.com/producto/minecraft/,1
+MDQ Store,Mortal Kombat 11 Ultimate PS4,Juegos PS4,JUEGOS PS4,14500.0,"14.500,00",20735.0,"20.735,00",14500.0,"14.500,00",3455.83,"3.455,83",6,ARS,https://mdqstore.com/producto/mortal-kombat-11-ultimate/,1
+MDQ Store,Resident Evil 4 Remake,Juegos PS4,JUEGOS PS4,25900.0,"25.900,00",37037.0,"37.037,00",25900.0,"25.900,00",6172.83,"6.172,83",6,ARS,https://mdqstore.com/producto/revil4-remake/,1
+MDQ Store,F1® 24,Juegos PS4,JUEGOS PS4,42800.0,"42.800,00",61204.0,"61.204,00",42800.0,"42.800,00",10200.67,"10.200,67",6,ARS,https://mdqstore.com/producto/f1-24/,1
+MDQ Store,God of War 4,Juegos PS4,JUEGOS PS4,29880.0,"29.880,00",42728.4,"42.728,40",29880.0,"29.880,00",7121.4,"7.121,40",6,ARS,https://mdqstore.com/producto/god-of-war/,1
+MDQ Store,FIFA 22,Juegos PS4,JUEGOS PS4,38900.0,"38.900,00",55627.0,"55.627,00",38900.0,"38.900,00",9271.17,"9.271,17",6,ARS,https://mdqstore.com/producto/fifa-22/,1
+MDQ Store,Cuphead,Juegos PS4,JUEGOS PS4,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/cuphead/,1
+MDQ Store,Gran Turismo 7 PS4,Juegos PS4,JUEGOS PS4,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/gran-turismo-7/,1
+MDQ Store,It Takes Two,Juegos PS4,JUEGOS PS4,39700.0,"39.700,00",56771.0,"56.771,00",39700.0,"39.700,00",9461.83,"9.461,83",6,ARS,https://mdqstore.com/producto/it-takes-two/,1
+MDQ Store,NBA 2K24,Juegos PS4,JUEGOS PS4,38890.0,"38.890,00",55612.7,"55.612,70",38890.0,"38.890,00",9268.78,"9.268,78",6,ARS,https://mdqstore.com/producto/nba-2k24/,1
+MDQ Store,FIFA 23 (GALLEGO),Juegos PS4,JUEGOS PS4,29900.0,"29.900,00",42757.0,"42.757,00",29900.0,"29.900,00",7126.17,"7.126,17",6,ARS,https://mdqstore.com/producto/fifa-23-gallego/,1
+MDQ Store,Ufc 4 PS4 & PS5,Juegos PS4,JUEGOS PS4,38500.0,"38.500,00",55055.0,"55.055,00",38500.0,"38.500,00",9175.83,"9.175,83",6,ARS,https://mdqstore.com/producto/ufc-4/,1
+MDQ Store,Call of Duty®: Modern Warfare® III PS4,Juegos PS4,JUEGOS PS4,35999.0,"35.999,00",51478.57,"51.478,57",35999.0,"35.999,00",8579.76,"8.579,76",6,ARS,https://mdqstore.com/producto/call-of-duty-modern-warfare-iii/,1
+MDQ Store,NBA 2K23,Juegos PS4,JUEGOS PS4,35500.0,"35.500,00",50765.0,"50.765,00",35500.0,"35.500,00",8460.83,"8.460,83",6,ARS,https://mdqstore.com/producto/nba-2k23-2/,1
+MDQ Store,The Last of us Part 2,Juegos PS4,JUEGOS PS4,28999.0,"28.999,00",41468.57,"41.468,57",28999.0,"28.999,00",6911.43,"6.911,43",6,ARS,https://mdqstore.com/producto/the-last-of-us-part-2/,1
+MDQ Store,F1 2022,Juegos PS4,JUEGOS PS4,37500.0,"37.500,00",53625.0,"53.625,00",37500.0,"37.500,00",8937.5,"8.937,50",6,ARS,https://mdqstore.com/producto/f1-2020/,1
+MDQ Store,A Way Out,Juegos PS4,JUEGOS PS4,37900.0,"37.900,00",54197.0,"54.197,00",37900.0,"37.900,00",9032.83,"9.032,83",6,ARS,https://mdqstore.com/producto/a-way-out/,1
+MDQ Store,Assassins Creed® Mirage PS4,Juegos PS4,JUEGOS PS4,26999.0,"26.999,00",38608.57,"38.608,57",26999.0,"26.999,00",6434.76,"6.434,76",6,ARS,https://mdqstore.com/producto/assassins-creed-mirage/,1
+MDQ Store,God of War Ragnarok,Juegos PS4,JUEGOS PS4,56560.0,"56.560,00",80880.8,"80.880,80",56560.0,"56.560,00",13480.13,"13.480,13",6,ARS,https://mdqstore.com/producto/god-of-war-ragnarok-2/,1
+MDQ Store,Call of Duty®: Modern Warfare® II PS4,Juegos PS4,JUEGOS PS4,28999.0,"28.999,00",41468.57,"41.468,57",28999.0,"28.999,00",6911.43,"6.911,43",6,ARS,https://mdqstore.com/producto/call-of-duty-modern-warfare-ii/,1
+MDQ Store,Marvel Spiderman,Juegos PS4,JUEGOS PS4,37390.0,"37.390,00",53467.7,"53.467,70",37390.0,"37.390,00",8911.28,"8.911,28",6,ARS,https://mdqstore.com/producto/marvel-spiderman/,1
+MDQ Store,The last of us Remastered,Juegos PS4,JUEGOS PS4,38700.0,"38.700,00",55341.0,"55.341,00",38700.0,"38.700,00",9223.5,"9.223,50",6,ARS,https://mdqstore.com/producto/the-last-of-us-remastered/,1
+MDQ Store,The Forest,Juegos PS4,JUEGOS PS4,21300.0,"21.300,00",30459.0,"30.459,00",21300.0,"21.300,00",5076.5,"5.076,50",6,ARS,https://mdqstore.com/producto/the-forest/,1
+MDQ Store,Resident Evil Village,Juegos PS4,JUEGOS PS4,25800.0,"25.800,00",36894.0,"36.894,00",25800.0,"25.800,00",6149.0,"6.149,00",6,ARS,https://mdqstore.com/producto/resident-evil-village/,1
+MDQ Store,Resident Evil 6,Juegos PS4,JUEGOS PS4,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/resident-evil-6/,1
+MDQ Store,Resident Evil 2 Remake,Juegos PS4,JUEGOS PS4,20500.0,"20.500,00",29315.0,"29.315,00",20500.0,"20.500,00",4885.83,"4.885,83",6,ARS,https://mdqstore.com/producto/resident-evil-2-remake/,1
+MDQ Store,Need for speed Payback PS4 & PS5,Juegos PS4,JUEGOS PS4,29250.0,"29.250,00",41827.5,"41.827,50",29250.0,"29.250,00",6971.25,"6.971,25",6,ARS,https://mdqstore.com/producto/need-for-speed-payback/,1
+MDQ Store,Horizon zero dawn,Juegos PS4,JUEGOS PS4,35500.0,"35.500,00",50765.0,"50.765,00",35500.0,"35.500,00",8460.83,"8.460,83",6,ARS,https://mdqstore.com/producto/horizon-zero-dawn/,1
+MDQ Store,Plantas vs Zombies: Garden Warfare 2,Juegos PS4,JUEGOS PS4,18500.0,"18.500,00",26455.0,"26.455,00",18500.0,"18.500,00",4409.17,"4.409,17",6,ARS,https://mdqstore.com/producto/garden-warfare-2/,1
+MDQ Store,NBA 2K26 PS4,Juegos PS4,JUEGOS PS4,68500.0,"68.500,00",97955.0,"97.955,00",68500.0,"68.500,00",16325.83,"16.325,83",6,ARS,https://mdqstore.com/producto/nba-2k26-ps4/,1
+MDQ Store,Call of Duty®: Black Ops 6,Juegos PS4,JUEGOS PS4,29999.0,"29.999,00",42898.57,"42.898,57",29999.0,"29.999,00",7149.76,"7.149,76",6,ARS,https://mdqstore.com/producto/call-of-duty-black-ops-6/,1
+MDQ Store,WWE 2K24,Juegos PS4,JUEGOS PS4,55500.0,"55.500,00",79365.0,"79.365,00",55500.0,"55.500,00",13227.5,"13.227,50",6,ARS,https://mdqstore.com/producto/wwe-2k24/,1
+MDQ Store,Call of Duty®: WWII,Juegos PS4,JUEGOS PS4,22999.0,"22.999,00",32888.57,"32.888,57",22999.0,"22.999,00",5481.43,"5.481,43",6,ARS,https://mdqstore.com/producto/call-of-duty-wwii/,1
+MDQ Store,Rust Console Edition,Juegos PS4,JUEGOS PS4,35500.0,"35.500,00",50765.0,"50.765,00",35500.0,"35.500,00",8460.83,"8.460,83",6,ARS,https://mdqstore.com/producto/rust-console-edition/,1
+MDQ Store,WRC 10,Juegos PS4,JUEGOS PS4,24900.0,"24.900,00",35607.0,"35.607,00",24900.0,"24.900,00",5934.5,"5.934,50",6,ARS,https://mdqstore.com/producto/wrc-10/,1
+MDQ Store,Spiderman Miles Morales,Juegos PS4,JUEGOS PS4,32999.0,"32.999,00",47188.57,"47.188,57",32999.0,"32.999,00",7864.76,"7.864,76",6,ARS,https://mdqstore.com/producto/spiderman-miles-morales/,1
+MDQ Store,Resident Evil 7 Biohazard,Juegos PS4,JUEGOS PS4,21800.0,"21.800,00",31174.0,"31.174,00",21800.0,"21.800,00",5195.67,"5.195,67",6,ARS,https://mdqstore.com/producto/resident-evil-7-biohazard/,1
+MDQ Store,Resident Evil 4,Juegos PS4,JUEGOS PS4,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/resident-evil-4/,1
+MDQ Store,Outlast 2,Juegos PS4,JUEGOS PS4,29500.0,"29.500,00",42185.0,"42.185,00",29500.0,"29.500,00",7030.83,"7.030,83",6,ARS,https://mdqstore.com/producto/outlast-2/,1
+MDQ Store,Need for speed Heat PS4 & PS5,Juegos PS4,JUEGOS PS4,39500.0,"39.500,00",56485.0,"56.485,00",39500.0,"39.500,00",9414.17,"9.414,17",6,ARS,https://mdqstore.com/producto/need-for-speed-heat/,1
+MDQ Store,Need for speed PS4 & PS5,Juegos PS4,JUEGOS PS4,29500.0,"29.500,00",42185.0,"42.185,00",29500.0,"29.500,00",7030.83,"7.030,83",6,ARS,https://mdqstore.com/producto/need-for-speed/,1
+MDQ Store,Naruto shippuden storm 4 PS4,Juegos PS4,JUEGOS PS4,15250.0,"15.250,00",21807.5,"21.807,50",15250.0,"15.250,00",3634.58,"3.634,58",6,ARS,https://mdqstore.com/producto/naruto-shippuden-storm-4/,1
+MDQ Store,Mortal kombat 11,Juegos PS4,JUEGOS PS4,17500.0,"17.500,00",25025.0,"25.025,00",17500.0,"17.500,00",4170.83,"4.170,83",6,ARS,https://mdqstore.com/producto/mortal-kombat-11/,1
+MDQ Store,Dragon Ball Z Kakarot PS4,Juegos PS4,JUEGOS PS4,18500.0,"18.500,00",26455.0,"26.455,00",18500.0,"18.500,00",4409.17,"4.409,17",6,ARS,https://mdqstore.com/producto/dragon-ball-kakarot/,1
+MDQ Store,Dragon ball xenoverse 2,Juegos PS4,JUEGOS PS4,19980.0,"19.980,00",28571.4,"28.571,40",19980.0,"19.980,00",4761.9,"4.761,90",6,ARS,https://mdqstore.com/producto/dragon-ball-xev-2/,1
+MDQ Store,Dragon Ball Fighterz PS4,Juegos PS4,JUEGOS PS4,47200.0,"47.200,00",67496.0,"67.496,00",47200.0,"47.200,00",11249.33,"11.249,33",6,ARS,https://mdqstore.com/producto/dragon-ball-fighterz/,1
+MDQ Store,Days Gone,Juegos PS4,JUEGOS PS4,32900.0,"32.900,00",47047.0,"47.047,00",32900.0,"32.900,00",7841.17,"7.841,17",6,ARS,https://mdqstore.com/producto/days-gone/,1
+MDQ Store,Crash Bandicoot 4 PS4,Juegos PS4,JUEGOS PS4,28500.0,"28.500,00",40755.0,"40.755,00",28500.0,"28.500,00",6792.5,"6.792,50",6,ARS,https://mdqstore.com/producto/crash-bandicoot-4/,1
+MDQ Store,Capitan Tsubasa,Juegos PS4,JUEGOS PS4,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/capitan-tsubasa/,1
+MDQ Store,Assassins Creed Valhalla,Juegos PS4,JUEGOS PS4,28500.0,"28.500,00",40755.0,"40.755,00",28500.0,"28.500,00",6792.5,"6.792,50",6,ARS,https://mdqstore.com/producto/assassins-creed-valhalla/,1
+MDQ Store,NBA 2K25 PS4,Juegos PS4,JUEGOS PS4,68700.0,"68.700,00",98241.0,"98.241,00",68700.0,"68.700,00",16373.5,"16.373,50",6,ARS,https://mdqstore.com/producto/nba-2k25-ps4/,1
+MDQ Store,The Crew Motorfest PS4,Juegos PS4,JUEGOS PS4,18900.0,"18.900,00",27027.0,"27.027,00",18900.0,"18.900,00",4504.5,"4.504,50",6,ARS,https://mdqstore.com/producto/the-crew-motorfest-ps4/,1
+MDQ Store,Bully PS4,Juegos PS4,JUEGOS PS4,18800.0,"18.800,00",26884.0,"26.884,00",18800.0,"18.800,00",4480.67,"4.480,67",6,ARS,https://mdqstore.com/producto/bully-ps4/,1
+MDQ Store,Slime Rancher,Juegos PS4,JUEGOS PS4,18900.0,"18.900,00",27027.0,"27.027,00",18900.0,"18.900,00",4504.5,"4.504,50",6,ARS,https://mdqstore.com/producto/slime-rancher/,1
+MDQ Store,Top Spin 2K25,Juegos PS4,JUEGOS PS4,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/top-spin-2k25/,1
+MDQ Store,MotoGP 23,Juegos PS4,JUEGOS PS4,37900.0,"37.900,00",54197.0,"54.197,00",37900.0,"37.900,00",9032.83,"9.032,83",6,ARS,https://mdqstore.com/producto/motogp-23/,1
+MDQ Store,Dirt Rally 2.0,Juegos PS4,JUEGOS PS4,19999.0,"19.999,00",28598.57,"28.598,57",19999.0,"19.999,00",4766.43,"4.766,43",6,ARS,https://mdqstore.com/producto/dirt-rally-2-0-2/,1
+MDQ Store,Wwe 2K22,Juegos PS4,JUEGOS PS4,39900.0,"39.900,00",57057.0,"57.057,00",39900.0,"39.900,00",9509.5,"9.509,50",6,ARS,https://mdqstore.com/producto/wwe-2k22-2/,1
+MDQ Store,Elden Ring,Juegos PS4,JUEGOS PS4,52990.0,"52.990,00",75775.7,"75.775,70",52990.0,"52.990,00",12629.28,"12.629,28",6,ARS,https://mdqstore.com/producto/elder-ring-ps4/,1
+MDQ Store,Watch dogs 2,Juegos PS4,JUEGOS PS4,35500.0,"35.500,00",50765.0,"50.765,00",35500.0,"35.500,00",8460.83,"8.460,83",6,ARS,https://mdqstore.com/producto/watch-dogs-2/,1
+MDQ Store,Star Wars Battlefront 2,Juegos PS4,JUEGOS PS4,19999.0,"19.999,00",28598.57,"28.598,57",19999.0,"19.999,00",4766.43,"4.766,43",6,ARS,https://mdqstore.com/producto/star-wars-battlefront-2/,1
+MDQ Store,Minecraft Legends,Juegos PS4,JUEGOS PS4,29520.0,"29.520,00",42213.6,"42.213,60",29520.0,"29.520,00",7035.6,"7.035,60",6,ARS,https://mdqstore.com/producto/minecraft-legends/,1
+MDQ Store,Mafia 3 Definitive Edition,Juegos PS4,JUEGOS PS4,31900.0,"31.900,00",45617.0,"45.617,00",31900.0,"31.900,00",7602.83,"7.602,83",6,ARS,https://mdqstore.com/producto/mafia-3-definitive-edition/,1
+MDQ Store,Hogwarts Legacy PS4,Juegos PS4,JUEGOS PS4,16900.0,"16.900,00",24167.0,"24.167,00",16900.0,"16.900,00",4027.83,"4.027,83",6,ARS,https://mdqstore.com/producto/madden-nfl-22/,1
+MDQ Store,Tom Clancy’s Ghost Recon® Wildlands,Juegos PS4,JUEGOS PS4,24500.0,"24.500,00",35035.0,"35.035,00",24500.0,"24.500,00",5839.17,"5.839,17",6,ARS,https://mdqstore.com/producto/ghost-recon-wildlands/,1
+MDQ Store,Gang Beasts,Juegos PS4,JUEGOS PS4,19200.0,"19.200,00",27456.0,"27.456,00",19200.0,"19.200,00",4576.0,"4.576,00",6,ARS,https://mdqstore.com/producto/gang-beast/,1
+MDQ Store,Far cry 5,Juegos PS4,JUEGOS PS4,24500.0,"24.500,00",35035.0,"35.035,00",24500.0,"24.500,00",5839.17,"5.839,17",6,ARS,https://mdqstore.com/producto/far-cry-5/,1
+MDQ Store,Stray,Juegos PS4,JUEGOS PS4,33800.0,"33.800,00",48334.0,"48.334,00",33800.0,"33.800,00",8055.67,"8.055,67",6,ARS,https://mdqstore.com/producto/stray/,1
+MDQ Store,Cyberpunk 2077,Juegos PS4,JUEGOS PS4,46500.0,"46.500,00",66495.0,"66.495,00",46500.0,"46.500,00",11082.5,"11.082,50",6,ARS,https://mdqstore.com/producto/cyberpunk-2077/,1
+MDQ Store,Call of Duty®: Modern Warfare® PS4,Juegos PS4,JUEGOS PS4,19999.0,"19.999,00",28598.57,"28.598,57",19999.0,"19.999,00",4766.43,"4.766,43",6,ARS,https://mdqstore.com/producto/call-of-duty-modern-warfare/,1
+MDQ Store,Battlefield 1,Juegos PS4,JUEGOS PS4,19350.0,"19.350,00",27670.5,"27.670,50",19350.0,"19.350,00",4611.75,"4.611,75",6,ARS,https://mdqstore.com/producto/battlefield-1/,1
+MDQ Store,Batman arkham knight,Juegos PS4,JUEGOS PS4,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/batman-arkham-knight/,1
+MDQ Store,ARK: Survival Evolved,Juegos PS4,JUEGOS PS4,24800.0,"24.800,00",35464.0,"35.464,00",24800.0,"24.800,00",5910.67,"5.910,67",6,ARS,https://mdqstore.com/producto/ark-survival-evolved/,2
+MDQ Store,Call of Duty®: Black Ops 2 PS4,Juegos PS4,JUEGOS PS4,34999.0,"34.999,00",50048.57,"50.048,57",34999.0,"34.999,00",8341.43,"8.341,43",6,ARS,https://mdqstore.com/producto/call-of-duty-black-ops-2-ps4/,2
+MDQ Store,Call of Duty®: Black Ops 7 PS4,Juegos PS4,JUEGOS PS4,39999.0,"39.999,00",57198.57,"57.198,57",39999.0,"39.999,00",9533.1,"9.533,10",6,ARS,https://mdqstore.com/producto/call-of-duty-black-ops-7-ps4/,2
+MDQ Store,WWE 2K25 PS4,Juegos PS4,JUEGOS PS4,39999.0,"39.999,00",57198.57,"57.198,57",39999.0,"39.999,00",9533.1,"9.533,10",6,ARS,https://mdqstore.com/producto/wwe-2k25-ps4/,2
+MDQ Store,TIEBREAK PS4,Juegos PS4,JUEGOS PS4,22900.0,"22.900,00",32747.0,"32.747,00",22900.0,"22.900,00",5457.83,"5.457,83",6,ARS,https://mdqstore.com/producto/tiebreak-ps4/,2
+MDQ Store,Need for Speed™ Rivals,Juegos PS4,JUEGOS PS4,29250.0,"29.250,00",41827.5,"41.827,50",29250.0,"29.250,00",6971.25,"6.971,25",6,ARS,https://mdqstore.com/producto/need-for-speed-rivals/,2
+MDQ Store,Resident Evil 5,Juegos PS4,JUEGOS PS4,19999.0,"19.999,00",28598.57,"28.598,57",19999.0,"19.999,00",4766.43,"4.766,43",6,ARS,https://mdqstore.com/producto/resident-evil-5/,2
+MDQ Store,Bratz™ PS4,Juegos PS4,JUEGOS PS4,26500.0,"26.500,00",37895.0,"37.895,00",26500.0,"26.500,00",6315.83,"6.315,83",6,ARS,https://mdqstore.com/producto/bratz/,2
+MDQ Store,Ratchet & Clank,Juegos PS4,JUEGOS PS4,21500.0,"21.500,00",30745.0,"30.745,00",21500.0,"21.500,00",5124.17,"5.124,17",6,ARS,https://mdqstore.com/producto/ratchet-clank/,2
+MDQ Store,F1® 23,Juegos PS4,JUEGOS PS4,45200.0,"45.200,00",64636.0,"64.636,00",45200.0,"45.200,00",10772.67,"10.772,67",6,ARS,https://mdqstore.com/producto/f1-23/,2
+MDQ Store,Cars 3: Driven to Win,Juegos PS4,JUEGOS PS4,19900.0,"19.900,00",28457.0,"28.457,00",19900.0,"19.900,00",4742.83,"4.742,83",6,ARS,https://mdqstore.com/producto/cars-3-driven-to-win/,2
+MDQ Store,Tom Clancy’s Ghost Recon® Breakpoint,Juegos PS4,JUEGOS PS4,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/ghost-recon-breakpoint/,2
+MDQ Store,Lego Star Wars The Skywalker Saga,Juegos PS4,JUEGOS PS4,21999.0,"21.999,00",31458.57,"31.458,57",21999.0,"21.999,00",5243.1,"5.243,10",6,ARS,https://mdqstore.com/producto/lego-star-wars-the-skywalker-saga/,2
+MDQ Store,Uncharted 4,Juegos PS4,JUEGOS PS4,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/uncharted-4/,2
+MDQ Store,Five Nights at Freddy’s Security Breach,Juegos PS4,JUEGOS PS4,33500.0,"33.500,00",47905.0,"47.905,00",33500.0,"33.500,00",7984.17,"7.984,17",6,ARS,https://mdqstore.com/producto/five-night-at-freddys-security-breach/,2
+MDQ Store,Star Wars Jedi fallen orden,Juegos PS4,JUEGOS PS4,37970.0,"37.970,00",54297.1,"54.297,10",37970.0,"37.970,00",9049.52,"9.049,52",6,ARS,https://mdqstore.com/producto/star-wars-jedi-fallen-orden/,2
+MDQ Store,Sonic Mania,Juegos PS4,JUEGOS PS4,19360.0,"19.360,00",27684.8,"27.684,80",19360.0,"19.360,00",4614.13,"4.614,13",6,ARS,https://mdqstore.com/producto/sonic-mania/,2
+MDQ Store,Resident Evil 3,Juegos PS4,JUEGOS PS4,22500.0,"22.500,00",32175.0,"32.175,00",22500.0,"22.500,00",5362.5,"5.362,50",6,ARS,https://mdqstore.com/producto/resident-evil-3/,2
+MDQ Store,Sonic Frontiers,Juegos PS4,JUEGOS PS4,48900.0,"48.900,00",69927.0,"69.927,00",48900.0,"48.900,00",11654.5,"11.654,50",6,ARS,https://mdqstore.com/producto/sonic-frontiers/,2
+MDQ Store,Mafia: Edición Definitiva,Juegos PS4,JUEGOS PS4,33980.0,"33.980,00",48591.4,"48.591,40",33980.0,"33.980,00",8098.57,"8.098,57",6,ARS,https://mdqstore.com/producto/mafia-edicion-definitiva/,2
+MDQ Store,Lego Batman 3,Juegos PS4,JUEGOS PS4,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/lego-batman-3/,2
+MDQ Store,Horizon Forbidden West,Juegos PS4,JUEGOS PS4,38790.0,"38.790,00",55469.7,"55.469,70",38790.0,"38.790,00",9244.95,"9.244,95",6,ARS,https://mdqstore.com/producto/horizon-forbidden-west/,2
+MDQ Store,Jurassic World Evolution 2,Juegos PS4,JUEGOS PS4,48880.0,"48.880,00",69898.4,"69.898,40",48880.0,"48.880,00",11649.73,"11.649,73",6,ARS,https://mdqstore.com/producto/jurassic-world-evolution-2/,2
+MDQ Store,Ghost of Tsushima Ps4,Juegos PS4,JUEGOS PS4,39900.0,"39.900,00",57057.0,"57.057,00",39900.0,"39.900,00",9509.5,"9.509,50",6,ARS,https://mdqstore.com/producto/ghost-of-tsushima/,2
+MDQ Store,Far cry 4,Juegos PS4,JUEGOS PS4,19900.0,"19.900,00",28457.0,"28.457,00",19900.0,"19.900,00",4742.83,"4.742,83",6,ARS,https://mdqstore.com/producto/farcry-4/,2
+MDQ Store,Dragon ball xenoverse XV,Juegos PS4,JUEGOS PS4,19300.0,"19.300,00",27599.0,"27.599,00",19300.0,"19.300,00",4599.83,"4.599,83",6,ARS,https://mdqstore.com/producto/dragon-ball-xenoverse-xv/,2
+MDQ Store,DOOM,Juegos PS4,JUEGOS PS4,19300.0,"19.300,00",27599.0,"27.599,00",19300.0,"19.300,00",4599.83,"4.599,83",6,ARS,https://mdqstore.com/producto/doom/,2
+MDQ Store,Detroit Became Humane,Juegos PS4,JUEGOS PS4,19390.0,"19.390,00",27727.7,"27.727,70",19390.0,"19.390,00",4621.28,"4.621,28",6,ARS,https://mdqstore.com/producto/detroit-become-humane/,2
+MDQ Store,Crash™ Team Racing Nitro-Fueled,Juegos PS4,JUEGOS PS4,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/crash-team-racing/,2
+MDQ Store,Crash bandicoot n-sane trilogy,Juegos PS4,JUEGOS PS4,22500.0,"22.500,00",32175.0,"32.175,00",22500.0,"22.500,00",5362.5,"5.362,50",6,ARS,https://mdqstore.com/producto/crash-bandicoot-trilogy/,2
+MDQ Store,Assassins Creed Origins,Juegos PS4,JUEGOS PS4,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/assassins-creed-origins/,2
+MDQ Store,AO Tennis 2,Juegos PS4,JUEGOS PS4,42980.0,"42.980,00",61461.4,"61.461,40",42980.0,"42.980,00",10243.57,"10.243,57",6,ARS,https://mdqstore.com/producto/ao-tennis-2/,2
+MDQ Store,Back 4 Blood,Juegos PS4,JUEGOS PS4,42890.0,"42.890,00",61332.7,"61.332,70",42890.0,"42.890,00",10222.12,"10.222,12",6,ARS,https://mdqstore.com/producto/back-4-block/,2
+MDQ Store,Tomb Raider: Definitive Survivor Trilogy PS4,Juegos PS4,JUEGOS PS4,12333.0,"12.333,00",17636.19,"17.636,19",12333.0,"12.333,00",2939.37,"2.939,37",6,ARS,https://mdqstore.com/producto/tomb-raider-definitive-survivor-trilogy-ps4/,2
+MDQ Store,Marvel’s Midnight Suns PS4,Juegos PS4,JUEGOS PS4,21580.0,"21.580,00",30859.4,"30.859,40",21580.0,"21.580,00",5143.23,"5.143,23",6,ARS,https://mdqstore.com/producto/marvels-midnight-suns-ps4/,2
+MDQ Store,UNCHARTED The Nathan Drake Collection PS4,Juegos PS4,JUEGOS PS4,12380.0,"12.380,00",17703.4,"17.703,40",12380.0,"12.380,00",2950.57,"2.950,57",6,ARS,https://mdqstore.com/producto/uncharted-the-nathan-drake-collection-ps4/,2
+MDQ Store,Red Dead Redemption + Red Dead Redemption 2 PS4,Juegos PS4,JUEGOS PS4,39800.0,"39.800,00",56914.0,"56.914,00",39800.0,"39.800,00",9485.67,"9.485,67",6,ARS,https://mdqstore.com/producto/red-dead-redemption-red-dead-redemption-2-ps4/,2
+MDQ Store,Cuphead & The Delicious Last Course PS4,Juegos PS4,JUEGOS PS4,22500.0,"22.500,00",32175.0,"32.175,00",22500.0,"22.500,00",5362.5,"5.362,50",6,ARS,https://mdqstore.com/producto/cuphead-the-delicious-last-course-ps4/,2
+MDQ Store,EA SPORTS FC 27 ULTIMATE PS4,Juegos PS4,JUEGOS PS4,62500.0,"62.500,00",89375.0,"89.375,00",62500.0,"62.500,00",14895.83,"14.895,83",6,ARS,https://mdqstore.com/producto/preventa-ea-sports-fc-27-acceso-anticipado-ps4/,2
+MDQ Store,FC 26 + PS PLUS 12 MESES ESSENTIAL PS4,Juegos PS4,JUEGOS PS4,84999.0,"84.999,00",121548.57,"121.548,57",84999.0,"84.999,00",20258.1,"20.258,10",6,ARS,https://mdqstore.com/producto/fc-26-ps-plus-12-meses-essential-ps4/,2
+MDQ Store,MXGP – The Official Motocross Videogame PS4 & PS5,Juegos PS4,JUEGOS PS4,29900.0,"29.900,00",42757.0,"42.757,00",29900.0,"29.900,00",7126.17,"7.126,17",6,ARS,https://mdqstore.com/producto/mxgp-the-official-motocross-videogame-ps4-ps5/,2
+MDQ Store,OneShot: World PS4 & PS5,Juegos PS4,JUEGOS PS4,29900.0,"29.900,00",42757.0,"42.757,00",29900.0,"29.900,00",7126.17,"7.126,17",6,ARS,https://mdqstore.com/producto/oneshot-world-ps4-ps5/,2
+MDQ Store,Dakar 18 PS4 & PS5,Juegos PS4,JUEGOS PS4,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/dakar-18-ps4-ps5/,2
+MDQ Store,inFAMOUS Second Son PS4 & PS5,Juegos PS4,JUEGOS PS4,19900.0,"19.900,00",28457.0,"28.457,00",19900.0,"19.900,00",4742.83,"4.742,83",6,ARS,https://mdqstore.com/producto/infamous-second-son-ps4-ps5/,2
+MDQ Store,The Texas Chain Saw Massacre PS4 & PS5,Juegos PS4,JUEGOS PS4,19900.0,"19.900,00",28457.0,"28.457,00",19900.0,"19.900,00",4742.83,"4.742,83",6,ARS,https://mdqstore.com/producto/the-texas-chain-saw-massacre-ps4-ps5/,2
+MDQ Store,The Quarry PS4 & PS5,Juegos PS4,JUEGOS PS4,27500.0,"27.500,00",39325.0,"39.325,00",27500.0,"27.500,00",6554.17,"6.554,17",6,ARS,https://mdqstore.com/producto/the-quarry-ps4-ps5/,2
+MDQ Store,Trackmania Turbo PS4 & PS5,Juegos PS4,JUEGOS PS4,26500.0,"26.500,00",37895.0,"37.895,00",26500.0,"26.500,00",6315.83,"6.315,83",6,ARS,https://mdqstore.com/producto/trackmania-turbo-ps4-ps5/,2
+MDQ Store,Paw Patrol La poderosa patrulla CANINA salva Bahía Aventura PS4 & PS5,Juegos PS4,JUEGOS PS4,29500.0,"29.500,00",42185.0,"42.185,00",29500.0,"29.500,00",7030.83,"7.030,83",6,ARS,https://mdqstore.com/producto/paw-patrol-la-poderosa-patrulla-canina-salva-bahia-aventura-ps4-ps5/,2
+MDQ Store,ALAN WAKE REMASTERED PS4 & PS5,Juegos PS4,JUEGOS PS4,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/alan-wake-remastered-ps4-ps5/,2
+MDQ Store,MONSTER HUNTER: WORLD™ PS4 & PS5,Juegos PS4,JUEGOS PS4,18900.0,"18.900,00",27027.0,"27.027,00",18900.0,"18.900,00",4504.5,"4.504,50",6,ARS,https://mdqstore.com/producto/monster-hunter-world-ps4-ps5/,2
+MDQ Store,Blood & Truth VR PS4 & PS5,Juegos PS4,JUEGOS PS4,38500.0,"38.500,00",55055.0,"55.055,00",38500.0,"38.500,00",9175.83,"9.175,83",6,ARS,https://mdqstore.com/producto/blood-truth-vr-ps4-ps5/,2
+MDQ Store,VR Ping Pong PS4 & PS5,Juegos PS4,JUEGOS PS4,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/vr-ping-pong-ps4-ps5/,2
+MDQ Store,No Man’s Sky PS4 & PS5,Juegos PS4,JUEGOS PS4,45500.0,"45.500,00",65065.0,"65.065,00",45500.0,"45.500,00",10844.17,"10.844,17",6,ARS,https://mdqstore.com/producto/no-mans-sky-ps4-ps5/,2
+MDQ Store,INAZUMA ELEVEN: Heroes’ Victory Road  PS4 & PS5,Juegos PS4,JUEGOS PS4,59500.0,"59.500,00",85085.0,"85.085,00",59500.0,"59.500,00",14180.83,"14.180,83",6,ARS,https://mdqstore.com/producto/inazuma-eleven-heroes-victory-road-ps4-ps5/,2
+MDQ Store,Wobbly Life PS4,Juegos PS4,JUEGOS PS4,19900.0,"19.900,00",28457.0,"28.457,00",19900.0,"19.900,00",4742.83,"4.742,83",6,ARS,https://mdqstore.com/producto/wobbly-life-ps4/,2
+MDQ Store,Mortal Kombat: Legacy Kollection PS4,Juegos PS4,JUEGOS PS4,49900.0,"49.900,00",71357.0,"71.357,00",49900.0,"49.900,00",11892.83,"11.892,83",6,ARS,https://mdqstore.com/producto/mortal-kombat-legacy-kollection-ps4/,2
+MDQ Store,Tony Hawk’s™ Pro Skater™ 3+4 PS4,Juegos PS4,JUEGOS PS4,59990.0,"59.990,00",85785.7,"85.785,70",59990.0,"59.990,00",14297.62,"14.297,62",6,ARS,https://mdqstore.com/producto/tony-hawks-pro-skater-34-ps4/,2
+MDQ Store,Tralalero Tralala™: Battle Royale PS4,Juegos PS4,JUEGOS PS4,16500.0,"16.500,00",23595.0,"23.595,00",16500.0,"16.500,00",3932.5,"3.932,50",6,ARS,https://mdqstore.com/producto/tralalero-tralala-battle-royale-ps4/,2
+MDQ Store,Prince of Persia The Lost Crown PS4,Juegos PS4,JUEGOS PS4,43700.0,"43.700,00",62491.0,"62.491,00",43700.0,"43.700,00",10415.17,"10.415,17",6,ARS,https://mdqstore.com/producto/prince-of-persia-the-lost-crown-ps4/,2
+MDQ Store,Mafia Trilogía,Juegos PS4,JUEGOS PS4,18800.0,"18.800,00",26884.0,"26.884,00",18800.0,"18.800,00",4480.67,"4.480,67",6,ARS,https://mdqstore.com/producto/mafia-trilogia/,2
+MDQ Store,METAL SLUG XX,Juegos PS4,JUEGOS PS4,15500.0,"15.500,00",22165.0,"22.165,00",15500.0,"15.500,00",3694.17,"3.694,17",6,ARS,https://mdqstore.com/producto/metal-slug-xx/,2
+MDQ Store,METAL SLUG 3,Juegos PS4,JUEGOS PS4,19550.0,"19.550,00",27956.5,"27.956,50",19550.0,"19.550,00",4659.42,"4.659,42",6,ARS,https://mdqstore.com/producto/metal-slug-3/,2
+MDQ Store,METAL SLUG ANTHOLOGY™,Juegos PS4,JUEGOS PS4,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/metal-slug-anthology/,2
+MDQ Store,Hollow Knight,Juegos PS4,JUEGOS PS4,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/hollow-knight/,2
+MDQ Store,Overcooked! 2,Juegos PS4,JUEGOS PS4,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/overcooked-2/,2
+MDQ Store,SONIC SUPERSTARS,Juegos PS4,JUEGOS PS4,19999.0,"19.999,00",28598.57,"28.598,57",19999.0,"19.999,00",4766.43,"4.766,43",6,ARS,https://mdqstore.com/producto/sonic-superstars/,2
+MDQ Store,Sonic Origins,Juegos PS4,JUEGOS PS4,34900.0,"34.900,00",49907.0,"49.907,00",34900.0,"34.900,00",8317.83,"8.317,83",6,ARS,https://mdqstore.com/producto/sonic-origins/,2
+MDQ Store,Sonic Colours Ultimate,Juegos PS4,JUEGOS PS4,42800.0,"42.800,00",61204.0,"61.204,00",42800.0,"42.800,00",10200.67,"10.200,67",6,ARS,https://mdqstore.com/producto/sonic-colours-ultimate/,2
+MDQ Store,LEGO® El Hobbit™,Juegos PS4,JUEGOS PS4,21800.0,"21.800,00",31174.0,"31.174,00",21800.0,"21.800,00",5195.67,"5.195,67",6,ARS,https://mdqstore.com/producto/lego-el-hobbit/,2
+MDQ Store,LEGO® NINJAGO® La Película,Juegos PS4,JUEGOS PS4,12900.0,"12.900,00",18447.0,"18.447,00",12900.0,"12.900,00",3074.5,"3.074,50",6,ARS,https://mdqstore.com/producto/lego-ninjago-la-pelicula/,2
+MDQ Store,LEGO® Los Increíbles,Juegos PS4,JUEGOS PS4,13500.0,"13.500,00",19305.0,"19.305,00",13500.0,"13.500,00",3217.5,"3.217,50",6,ARS,https://mdqstore.com/producto/lego-los-increibles/,2
+MDQ Store,LEGO® DC Super-Villains,Juegos PS4,JUEGOS PS4,12250.0,"12.250,00",17517.5,"17.517,50",12250.0,"12.250,00",2919.58,"2.919,58",6,ARS,https://mdqstore.com/producto/lego-dc-super-villains/,2
+MDQ Store,LEGO® CITY Undercover,Juegos PS4,JUEGOS PS4,29500.0,"29.500,00",42185.0,"42.185,00",29500.0,"29.500,00",7030.83,"7.030,83",6,ARS,https://mdqstore.com/producto/lego-city-undercover/,2
+MDQ Store,LEGO® Brawls,Juegos PS4,JUEGOS PS4,22500.0,"22.500,00",32175.0,"32.175,00",22500.0,"22.500,00",5362.5,"5.362,50",6,ARS,https://mdqstore.com/producto/lego-brawls/,2
+MDQ Store,theHunter: Call of the Wild™,Juegos PS4,JUEGOS PS4,21500.0,"21.500,00",30745.0,"30.745,00",21500.0,"21.500,00",5124.17,"5.124,17",6,ARS,https://mdqstore.com/producto/thehunter-call-of-the-wild/,2
+MDQ Store,Subnautica,Juegos PS4,JUEGOS PS4,22900.0,"22.900,00",32747.0,"32.747,00",22900.0,"22.900,00",5457.83,"5.457,83",6,ARS,https://mdqstore.com/producto/subnautica/,2
+MDQ Store,Red Dead Redemption,Juegos PS4,JUEGOS PS4,49900.0,"49.900,00",71357.0,"71.357,00",49900.0,"49.900,00",11892.83,"11.892,83",6,ARS,https://mdqstore.com/producto/red-dead-redemption/,2
+MDQ Store,Mortal Kombat X,Juegos PS4,JUEGOS PS4,19800.0,"19.800,00",28314.0,"28.314,00",19800.0,"19.800,00",4719.0,"4.719,00",6,ARS,https://mdqstore.com/producto/mortal-kombat-x/,2
+MDQ Store,MotoGP™24,Juegos PS4,JUEGOS PS4,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/motogp24/,2
+MDQ Store,Human Fall Flat,Juegos PS4,JUEGOS PS4,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/human-fall-flat/,2
+MDQ Store,HOT WHEELS UNLEASHED™,Juegos PS4,JUEGOS PS4,35500.0,"35.500,00",50765.0,"50.765,00",35500.0,"35.500,00",8460.83,"8.460,83",6,ARS,https://mdqstore.com/producto/hot-wheels-unleashed/,3
+MDQ Store,Hello Neighbor 2,Juegos PS4,JUEGOS PS4,35500.0,"35.500,00",50765.0,"50.765,00",35500.0,"35.500,00",8460.83,"8.460,83",6,ARS,https://mdqstore.com/producto/2737/,3
+MDQ Store,God of War III Remastered,Juegos PS4,JUEGOS PS4,28900.0,"28.900,00",41327.0,"41.327,00",28900.0,"28.900,00",6887.83,"6.887,83",6,ARS,https://mdqstore.com/producto/god-of-war-iii-remastered/,3
+MDQ Store,Call of Duty®: Black Ops III – Zombies Chronicles,Juegos PS4,JUEGOS PS4,55550.0,"55.550,00",79436.5,"79.436,50",55550.0,"55.550,00",13239.42,"13.239,42",6,ARS,https://mdqstore.com/producto/call-of-duty-black-ops-iii-zombies-chronicles/,3
+MDQ Store,STREET FIGHTER 6 PS4,Juegos PS4,JUEGOS PS4,23500.0,"23.500,00",33605.0,"33.605,00",23500.0,"23.500,00",5600.83,"5.600,83",6,ARS,https://mdqstore.com/producto/street-fighter-6/,3
+MDQ Store,Dying Light 2 Stay Human,Juegos PS4,JUEGOS PS4,26500.0,"26.500,00",37895.0,"37.895,00",26500.0,"26.500,00",6315.83,"6.315,83",6,ARS,https://mdqstore.com/producto/dying-light-2-stay-human/,3
+MDQ Store,LOST SPHEAR,Juegos PS4,JUEGOS PS4,19250.0,"19.250,00",27527.5,"27.527,50",19250.0,"19.250,00",4587.92,"4.587,92",6,ARS,https://mdqstore.com/producto/lost-sphear/,3
+MDQ Store,Titanfall™ 2,Juegos PS4,JUEGOS PS4,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/titanfall-2/,3
+MDQ Store,Assetto Corsa,Juegos PS4,JUEGOS PS4,33890.0,"33.890,00",48462.7,"48.462,70",33890.0,"33.890,00",8077.12,"8.077,12",6,ARS,https://mdqstore.com/producto/assetto-corsa/,3
+MDQ Store,Guardianes de la Noche -Kimetsu no Yaiba- Las Crónicas de Hinokami,Juegos PS4,JUEGOS PS4,42680.0,"42.680,00",61032.4,"61.032,40",42680.0,"42.680,00",10172.07,"10.172,07",6,ARS,https://mdqstore.com/producto/demon-slayer/,3
+MDQ Store,Diablo IV,Juegos PS4,JUEGOS PS4,49990.0,"49.990,00",71485.7,"71.485,70",49990.0,"49.990,00",11914.28,"11.914,28",6,ARS,https://mdqstore.com/producto/diablo-iv/,3
+MDQ Store,Dead Island 2 PS4,Juegos PS4,JUEGOS PS4,14999.0,"14.999,00",21448.57,"21.448,57",14999.0,"14.999,00",3574.76,"3.574,76",6,ARS,https://mdqstore.com/producto/dead-island-2/,3
+MDQ Store,World War Z: Aftermath,Juegos PS4,JUEGOS PS4,35650.0,"35.650,00",50979.5,"50.979,50",35650.0,"35.650,00",8496.58,"8.496,58",6,ARS,https://mdqstore.com/producto/world-war-z-aftermath/,3
+MDQ Store,Watch dogs Legion,Juegos PS4,JUEGOS PS4,33900.0,"33.900,00",48477.0,"48.477,00",33900.0,"33.900,00",8079.5,"8.079,50",6,ARS,https://mdqstore.com/producto/watch-dogs-legion/,3
+MDQ Store,Wasteland 3,Juegos PS4,JUEGOS PS4,36950.0,"36.950,00",52838.5,"52.838,50",36950.0,"36.950,00",8806.42,"8.806,42",6,ARS,https://mdqstore.com/producto/wasteland-3/,3
+MDQ Store,Tony Hawks Pro Skater 1 y 2,Juegos PS4,JUEGOS PS4,41200.0,"41.200,00",58916.0,"58.916,00",41200.0,"41.200,00",9819.33,"9.819,33",6,ARS,https://mdqstore.com/producto/tony-hawks-pro-skater-1-y-2/,3
+MDQ Store,The Witcher 3,Juegos PS4,JUEGOS PS4,31500.0,"31.500,00",45045.0,"45.045,00",31500.0,"31.500,00",7507.5,"7.507,50",6,ARS,https://mdqstore.com/producto/the-witcher-3/,3
+MDQ Store,The crew 2,Juegos PS4,JUEGOS PS4,46300.0,"46.300,00",66209.0,"66.209,00",46300.0,"46.300,00",11034.83,"11.034,83",6,ARS,https://mdqstore.com/producto/the-crew-2/,3
+MDQ Store,Tennis world tour 2,Juegos PS4,JUEGOS PS4,38900.0,"38.900,00",55627.0,"55.627,00",38900.0,"38.900,00",9271.17,"9.271,17",6,ARS,https://mdqstore.com/producto/tennis-world-tour-2/,3
+MDQ Store,Rayman Legends,Juegos PS4,JUEGOS PS4,19850.0,"19.850,00",28385.5,"28.385,50",19850.0,"19.850,00",4730.92,"4.730,92",6,ARS,https://mdqstore.com/producto/rayman-legends/,3
+MDQ Store,Rainbow six siege,Juegos PS4,JUEGOS PS4,28500.0,"28.500,00",40755.0,"40.755,00",28500.0,"28.500,00",6792.5,"6.792,50",6,ARS,https://mdqstore.com/producto/rainbow-six-siege/,3
+MDQ Store,Jurassic World Evolution,Juegos PS4,JUEGOS PS4,24500.0,"24.500,00",35035.0,"35.035,00",24500.0,"24.500,00",5839.17,"5.839,17",6,ARS,https://mdqstore.com/producto/jurassic-world-evolution/,3
+MDQ Store,Outriders,Juegos PS4,JUEGOS PS4,23500.0,"23.500,00",33605.0,"33.605,00",23500.0,"23.500,00",5600.83,"5.600,83",6,ARS,https://mdqstore.com/producto/outriders/,3
+MDQ Store,Outlast,Juegos PS4,JUEGOS PS4,19999.0,"19.999,00",28598.57,"28.598,57",19999.0,"19.999,00",4766.43,"4.766,43",6,ARS,https://mdqstore.com/producto/outlast/,3
+MDQ Store,WWE 2K23,Juegos PS4,JUEGOS PS4,42800.0,"42.800,00",61204.0,"61.204,00",42800.0,"42.800,00",10200.67,"10.200,67",6,ARS,https://mdqstore.com/producto/nioh-2/,3
+MDQ Store,Nba 2K22,Juegos PS4,JUEGOS PS4,35200.0,"35.200,00",50336.0,"50.336,00",35200.0,"35.200,00",8389.33,"8.389,33",6,ARS,https://mdqstore.com/producto/nba-2k22/,3
+MDQ Store,Farming Simulator 22,Juegos PS4,JUEGOS PS4,35900.0,"35.900,00",51337.0,"51.337,00",35900.0,"35.900,00",8556.17,"8.556,17",6,ARS,https://mdqstore.com/producto/farmingsimulator22/,3
+MDQ Store,Naruto shinobi striker,Juegos PS4,JUEGOS PS4,19900.0,"19.900,00",28457.0,"28.457,00",19900.0,"19.900,00",4742.83,"4.742,83",6,ARS,https://mdqstore.com/producto/naruto-shinobi-striker/,3
+MDQ Store,Mortal kombat xl,Juegos PS4,JUEGOS PS4,19800.0,"19.800,00",28314.0,"28.314,00",19800.0,"19.800,00",4719.0,"4.719,00",6,ARS,https://mdqstore.com/producto/mortal-kombat-xl/,3
+MDQ Store,DRAGON BALL THE BREAKERS,Juegos PS4,JUEGOS PS4,19800.0,"19.800,00",28314.0,"28.314,00",19800.0,"19.800,00",4719.0,"4.719,00",6,ARS,https://mdqstore.com/producto/little-nightmares-2/,3
+MDQ Store,Lego Super heroes 2,Juegos PS4,JUEGOS PS4,13500.0,"13.500,00",19305.0,"19.305,00",13500.0,"13.500,00",3217.5,"3.217,50",6,ARS,https://mdqstore.com/producto/lego-super-heroes-2/,3
+MDQ Store,Lego Jurassic World,Juegos PS4,JUEGOS PS4,18700.0,"18.700,00",26741.0,"26.741,00",18700.0,"18.700,00",4456.83,"4.456,83",6,ARS,https://mdqstore.com/producto/lego-jurassic-world/,3
+MDQ Store,Lego Star Wars: The Force Awakens,Juegos PS4,JUEGOS PS4,18900.0,"18.900,00",27027.0,"27.027,00",18900.0,"18.900,00",4504.5,"4.504,50",6,ARS,https://mdqstore.com/producto/lego-star-wars/,3
+MDQ Store,LEGO® Marvel’s Avengers,Juegos PS4,JUEGOS PS4,19800.0,"19.800,00",28314.0,"28.314,00",19800.0,"19.800,00",4719.0,"4.719,00",6,ARS,https://mdqstore.com/producto/lego-avengers/,3
+MDQ Store,Jump Force,Juegos PS4,JUEGOS PS4,42500.0,"42.500,00",60775.0,"60.775,00",42500.0,"42.500,00",10129.17,"10.129,17",6,ARS,https://mdqstore.com/producto/just-force/,3
+MDQ Store,Immortal Fenyx Rising,Juegos PS4,JUEGOS PS4,42500.0,"42.500,00",60775.0,"60.775,00",42500.0,"42.500,00",10129.17,"10.129,17",6,ARS,https://mdqstore.com/producto/immortal-fenyx-rising/,3
+MDQ Store,Gta Trilogy Definitive Edition,Juegos PS4,JUEGOS PS4,47990.0,"47.990,00",68625.7,"68.625,70",47990.0,"47.990,00",11437.62,"11.437,62",6,ARS,https://mdqstore.com/producto/gta-trilogy-definitive-edition/,3
+MDQ Store,SnowRunner,Juegos PS4,JUEGOS PS4,28500.0,"28.500,00",40755.0,"40.755,00",28500.0,"28.500,00",6792.5,"6.792,50",6,ARS,https://mdqstore.com/producto/snowrunner/,3
+MDQ Store,Far cry 6,Juegos PS4,JUEGOS PS4,18500.0,"18.500,00",26455.0,"26.455,00",18500.0,"18.500,00",4409.17,"4.409,17",6,ARS,https://mdqstore.com/producto/far-cry-6/,3
+MDQ Store,Fallout 4,Juegos PS4,JUEGOS PS4,20990.0,"20.990,00",30015.7,"30.015,70",20990.0,"20.990,00",5002.62,"5.002,62",6,ARS,https://mdqstore.com/producto/fallout-4/,3
+MDQ Store,Ace Combat™ 7: Skies Unknown,Juegos PS4,JUEGOS PS4,28900.0,"28.900,00",41327.0,"41.327,00",28900.0,"28.900,00",6887.83,"6.887,83",6,ARS,https://mdqstore.com/producto/ace-combat-7-skies-unknown/,3
+MDQ Store,Plantas vs Zombies: Battle for Neighborville,Juegos PS4,JUEGOS PS4,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/plantas-vs-zombies-battle-for-neighborville/,3
+MDQ Store,FIFA 21,Juegos PS4,JUEGOS PS4,37500.0,"37.500,00",53625.0,"53.625,00",37500.0,"37.500,00",8937.5,"8.937,50",6,ARS,https://mdqstore.com/producto/fifa-21/,3
+MDQ Store,Doom Eternal,Juegos PS4,JUEGOS PS4,21500.0,"21.500,00",30745.0,"30.745,00",21500.0,"21.500,00",5124.17,"5.124,17",6,ARS,https://mdqstore.com/producto/doom-eternal/,3
+MDQ Store,DIRT 5,Juegos PS4,JUEGOS PS4,44500.0,"44.500,00",63635.0,"63.635,00",44500.0,"44.500,00",10605.83,"10.605,83",6,ARS,https://mdqstore.com/producto/dirt-5/,3
+MDQ Store,Call of Duty Cold War PS4,Juegos PS4,JUEGOS PS4,19999.0,"19.999,00",28598.57,"28.598,57",19999.0,"19.999,00",4766.43,"4.766,43",6,ARS,https://mdqstore.com/producto/call-of-duty-cold-war/,3
+MDQ Store,Call Of Duty Vanguard,Juegos PS4,JUEGOS PS4,29800.0,"29.800,00",42614.0,"42.614,00",29800.0,"29.800,00",7102.33,"7.102,33",6,ARS,https://mdqstore.com/producto/call-of-duty-vanguard/,3
+MDQ Store,Call of duty black ops 4,Juegos PS4,JUEGOS PS4,19999.0,"19.999,00",28598.57,"28.598,57",19999.0,"19.999,00",4766.43,"4.766,43",6,ARS,https://mdqstore.com/producto/call-of-duty-black-ops-4/,3
+MDQ Store,Borderlands 3,Juegos PS4,JUEGOS PS4,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/borderlands-3/,3
+MDQ Store,Bloodborne,Juegos PS4,JUEGOS PS4,21950.0,"21.950,00",31388.5,"31.388,50",21950.0,"21.950,00",5231.42,"5.231,42",6,ARS,https://mdqstore.com/producto/bloodborne/,3
+MDQ Store,Battlefield V,Juegos PS4,JUEGOS PS4,39360.0,"39.360,00",56284.8,"56.284,80",39360.0,"39.360,00",9380.8,"9.380,80",6,ARS,https://mdqstore.com/producto/battlefield-v/,3
+MDQ Store,Battlefield 2042,Juegos PS4,JUEGOS PS4,48350.0,"48.350,00",69140.5,"69.140,50",48350.0,"48.350,00",11523.42,"11.523,42",6,ARS,https://mdqstore.com/producto/battlefield-2042/,3
+MDQ Store,Assassins Creed Odyssey,Juegos PS4,JUEGOS PS4,24500.0,"24.500,00",35035.0,"35.035,00",24500.0,"24.500,00",5839.17,"5.839,17",6,ARS,https://mdqstore.com/producto/assassins-creed-odyssey/,3
+MDQ Store,Guardians of the Galaxy,Juegos PS4,JUEGOS PS4,48260.0,"48.260,00",69011.8,"69.011,80",48260.0,"48.260,00",11501.97,"11.501,97",6,ARS,https://mdqstore.com/producto/guardians-of-the-galaxy/,3
+MDQ Store,Riders Republic,Juegos PS4,JUEGOS PS4,38880.0,"38.880,00",55598.4,"55.598,40",38880.0,"38.880,00",9266.4,"9.266,40",6,ARS,https://mdqstore.com/producto/riders-republic/,3
+MDQ Store,EA SPORTS FC 26 PS5,Juegos PS5,JUEGOS PS5,25999.0,"25.999,00",37178.57,"37.178,57",25999.0,"25.999,00",6196.43,"6.196,43",6,ARS,https://mdqstore.com/producto/ea-sports-fc-26-preventa-ps5/,1
+MDQ Store,EA SPORTS FC 27 PS5,Juegos PS5,JUEGOS PS5,41999.0,"41.999,00",60058.57,"60.058,57",41999.0,"41.999,00",10009.76,"10.009,76",6,ARS,https://mdqstore.com/producto/preventa-ea-sports-fc-27-ps5/,1
+MDQ Store,GTA VI PS5,Juegos PS5,JUEGOS PS5,78999.0,"78.999,00",112968.57,"112.968,57",78999.0,"78.999,00",18828.1,"18.828,10",6,ARS,https://mdqstore.com/producto/gta-vi-ps5/,1
+MDQ Store,EA SPORTS FC 25 PS5,Juegos PS5,JUEGOS PS5,20999.0,"20.999,00",30028.57,"30.028,57",20999.0,"20.999,00",5004.76,"5.004,76",6,ARS,https://mdqstore.com/producto/ea-sports-fc-25-ps5/,1
+MDQ Store,GTA V PS5,Juegos PS5,JUEGOS PS5,22500.0,"22.500,00",32175.0,"32.175,00",22500.0,"22.500,00",5362.5,"5.362,50",6,ARS,https://mdqstore.com/producto/gta-v-ps5/,1
+MDQ Store,Minecraft PS4 & PS5,Juegos PS5,JUEGOS PS4,19990.0,"19.990,00",28585.7,"28.585,70",19990.0,"19.990,00",4764.28,"4.764,28",6,ARS,https://mdqstore.com/producto/minecraft/,1
+MDQ Store,GTA VI ULTIMATE EDITION PS5,Juegos PS5,JUEGOS PS5,109999.0,"109.999,00",157298.57,"157.298,57",109999.0,"109.999,00",26216.43,"26.216,43",6,ARS,https://mdqstore.com/producto/gta-vi-ultimate-edition-ps5/,1
+MDQ Store,EA SPORTS FC 24 PS5,Juegos PS5,JUEGOS PS5,25600.0,"25.600,00",36608.0,"36.608,00",25600.0,"25.600,00",6101.33,"6.101,33",6,ARS,https://mdqstore.com/producto/ea-sports-fc-24-2/,1
+MDQ Store,Mortal Kombat 11 Ultimate PS5,Juegos PS5,JUEGOS PS5,14900.0,"14.900,00",21307.0,"21.307,00",14900.0,"14.900,00",3551.17,"3.551,17",6,ARS,https://mdqstore.com/producto/mortal-kombat-11-ultimate-2/,1
+MDQ Store,Dying Light: The Beast PS5,Juegos PS5,JUEGOS PS5,39999.0,"39.999,00",57198.57,"57.198,57",39999.0,"39.999,00",9533.1,"9.533,10",6,ARS,https://mdqstore.com/producto/dying-light-the-beast-ps5/,1
+MDQ Store,Call of Duty®: Modern Warfare® III,Juegos PS5,JUEGOS PS5,34500.0,"34.500,00",49335.0,"49.335,00",34500.0,"34.500,00",8222.5,"8.222,50",6,ARS,https://mdqstore.com/producto/call-of-duty-modern-warfare-iii-2/,1
+MDQ Store,Marvel’s SpiderMan 2 PS5,Juegos PS5,JUEGOS PS5,49500.0,"49.500,00",70785.0,"70.785,00",49500.0,"49.500,00",11797.5,"11.797,50",6,ARS,https://mdqstore.com/producto/marvels-spider-man-2/,1
+MDQ Store,Gran Turismo 7 PS5,Juegos PS5,JUEGOS PS5,33500.0,"33.500,00",47905.0,"47.905,00",33500.0,"33.500,00",7984.17,"7.984,17",6,ARS,https://mdqstore.com/producto/gran-turismo-7-2/,1
+MDQ Store,Ufc 4 PS4 & PS5,Juegos PS5,JUEGOS PS4,38500.0,"38.500,00",55055.0,"55.055,00",38500.0,"38.500,00",9175.83,"9.175,83",6,ARS,https://mdqstore.com/producto/ufc-4/,1
+MDQ Store,EA SPORTS FC 27 ULTIMATE PS5,Juegos PS5,JUEGOS PS5,85999.0,"85.999,00",122978.57,"122.978,57",85999.0,"85.999,00",20496.43,"20.496,43",6,ARS,https://mdqstore.com/producto/preventa-ea-sports-fc-27-acceso-anticipado-ps5/,1
+MDQ Store,Call of Duty®: Black Ops 7 PS5,Juegos PS5,JUEGOS PS5,49500.0,"49.500,00",70785.0,"70.785,00",49500.0,"49.500,00",11797.5,"11.797,50",6,ARS,https://mdqstore.com/producto/call-of-duty-black-ops-7-ps5/,1
+MDQ Store,Dragon Ball Sparking! Zero PS5,Juegos PS5,JUEGOS PS5,55999.0,"55.999,00",80078.57,"80.078,57",55999.0,"55.999,00",13346.43,"13.346,43",6,ARS,https://mdqstore.com/producto/dragon-ball-sparking-zero-ps5/,1
+MDQ Store,NBA 2K25 PS5,Juegos PS5,JUEGOS PS5,28900.0,"28.900,00",41327.0,"41.327,00",28900.0,"28.900,00",6887.83,"6.887,83",6,ARS,https://mdqstore.com/producto/nba-2k25-ps5/,1
+MDQ Store,Call of Duty®: Black Ops 6 PS5,Juegos PS5,JUEGOS PS5,61500.0,"61.500,00",87945.0,"87.945,00",61500.0,"61.500,00",14657.5,"14.657,50",6,ARS,https://mdqstore.com/producto/call-of-duty-black-ops-6-ps5/,1
+MDQ Store,God of War Ragnarok,Juegos PS5,JUEGOS PS5,35900.0,"35.900,00",51337.0,"51.337,00",35900.0,"35.900,00",8556.17,"8.556,17",6,ARS,https://mdqstore.com/producto/god-of-war-ragnarok/,1
+MDQ Store,Need for speed Payback PS4 & PS5,Juegos PS5,JUEGOS PS4,29250.0,"29.250,00",41827.5,"41.827,50",29250.0,"29.250,00",6971.25,"6.971,25",6,ARS,https://mdqstore.com/producto/need-for-speed-payback/,1
+MDQ Store,Call of Duty®: Black Ops 2 PS5,Juegos PS5,JUEGOS PS5,26999.0,"26.999,00",38608.57,"38.608,57",26999.0,"26.999,00",6434.76,"6.434,76",6,ARS,https://mdqstore.com/producto/call-of-duty-black-ops-2/,1
+MDQ Store,UNDISPUTED,Juegos PS5,JUEGOS PS5,34999.0,"34.999,00",50048.57,"50.048,57",34999.0,"34.999,00",8341.43,"8.341,43",6,ARS,https://mdqstore.com/producto/undisputed/,1
+MDQ Store,Need for speed Heat PS4 & PS5,Juegos PS5,JUEGOS PS4,39500.0,"39.500,00",56485.0,"56.485,00",39500.0,"39.500,00",9414.17,"9.414,17",6,ARS,https://mdqstore.com/producto/need-for-speed-heat/,1
+MDQ Store,Need for speed PS4 & PS5,Juegos PS5,JUEGOS PS4,29500.0,"29.500,00",42185.0,"42.185,00",29500.0,"29.500,00",7030.83,"7.030,83",6,ARS,https://mdqstore.com/producto/need-for-speed/,1
+MDQ Store,F1® 25 PS5,Juegos PS5,JUEGOS PS5,45900.0,"45.900,00",65637.0,"65.637,00",45900.0,"45.900,00",10939.5,"10.939,50",6,ARS,https://mdqstore.com/producto/f1-25-ps5/,1
+MDQ Store,The Crew Motorfest PS5,Juegos PS5,JUEGOS PS5,19900.0,"19.900,00",28457.0,"28.457,00",19900.0,"19.900,00",4742.83,"4.742,83",6,ARS,https://mdqstore.com/producto/the-crew-motorfest-ps5/,1
+MDQ Store,MORTAL KOMBAT 1 PS5,Juegos PS5,JUEGOS PS5,24999.0,"24.999,00",35748.57,"35.748,57",24999.0,"24.999,00",5958.1,"5.958,10",6,ARS,https://mdqstore.com/producto/mortal-kombat-1/,1
+MDQ Store,Call of Duty Vanguard,Juegos PS5,JUEGOS PS5,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/call-of-duty-vanguard-2/,1
+MDQ Store,Guardians of the Galaxy PS5,Juegos PS5,JUEGOS PS5,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/guardians-of-the-galaxy-2/,1
+MDQ Store,Marvel’s Wolverine PS5,Juegos PS5,JUEGOS PS5,64999.0,"64.999,00",92948.57,"92.948,57",64999.0,"64.999,00",15491.43,"15.491,43",6,ARS,https://mdqstore.com/producto/marvels-wolverine-ps5/,1
+MDQ Store,F1® 25: 2026 Season Pack Edition,Juegos PS5,JUEGOS PS5,35900.0,"35.900,00",51337.0,"51.337,00",35900.0,"35.900,00",8556.17,"8.556,17",6,ARS,https://mdqstore.com/producto/f1-25-2026-season-edition/,1
+MDQ Store,Call of Duty®: Modern Warfare® 4 PS5,Juegos PS5,JUEGOS PS5,69999.0,"69.999,00",100098.57,"100.098,57",69999.0,"69.999,00",16683.1,"16.683,10",6,ARS,https://mdqstore.com/producto/call-of-duty-modern-warfare-4-ps5/,1
+MDQ Store,UFC™ 6 PS5,Juegos PS5,JUEGOS PS5,59999.0,"59.999,00",85798.57,"85.798,57",59999.0,"59.999,00",14299.76,"14.299,76",6,ARS,https://mdqstore.com/producto/ufc-6-ps5/,1
+MDQ Store,Resident Evil Requiem PS5,Juegos PS5,JUEGOS PS5,78500.0,"78.500,00",112255.0,"112.255,00",78500.0,"78.500,00",18709.17,"18.709,17",6,ARS,https://mdqstore.com/producto/resident-evil-requiem-ps5/,1
+MDQ Store,FC 26 + PS PLUS 12 MESES ESSENTIAL PS5,Juegos PS5,JUEGOS PS5,86999.0,"86.999,00",124408.57,"124.408,57",86999.0,"86.999,00",20734.76,"20.734,76",6,ARS,https://mdqstore.com/producto/fc-26-ps-plus-12-meses-essential-ps5/,1
+MDQ Store,ARC Raiders PS5,Juegos PS5,JUEGOS PS5,35900.0,"35.900,00",51337.0,"51.337,00",35900.0,"35.900,00",8556.17,"8.556,17",6,ARS,https://mdqstore.com/producto/arc-raiders-ps5/,1
+MDQ Store,Mortal Kombat: Legacy Kollection PS5,Juegos PS5,JUEGOS PS5,39900.0,"39.900,00",57057.0,"57.057,00",39900.0,"39.900,00",9509.5,"9.509,50",6,ARS,https://mdqstore.com/producto/mortal-kombat-legacy-kollection-ps5/,1
+MDQ Store,Battlefield 6 Ps5,Juegos PS5,JUEGOS PS5,65500.0,"65.500,00",93665.0,"93.665,00",65500.0,"65.500,00",15610.83,"15.610,83",6,ARS,https://mdqstore.com/producto/battlefield-6-ps5/,1
+MDQ Store,NBA 2K26 PS5,Juegos PS5,JUEGOS PS5,68500.0,"68.500,00",97955.0,"97.955,00",68500.0,"68.500,00",16325.83,"16.325,83",6,ARS,https://mdqstore.com/producto/nba-2k26-ps5/,1
+MDQ Store,Ghost of Yōtei™ PS5,Juegos PS5,JUEGOS PS5,62500.0,"62.500,00",89375.0,"89.375,00",62500.0,"62.500,00",14895.83,"14.895,83",6,ARS,https://mdqstore.com/producto/ghost-of-yotei-ps5/,1
+MDQ Store,Bratz™ PS5,Juegos PS5,JUEGOS PS5,25900.0,"25.900,00",37037.0,"37.037,00",25900.0,"25.900,00",6172.83,"6.172,83",6,ARS,https://mdqstore.com/producto/bratz-ps5/,1
+MDQ Store,The Last of us Part II Remastered,Juegos PS5,JUEGOS PS5,48900.0,"48.900,00",69927.0,"69.927,00",48900.0,"48.900,00",11654.5,"11.654,50",6,ARS,https://mdqstore.com/producto/the-last-of-us-part-ii-remastered/,1
+MDQ Store,Minecraft Legends PS5,Juegos PS5,JUEGOS PS5,29500.0,"29.500,00",42185.0,"42.185,00",29500.0,"29.500,00",7030.83,"7.030,83",6,ARS,https://mdqstore.com/producto/minecraft-legends-ps5/,1
+MDQ Store,WWE 2K24 PS5,Juegos PS5,JUEGOS PS5,55900.0,"55.900,00",79937.0,"79.937,00",55900.0,"55.900,00",13322.83,"13.322,83",6,ARS,https://mdqstore.com/producto/wwe-2k24-2/,1
+MDQ Store,UFC® 5,Juegos PS5,JUEGOS PS5,38999.0,"38.999,00",55768.57,"55.768,57",38999.0,"38.999,00",9294.76,"9.294,76",6,ARS,https://mdqstore.com/producto/ufc-5/,1
+MDQ Store,MotoGP 23,Juegos PS5,JUEGOS PS5,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/motogp-23-2/,1
+MDQ Store,STREET FIGHTER 6 PS5,Juegos PS5,JUEGOS PS5,25999.0,"25.999,00",37178.57,"37.178,57",25999.0,"25.999,00",6196.43,"6.196,43",6,ARS,https://mdqstore.com/producto/street-fighter-6-2/,1
+MDQ Store,FIFA 23 (LATINO),Juegos PS5,JUEGOS PS5,26900.0,"26.900,00",38467.0,"38.467,00",26900.0,"26.900,00",6411.17,"6.411,17",6,ARS,https://mdqstore.com/producto/fifa-23-latino-2/,1
+MDQ Store,Call of Duty®: Modern Warfare® II PS5,Juegos PS5,JUEGOS PS5,29200.0,"29.200,00",41756.0,"41.756,00",29200.0,"29.200,00",6959.33,"6.959,33",6,ARS,https://mdqstore.com/producto/call-of-duty-modern-warfare-ii-2/,1
+MDQ Store,The Last of us Part 1,Juegos PS5,JUEGOS PS5,62900.0,"62.900,00",89947.0,"89.947,00",62900.0,"62.900,00",14991.17,"14.991,17",6,ARS,https://mdqstore.com/producto/the-last-of-us-part-1/,1
+MDQ Store,Lego Star Wars The Skywalker Saga PS5,Juegos PS5,JUEGOS PS5,21500.0,"21.500,00",30745.0,"30.745,00",21500.0,"21.500,00",5124.17,"5.124,17",6,ARS,https://mdqstore.com/producto/lego-star-wars-the-skywalker-saga-2/,1
+MDQ Store,Among Us,Juegos PS5,JUEGOS PS5,18500.0,"18.500,00",26455.0,"26.455,00",18500.0,"18.500,00",4409.17,"4.409,17",6,ARS,https://mdqstore.com/producto/among-us/,1
+MDQ Store,Resident Evil Village PS5,Juegos PS5,JUEGOS PS5,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/resident-evil-village-2/,1
+MDQ Store,Tomb Raider: Definitive Survivor Trilogy RETRO PS5,Juegos PS5,JUEGOS PS5,11887.0,"11.887,00",16998.41,"16.998,41",11887.0,"11.887,00",2833.07,"2.833,07",6,ARS,https://mdqstore.com/producto/tomb-raider-definitive-survivor-trilogy-retro-ps5/,1
+MDQ Store,Marvel’s Midnight Suns PS5,Juegos PS5,JUEGOS PS5,21995.0,"21.995,00",31452.85,"31.452,85",21995.0,"21.995,00",5242.14,"5.242,14",6,ARS,https://mdqstore.com/producto/marvels-midnight-suns-ps5/,1
+MDQ Store,UNCHARTED The Nathan Drake Collection RETRO PS5,Juegos PS5,JUEGOS PS5,11970.0,"11.970,00",17117.1,"17.117,10",11970.0,"11.970,00",2852.85,"2.852,85",6,ARS,https://mdqstore.com/producto/uncharted-the-nathan-drake-collection-retro-ps5/,1
+MDQ Store,Red Dead Redemption + Red Dead Redemption 2 PS5,Juegos PS5,JUEGOS PS5,39980.0,"39.980,00",57171.4,"57.171,40",39980.0,"39.980,00",9528.57,"9.528,57",6,ARS,https://mdqstore.com/producto/red-dead-redemption-red-dead-redemption-2-ps5/,1
+MDQ Store,Cuphead & The Delicious Last Course PS5,Juegos PS5,JUEGOS PS5,22850.0,"22.850,00",32675.5,"32.675,50",22850.0,"22.850,00",5445.92,"5.445,92",6,ARS,https://mdqstore.com/producto/cuphead-the-delicious-last-course-ps5/,1
+MDQ Store,NBA 2K27 DIGITAL PS5,Juegos PS5,JUEGOS PS5,65999.0,"65.999,00",94378.57,"94.378,57",65999.0,"65.999,00",15729.76,"15.729,76",6,ARS,https://mdqstore.com/producto/nba-2k27-digital-ps5/,1
+MDQ Store,CRIMSON DESERT PS5,Juegos PS5,JUEGOS PS5,89999.0,"89.999,00",128698.57,"128.698,57",89999.0,"89.999,00",21449.76,"21.449,76",6,ARS,https://mdqstore.com/producto/crimson-desert-ps5/,1
+MDQ Store,Assassin’s Creed Black Flag Resynced PS5,Juegos PS5,JUEGOS PS5,57999.0,"57.999,00",82938.57,"82.938,57",57999.0,"57.999,00",13823.1,"13.823,10",6,ARS,https://mdqstore.com/producto/assassins-creed-black-flag-resynced-ps5/,1
+MDQ Store,ACE COMBAT 8: WINGS OF THEVE PS5,Juegos PS5,JUEGOS PS5,75999.0,"75.999,00",108678.57,"108.678,57",75999.0,"75.999,00",18113.1,"18.113,10",6,ARS,https://mdqstore.com/producto/ace-combat-8-wings-of-theve-ps5/,1
+MDQ Store,SAROS PS5,Juegos PS5,JUEGOS PS5,72500.0,"72.500,00",103675.0,"103.675,00",72500.0,"72.500,00",17279.17,"17.279,17",6,ARS,https://mdqstore.com/producto/saros-ps5/,1
+MDQ Store,Edición Estándar WWE 2K26 PS5,Juegos PS5,JUEGOS PS5,33999.0,"33.999,00",48618.57,"48.618,57",33999.0,"33.999,00",8103.1,"8.103,10",6,ARS,https://mdqstore.com/producto/edicion-estandar-wwe-2k26/,1
+MDQ Store,007 First Light PS5,Juegos PS5,JUEGOS PS5,59999.0,"59.999,00",85798.57,"85.798,57",59999.0,"59.999,00",14299.76,"14.299,76",6,ARS,https://mdqstore.com/producto/007-first-light-ps5/,1
+MDQ Store,Avatar: Frontiers of Pandora PS5,Juegos PS5,JUEGOS PS5,27890.0,"27.890,00",39882.7,"39.882,70",27890.0,"27.890,00",6647.12,"6.647,12",6,ARS,https://mdqstore.com/producto/avatar-frontiers-of-pandora-ps5/,1
+MDQ Store,ASTRO BOT PS5,Juegos PS5,JUEGOS PS5,48900.0,"48.900,00",69927.0,"69.927,00",48900.0,"48.900,00",11654.5,"11.654,50",6,ARS,https://mdqstore.com/producto/astro-bot-ps5/,1
+MDQ Store,Clair Obscur: Expedition 33 PS5,Juegos PS5,JUEGOS PS5,55500.0,"55.500,00",79365.0,"79.365,00",55500.0,"55.500,00",13227.5,"13.227,50",6,ARS,https://mdqstore.com/producto/clair-obscur-expedition-33-ps5/,1
+MDQ Store,MXGP – The Official Motocross Videogame PS4 & PS5,Juegos PS5,JUEGOS PS4,29900.0,"29.900,00",42757.0,"42.757,00",29900.0,"29.900,00",7126.17,"7.126,17",6,ARS,https://mdqstore.com/producto/mxgp-the-official-motocross-videogame-ps4-ps5/,1
+MDQ Store,OneShot: World PS4 & PS5,Juegos PS5,JUEGOS PS4,29900.0,"29.900,00",42757.0,"42.757,00",29900.0,"29.900,00",7126.17,"7.126,17",6,ARS,https://mdqstore.com/producto/oneshot-world-ps4-ps5/,1
+MDQ Store,Dakar 18 PS4 & PS5,Juegos PS5,JUEGOS PS4,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/dakar-18-ps4-ps5/,1
+MDQ Store,inFAMOUS Second Son PS4 & PS5,Juegos PS5,JUEGOS PS4,19900.0,"19.900,00",28457.0,"28.457,00",19900.0,"19.900,00",4742.83,"4.742,83",6,ARS,https://mdqstore.com/producto/infamous-second-son-ps4-ps5/,1
+MDQ Store,The Texas Chain Saw Massacre PS4 & PS5,Juegos PS5,JUEGOS PS4,19900.0,"19.900,00",28457.0,"28.457,00",19900.0,"19.900,00",4742.83,"4.742,83",6,ARS,https://mdqstore.com/producto/the-texas-chain-saw-massacre-ps4-ps5/,1
+MDQ Store,The Quarry PS4 & PS5,Juegos PS5,JUEGOS PS4,27500.0,"27.500,00",39325.0,"39.325,00",27500.0,"27.500,00",6554.17,"6.554,17",6,ARS,https://mdqstore.com/producto/the-quarry-ps4-ps5/,1
+MDQ Store,Trackmania Turbo PS4 & PS5,Juegos PS5,JUEGOS PS4,26500.0,"26.500,00",37895.0,"37.895,00",26500.0,"26.500,00",6315.83,"6.315,83",6,ARS,https://mdqstore.com/producto/trackmania-turbo-ps4-ps5/,1
+MDQ Store,Paw Patrol La poderosa patrulla CANINA salva Bahía Aventura PS4 & PS5,Juegos PS5,JUEGOS PS4,29500.0,"29.500,00",42185.0,"42.185,00",29500.0,"29.500,00",7030.83,"7.030,83",6,ARS,https://mdqstore.com/producto/paw-patrol-la-poderosa-patrulla-canina-salva-bahia-aventura-ps4-ps5/,1
+MDQ Store,ALAN WAKE REMASTERED PS4 & PS5,Juegos PS5,JUEGOS PS4,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/alan-wake-remastered-ps4-ps5/,1
+MDQ Store,MONSTER HUNTER: WORLD™ PS4 & PS5,Juegos PS5,JUEGOS PS4,18900.0,"18.900,00",27027.0,"27.027,00",18900.0,"18.900,00",4504.5,"4.504,50",6,ARS,https://mdqstore.com/producto/monster-hunter-world-ps4-ps5/,1
+MDQ Store,Blood & Truth VR PS4 & PS5,Juegos PS5,JUEGOS PS4,38500.0,"38.500,00",55055.0,"55.055,00",38500.0,"38.500,00",9175.83,"9.175,83",6,ARS,https://mdqstore.com/producto/blood-truth-vr-ps4-ps5/,1
+MDQ Store,VR Ping Pong PS4 & PS5,Juegos PS5,JUEGOS PS4,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/vr-ping-pong-ps4-ps5/,2
+MDQ Store,No Man’s Sky PS4 & PS5,Juegos PS5,JUEGOS PS4,45500.0,"45.500,00",65065.0,"65.065,00",45500.0,"45.500,00",10844.17,"10.844,17",6,ARS,https://mdqstore.com/producto/no-mans-sky-ps4-ps5/,2
+MDQ Store,INAZUMA ELEVEN: Heroes’ Victory Road  PS4 & PS5,Juegos PS5,JUEGOS PS4,59500.0,"59.500,00",85085.0,"85.085,00",59500.0,"59.500,00",14180.83,"14.180,83",6,ARS,https://mdqstore.com/producto/inazuma-eleven-heroes-victory-road-ps4-ps5/,2
+MDQ Store,Wobbly Life PS5,Juegos PS5,JUEGOS PS5,18900.0,"18.900,00",27027.0,"27.027,00",18900.0,"18.900,00",4504.5,"4.504,50",6,ARS,https://mdqstore.com/producto/wobbly-life-ps5/,2
+MDQ Store,SILENT HILL 2 PS5,Juegos PS5,JUEGOS PS5,37500.0,"37.500,00",53625.0,"53.625,00",37500.0,"37.500,00",8937.5,"8.937,50",6,ARS,https://mdqstore.com/producto/silent-hill-2-ps5/,2
+MDQ Store,SILENT HILL f PS5,Juegos PS5,JUEGOS PS5,41500.0,"41.500,00",59345.0,"59.345,00",41500.0,"41.500,00",9890.83,"9.890,83",6,ARS,https://mdqstore.com/producto/silent-hill-f-ps5/,2
+MDQ Store,Jurassic World Evolution 3 PS5,Juegos PS5,JUEGOS PS5,39500.0,"39.500,00",56485.0,"56.485,00",39500.0,"39.500,00",9414.17,"9.414,17",6,ARS,https://mdqstore.com/producto/jurassic-world-evolution-3-ps5/,2
+MDQ Store,Forza Horizon 5 PS5,Juegos PS5,JUEGOS PS5,38500.0,"38.500,00",55055.0,"55.055,00",38500.0,"38.500,00",9175.83,"9.175,83",6,ARS,https://mdqstore.com/producto/forza-horizon-5-ps5/,2
+MDQ Store,Tony Hawk’s™ Pro Skater™ 3+4 PS5,Juegos PS5,JUEGOS PS5,33500.0,"33.500,00",47905.0,"47.905,00",33500.0,"33.500,00",7984.17,"7.984,17",6,ARS,https://mdqstore.com/producto/tony-hawks-pro-skater-34-ps5/,2
+MDQ Store,MindsEye PS5,Juegos PS5,JUEGOS PS5,65800.0,"65.800,00",94094.0,"94.094,00",65800.0,"65.800,00",15682.33,"15.682,33",6,ARS,https://mdqstore.com/producto/mindseye-ps5/,2
+MDQ Store,Mafia: The Old Country PS5,Juegos PS5,JUEGOS PS5,42500.0,"42.500,00",60775.0,"60.775,00",42500.0,"42.500,00",10129.17,"10.129,17",6,ARS,https://mdqstore.com/producto/mafia-the-old-country-ps5/,2
+MDQ Store,Tralalero Tralala™: Battle Royale PS5,Juegos PS5,JUEGOS PS5,16500.0,"16.500,00",23595.0,"23.595,00",16500.0,"16.500,00",3932.5,"3.932,50",6,ARS,https://mdqstore.com/producto/tralalero-tralala-battle-royale-ps5/,2
+MDQ Store,WWE 2K25 PS5,Juegos PS5,JUEGOS PS5,68900.0,"68.900,00",98527.0,"98.527,00",68900.0,"68.900,00",16421.17,"16.421,17",6,ARS,https://mdqstore.com/producto/wwe-2k25-ps5/,2
+MDQ Store,DEATH STRANDING 2: ON THE BEACH PS5,Juegos PS5,JUEGOS PS5,55500.0,"55.500,00",79365.0,"79.365,00",55500.0,"55.500,00",13227.5,"13.227,50",6,ARS,https://mdqstore.com/producto/death-stranding-2-on-the-beach-ps5/,2
+MDQ Store,Resident Evil 4 Remake PS5,Juegos PS5,JUEGOS PS5,26500.0,"26.500,00",37895.0,"37.895,00",26500.0,"26.500,00",6315.83,"6.315,83",6,ARS,https://mdqstore.com/producto/resident-evil-4-remake-ps5/,2
+MDQ Store,GhostRunner PS5,Juegos PS5,JUEGOS PS5,44500.0,"44.500,00",63635.0,"63.635,00",44500.0,"44.500,00",10605.83,"10.605,83",6,ARS,https://mdqstore.com/producto/ghostrunner-ps5/,2
+MDQ Store,HELLDIVERS™ 2,Juegos PS5,JUEGOS PS5,64500.0,"64.500,00",92235.0,"92.235,00",64500.0,"64.500,00",15372.5,"15.372,50",6,ARS,https://mdqstore.com/producto/helldivers-2-2/,2
+MDQ Store,Black Myth: Wukong PS5,Juegos PS5,JUEGOS PS5,44990.0,"44.990,00",64335.7,"64.335,70",44990.0,"44.990,00",10722.62,"10.722,62",6,ARS,https://mdqstore.com/producto/black-myth-wukong-ps5/,2
+MDQ Store,Farming Simulator 25,Juegos PS5,JUEGOS PS5,58800.0,"58.800,00",84084.0,"84.084,00",58800.0,"58.800,00",14014.0,"14.014,00",6,ARS,https://mdqstore.com/producto/farming-simulator-25/,2
+MDQ Store,TIEBREAK PS5,Juegos PS5,JUEGOS PS5,32500.0,"32.500,00",46475.0,"46.475,00",32500.0,"32.500,00",7745.83,"7.745,83",6,ARS,https://mdqstore.com/producto/tiebreak-ps5/,2
+MDQ Store,Prince of Persia The Lost Crown PS5,Juegos PS5,JUEGOS PS5,19999.0,"19.999,00",28598.57,"28.598,57",19999.0,"19.999,00",4766.43,"4.766,43",6,ARS,https://mdqstore.com/producto/prince-of-persia-the-lost-crown-ps5/,2
+MDQ Store,Hogwarts Legacy PS5,Juegos PS5,JUEGOS PS5,15500.0,"15.500,00",22165.0,"22.165,00",15500.0,"15.500,00",3694.17,"3.694,17",6,ARS,https://mdqstore.com/producto/hogwarts-legacy-ps5/,2
+MDQ Store,Assassin’s Creed Shadows,Juegos PS5,JUEGOS PS5,75900.0,"75.900,00",108537.0,"108.537,00",75900.0,"75.900,00",18089.5,"18.089,50",6,ARS,https://mdqstore.com/producto/assassins-creed-shadows/,2
+MDQ Store,Slime Rancher 2,Juegos PS5,JUEGOS PS5,36500.0,"36.500,00",52195.0,"52.195,00",36500.0,"36.500,00",8699.17,"8.699,17",6,ARS,https://mdqstore.com/producto/slime-rancher-2/,2
+MDQ Store,Fallout 4 PS5,Juegos PS5,JUEGOS PS5,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/fallout-4-ps5/,2
+MDQ Store,Top Spin 2K25 PS5,Juegos PS5,JUEGOS PS5,29500.0,"29.500,00",42185.0,"42.185,00",29500.0,"29.500,00",7030.83,"7.030,83",6,ARS,https://mdqstore.com/producto/top-spin-2k25-ps5/,2
+MDQ Store,F1 24 PS5,Juegos PS5,JUEGOS PS5,58900.0,"58.900,00",84227.0,"84.227,00",58900.0,"58.900,00",14037.83,"14.037,83",6,ARS,https://mdqstore.com/producto/f1-24-ps5/,2
+MDQ Store,NBA 2K24 PS5,Juegos PS5,JUEGOS PS5,35500.0,"35.500,00",50765.0,"50.765,00",35500.0,"35.500,00",8460.83,"8.460,83",6,ARS,https://mdqstore.com/producto/nba-2k24-ps5/,2
+MDQ Store,MotoGP 24 PS5,Juegos PS5,JUEGOS PS5,54500.0,"54.500,00",77935.0,"77.935,00",54500.0,"54.500,00",12989.17,"12.989,17",6,ARS,https://mdqstore.com/producto/motogp-24-ps5/,2
+MDQ Store,STAR WARS Jedi: Survivor PS5,Juegos PS5,JUEGOS PS5,65500.0,"65.500,00",93665.0,"93.665,00",65500.0,"65.500,00",15610.83,"15.610,83",6,ARS,https://mdqstore.com/producto/star-wars-jedi-survivor-ps5/,2
+MDQ Store,Alan Wake 2 PS5,Juegos PS5,JUEGOS PS5,55250.0,"55.250,00",79007.5,"79.007,50",55250.0,"55.250,00",13167.92,"13.167,92",6,ARS,https://mdqstore.com/producto/alan-wake-2-ps5/,2
+MDQ Store,Assassins Creed® Mirage PS5,Juegos PS5,JUEGOS PS5,26500.0,"26.500,00",37895.0,"37.895,00",26500.0,"26.500,00",6315.83,"6.315,83",6,ARS,https://mdqstore.com/producto/assassins-creed-mirage-2/,2
+MDQ Store,WWE 2K23,Juegos PS5,JUEGOS PS5,31250.0,"31.250,00",44687.5,"44.687,50",31250.0,"31.250,00",7447.92,"7.447,92",6,ARS,https://mdqstore.com/producto/wwe-2k23-2/,2
+MDQ Store,Dying Light 2 Stay Human PS5,Juegos PS5,JUEGOS PS5,27900.0,"27.900,00",39897.0,"39.897,00",27900.0,"27.900,00",6649.5,"6.649,50",6,ARS,https://mdqstore.com/producto/dying-light-2-stay-human-2/,2
+MDQ Store,F1® 23,Juegos PS5,JUEGOS PS5,30790.0,"30.790,00",44029.7,"44.029,70",30790.0,"30.790,00",7338.28,"7.338,28",6,ARS,https://mdqstore.com/producto/f1-23-2/,2
+MDQ Store,Guardianes de la Noche -Kimetsu no Yaiba- Las Crónicas de Hinokami PS5,Juegos PS5,JUEGOS PS5,29500.0,"29.500,00",42185.0,"42.185,00",29500.0,"29.500,00",7030.83,"7.030,83",6,ARS,https://mdqstore.com/producto/demonslayerps5/,2
+MDQ Store,Diablo IV PS5,Juegos PS5,JUEGOS PS5,32500.0,"32.500,00",46475.0,"46.475,00",32500.0,"32.500,00",7745.83,"7.745,83",6,ARS,https://mdqstore.com/producto/diablo-iv-2/,2
+MDQ Store,Dead Island 2 PS5,Juegos PS5,JUEGOS PS5,14999.0,"14.999,00",21448.57,"21.448,57",14999.0,"14.999,00",3574.76,"3.574,76",6,ARS,https://mdqstore.com/producto/dead-island-2-2/,2
+MDQ Store,Need for Speed™ Unbound,Juegos PS5,JUEGOS PS5,17500.0,"17.500,00",25025.0,"25.025,00",17500.0,"17.500,00",4170.83,"4.170,83",6,ARS,https://mdqstore.com/producto/need-for-speed-unbound/,2
+MDQ Store,NBA 2K23,Juegos PS5,JUEGOS PS5,26800.0,"26.800,00",38324.0,"38.324,00",26800.0,"26.800,00",6387.33,"6.387,33",6,ARS,https://mdqstore.com/producto/nba-2k23/,2
+MDQ Store,FIFA 23 (GALLEGO),Juegos PS5,JUEGOS PS5,22500.0,"22.500,00",32175.0,"32.175,00",22500.0,"22.500,00",5362.5,"5.362,50",6,ARS,https://mdqstore.com/producto/fifa-23-gallego-2/,2
+MDQ Store,Elden Ring,Juegos PS5,JUEGOS PS5,48890.0,"48.890,00",69912.7,"69.912,70",48890.0,"48.890,00",11652.12,"11.652,12",6,ARS,https://mdqstore.com/producto/elden-ring/,2
+MDQ Store,WWE 2K22,Juegos PS5,JUEGOS PS5,33500.0,"33.500,00",47905.0,"47.905,00",33500.0,"33.500,00",7984.17,"7.984,17",6,ARS,https://mdqstore.com/producto/wwe-2k22/,2
+MDQ Store,F1 22,Juegos PS5,JUEGOS PS5,28500.0,"28.500,00",40755.0,"40.755,00",28500.0,"28.500,00",6792.5,"6.792,50",6,ARS,https://mdqstore.com/producto/f1-2022/,2
+MDQ Store,Back 4 Blood PS5,Juegos PS5,JUEGOS PS5,36500.0,"36.500,00",52195.0,"52.195,00",36500.0,"36.500,00",8699.17,"8.699,17",6,ARS,https://mdqstore.com/producto/black-4-blood/,2
+MDQ Store,Spiderman Miles Morales,Juegos PS5,JUEGOS PS5,28250.0,"28.250,00",40397.5,"40.397,50",28250.0,"28.250,00",6732.92,"6.732,92",6,ARS,https://mdqstore.com/producto/spider-man-miles-morales/,2
+MDQ Store,Assassin’s Creed Valhalla PS5,Juegos PS5,JUEGOS PS5,25500.0,"25.500,00",36465.0,"36.465,00",25500.0,"25.500,00",6077.5,"6.077,50",6,ARS,https://mdqstore.com/producto/assassins-creed-valhalla-2/,2
+MDQ Store,Demon’s Souls,Juegos PS5,JUEGOS PS5,39999.0,"39.999,00",57198.57,"57.198,57",39999.0,"39.999,00",9533.1,"9.533,10",6,ARS,https://mdqstore.com/producto/demons-souls/,2
+MDQ Store,Deathloop,Juegos PS5,JUEGOS PS5,58800.0,"58.800,00",84084.0,"84.084,00",58800.0,"58.800,00",14014.0,"14.014,00",6,ARS,https://mdqstore.com/producto/deathloop/,2
+MDQ Store,Fifa 22,Juegos PS5,JUEGOS PS5,26500.0,"26.500,00",37895.0,"37.895,00",26500.0,"26.500,00",6315.83,"6.315,83",6,ARS,https://mdqstore.com/producto/fifa-22-2/,2
+MDQ Store,Pase de Batalla – Fornite,Fortnite,FORNITE,14999.0,"14.999,00",21448.57,"21.448,57",14999.0,"14.999,00",3574.76,"3.574,76",6,ARS,https://mdqstore.com/producto/pase-batalla-fornite/,1
+MDQ Store,2800 PaVos Fornite,Fortnite,FORNITE,39500.0,"39.500,00",56485.0,"56.485,00",39500.0,"39.500,00",9414.17,"9.414,17",6,ARS,https://mdqstore.com/producto/2800-pavos-fornite/,1
+MDQ Store,1000 PaVos Fornite,Fortnite,FORNITE,14999.0,"14.999,00",21448.57,"21.448,57",14999.0,"14.999,00",3574.76,"3.574,76",6,ARS,https://mdqstore.com/producto/1000-pavos-fornite/,1
+MDQ Store,13500 PaVos Fornite,Fortnite,FORNITE,133000.0,"133.000,00",190190.0,"190.190,00",133000.0,"133.000,00",31698.33,"31.698,33",6,ARS,https://mdqstore.com/producto/13500-pavos-fornite/,1
+MDQ Store,5000 PaVos Fornite,Fortnite,FORNITE,69500.0,"69.500,00",99385.0,"99.385,00",69500.0,"69.500,00",16564.17,"16.564,17",6,ARS,https://mdqstore.com/producto/5000-pavos-fornite/,1
+MDQ Store,2000 PaVos Fornite,Fortnite,FORNITE,,,,,,,,,,,https://mdqstore.com/producto/2000-pavos-fornite/,1
+MDQ Store,Ps Plus 1 Mes Essential Ps4 (Slot),PS Plus,OFERTAS,15000.0,"15.000,00",21450.0,"21.450,00",15000.0,"15.000,00",3575.0,"3.575,00",6,ARS,https://mdqstore.com/producto/ps-plus-1-mes-essential-slot/,1
+MDQ Store,Ps Plus 12 Meses Essential Ps5 (Slot),PS Plus,OFERTAS,64500.0,"64.500,00",92235.0,"92.235,00",64500.0,"64.500,00",15372.5,"15.372,50",6,ARS,https://mdqstore.com/producto/ps-plus-12-meses-essential-ps5-slot/,1
+MDQ Store,Ps Plus 12 Meses Essential Ps4 (Slot),PS Plus,OFERTAS,59990.0,"59.990,00",85785.7,"85.785,70",59990.0,"59.990,00",14297.62,"14.297,62",6,ARS,https://mdqstore.com/producto/ps-plus-12-meses-essential-slot/,1
+MDQ Store,Ps Plus 1 Mes Essential Ps5 (Slot),PS Plus,PS PLUS,14500.0,"14.500,00",20735.0,"20.735,00",14500.0,"14.500,00",3455.83,"3.455,83",6,ARS,https://mdqstore.com/producto/ps-plus-1-mes-essential-ps5-slot/,1
+MDQ Store,Ps Plus 12 Meses Deluxe Ps5 (Slot),PS Plus,OFERTAS,125999.0,"125.999,00",180178.57,"180.178,57",125999.0,"125.999,00",30029.76,"30.029,76",6,ARS,https://mdqstore.com/producto/ps-plus-12-meses-deluxe-ps5-slot/,1
+MDQ Store,Ps Plus 12 Meses Extra Ps5 (Slot),PS Plus,OFERTAS,98500.0,"98.500,00",140855.0,"140.855,00",98500.0,"98.500,00",23475.83,"23.475,83",6,ARS,https://mdqstore.com/producto/ps-plus-12-meses-extra-ps5-slot/,1
+MDQ Store,Ps Plus 3 Meses Essential Ps5 (Slot),PS Plus,OFERTAS,32900.0,"32.900,00",47047.0,"47.047,00",32900.0,"32.900,00",7841.17,"7.841,17",6,ARS,https://mdqstore.com/producto/ps-plus-3-meses-essential-ps5-slot/,1
+MDQ Store,Ps Plus 1 Mes Extra Ps5 (Slot),PS Plus,OFERTAS,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/ps-plus-1-mes-extra-ps5-slot/,1
+MDQ Store,Ps Plus 3 Meses Extra Ps4 (Slot),PS Plus,OFERTAS,41250.0,"41.250,00",58987.5,"58.987,50",41250.0,"41.250,00",9831.25,"9.831,25",6,ARS,https://mdqstore.com/producto/ps-plus-3-meses-extra-slot/,1
+MDQ Store,Ps Plus 3 Meses Essential Ps4 (Slot),PS Plus,OFERTAS,35500.0,"35.500,00",50765.0,"50.765,00",35500.0,"35.500,00",8460.83,"8.460,83",6,ARS,https://mdqstore.com/producto/ps-plus-3-meses-essential-slot/,1
+MDQ Store,Ps Plus 1 Mes Extra Ps4 (Slot),PS Plus,PS PLUS,19500.0,"19.500,00",27885.0,"27.885,00",19500.0,"19.500,00",4647.5,"4.647,50",6,ARS,https://mdqstore.com/producto/ps-plus-1-mes-extra-ps4-slot/,1
+MDQ Store,Ps Plus 12 Meses Extra Ps4 (Slot),PS Plus,OFERTAS,93500.0,"93.500,00",133705.0,"133.705,00",93500.0,"93.500,00",22284.17,"22.284,17",6,ARS,https://mdqstore.com/producto/ps-plus-12-meses-extra-slot/,1
+MDQ Store,Ps Plus 3 Meses Deluxe Ps4 (Slot),PS Plus,OFERTAS,44500.0,"44.500,00",63635.0,"63.635,00",44500.0,"44.500,00",10605.83,"10.605,83",6,ARS,https://mdqstore.com/producto/ps-plus-3-meses-deluxe-slot/,1
+MDQ Store,Ps Plus 1 Mes Deluxe Ps4 (Slot),PS Plus,OFERTAS,24200.0,"24.200,00",34606.0,"34.606,00",24200.0,"24.200,00",5767.67,"5.767,67",6,ARS,https://mdqstore.com/producto/ps-plus-1-mes-deluxe-ps4-slot/,1
+MDQ Store,Ps Plus 12 Meses Deluxe Ps4 (Slot),PS Plus,OFERTAS,105000.0,"105.000,00",150150.0,"150.150,00",105000.0,"105.000,00",25025.0,"25.025,00",6,ARS,https://mdqstore.com/producto/ps-plus-12-meses-deluxe-slot/,1
+MDQ Store,Ps Plus 6 Meses Essential Ps4 (Slot),PS Plus,OFERTAS,38500.0,"38.500,00",55055.0,"55.055,00",38500.0,"38.500,00",9175.83,"9.175,83",6,ARS,https://mdqstore.com/producto/ps-plus-6-meses-essential-ps4-slot/,1
+MDQ Store,Ps Plus 3 Meses Deluxe Ps5 (Slot),PS Plus,OFERTAS,53500.0,"53.500,00",76505.0,"76.505,00",53500.0,"53.500,00",12750.83,"12.750,83",6,ARS,https://mdqstore.com/producto/ps-plus-3-meses-deluxe-ps5-slot/,1
+MDQ Store,Ps Plus 1 Mes Deluxe Ps5 (Slot),PS Plus,OFERTAS,24500.0,"24.500,00",35035.0,"35.035,00",24500.0,"24.500,00",5839.17,"5.839,17",6,ARS,https://mdqstore.com/producto/ps-plus-1-mes-deluxe-ps5-slot/,1
+MDQ Store,Ps Plus 3 Meses Extra Ps5 (Slot),PS Plus,OFERTAS,41500.0,"41.500,00",59345.0,"59.345,00",41500.0,"41.500,00",9890.83,"9.890,83",6,ARS,https://mdqstore.com/producto/ps-plus-3-meses-extra-ps5-slot/,1
+MDQ Store,Ps Plus 6 Meses Deluxe Ps4 (Slot),PS Plus,OFERTAS,65800.0,"65.800,00",94094.0,"94.094,00",65800.0,"65.800,00",15682.33,"15.682,33",6,ARS,https://mdqstore.com/producto/ps-plus-6-meses-deluxe-ps4-slot/,1
+MDQ Store,PSN Card 100 USD,PSN Card,PSN CARD,,,,,,,,,,,https://mdqstore.com/producto/psn-card-100-usd/,1
+MDQ Store,PSN Card 10 USD,PSN Card,PSN CARD,,,,,,,,,,,https://mdqstore.com/producto/psn-card-10-usd/,1
+MDQ Store,PSN Card 60 USD,PSN Card,PSN CARD,,,,,,,,,,,https://mdqstore.com/producto/psn-card-60-usd/,1
+MDQ Store,PSN Card 50 USD,PSN Card,PSN CARD,,,,,,,,,,,https://mdqstore.com/producto/psn-card-50-usd/,1
+MDQ Store,PSN Card 20 USD,PSN Card,PSN CARD,,,,,,,,,,,https://mdqstore.com/producto/psn-card-20-usd/,1
