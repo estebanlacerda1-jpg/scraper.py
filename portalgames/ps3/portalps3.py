@@ -261,13 +261,6 @@ async def fetch_page(page, url):
 
             html = await page.content()
             title = await page.title()
-            if last_status in (403, 429, 503) and not BeautifulSoup(html, "html.parser").select_one(".product-small, li.product, .product"):
-                log(f"HTTP {last_status} sin tarjetas de producto; respuesta bloqueada o incompleta.")
-                if attempt < RETRIES_PER_PAGE:
-                    await asyncio.sleep(random.randint(12, 22))
-                    continue
-                return None, last_status, f"HTTP_{last_status}_SIN_PRODUCTOS"
-
             if cloudflare_detected(html, title):
                 log(f"Cloudflare/desafío detectado. Esperando hasta {CHALLENGE_WAIT_SECONDS}s.")
                 solved = await wait_for_challenge(page)
@@ -278,6 +271,15 @@ async def fetch_page(page, url):
                         continue
                     return None, last_status, "CLOUDFLARE_NO_RESUELTO"
                 html = await page.content()
+
+            if last_status == 404:
+                return None, last_status, "HTTP_404"
+            if last_status in (403, 429, 503) and not BeautifulSoup(html, "html.parser").select_one(".product-small, li.product, .product"):
+                log(f"HTTP {last_status} sin tarjetas de producto; respuesta bloqueada o incompleta.")
+                if attempt < RETRIES_PER_PAGE:
+                    await asyncio.sleep(random.randint(12, 22))
+                    continue
+                return None, last_status, f"HTTP_{last_status}_SIN_PRODUCTOS"
 
             if last_status in (403, 429, 503) and not html:
                 if attempt < RETRIES_PER_PAGE:
