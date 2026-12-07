@@ -1,4 +1,4 @@
-fuente,nombre,categoria,categoria_visible,precio,precio_mostrado,moneda,url,pagina
+﻿fuente,nombre,categoria,categoria_visible,precio,precio_mostrado,moneda,url,pagina
 MDQ Store,GTA V (OFFLINE) PS3,Juegos PS3,JUEGOS PS3,19500.0,"19.500,00",ARS,https://mdqstore.com/producto/grand-theft-auto-v-2/,1
 MDQ Store,Bully (SOLO ING),Juegos PS3,JUEGOS PS3,15500.0,"15.500,00",ARS,https://mdqstore.com/producto/bully-solo-ing/,1
 MDQ Store,Crash Bandicoot Collection (4 JUEGOS),Juegos PS3,JUEGOS PS3,19900.0,"19.900,00",ARS,https://mdqstore.com/producto/crash-bandicoot-collection-4-juegos/,1
@@ -149,7 +149,7 @@ MDQ Store,Marvel’s Midnight Suns PS4,Juegos PS4,JUEGOS PS4,21580.0,"21.580,00"
 MDQ Store,UNCHARTED The Nathan Drake Collection PS4,Juegos PS4,JUEGOS PS4,12380.0,"12.380,00",ARS,https://mdqstore.com/producto/uncharted-the-nathan-drake-collection-ps4/,2
 MDQ Store,Red Dead Redemption + Red Dead Redemption 2 PS4,Juegos PS4,JUEGOS PS4,39800.0,"39.800,00",ARS,https://mdqstore.com/producto/red-dead-redemption-red-dead-redemption-2-ps4/,2
 MDQ Store,Cuphead & The Delicious Last Course PS4,Juegos PS4,JUEGOS PS4,22500.0,"22.500,00",ARS,https://mdqstore.com/producto/cuphead-the-delicious-last-course-ps4/,2
-MDQ Store,EA SPORTS FC 27 ULTIMATE PS4,Juegos PS4,JUEGOS PS4,30.0,30,ARS,https://mdqstore.com/producto/preventa-ea-sports-fc-27-acceso-anticipado-ps4/,2
+MDQ Store,EA SPORTS FC 27 ULTIMATE PS4,Juegos PS4,JUEGOS PS4,62500.0,"62.500,00",ARS,https://mdqstore.com/producto/preventa-ea-sports-fc-27-acceso-anticipado-ps4/,2
 MDQ Store,FC 26 + PS PLUS 12 MESES ESSENTIAL PS4,Juegos PS4,JUEGOS PS4,84999.0,"84.999,00",ARS,https://mdqstore.com/producto/fc-26-ps-plus-12-meses-essential-ps4/,2
 MDQ Store,MXGP – The Official Motocross Videogame PS4 & PS5,Juegos PS4,JUEGOS PS4,29900.0,"29.900,00",ARS,https://mdqstore.com/producto/mxgp-the-official-motocross-videogame-ps4-ps5/,2
 MDQ Store,OneShot: World PS4 & PS5,Juegos PS4,JUEGOS PS4,29900.0,"29.900,00",ARS,https://mdqstore.com/producto/oneshot-world-ps4-ps5/,2
@@ -260,7 +260,7 @@ MDQ Store,Call of Duty®: Modern Warfare® III,Juegos PS5,JUEGOS PS5,34500.0,"34
 MDQ Store,Marvel’s SpiderMan 2 PS5,Juegos PS5,JUEGOS PS5,49500.0,"49.500,00",ARS,https://mdqstore.com/producto/marvels-spider-man-2/,1
 MDQ Store,Gran Turismo 7 PS5,Juegos PS5,JUEGOS PS5,33500.0,"33.500,00",ARS,https://mdqstore.com/producto/gran-turismo-7-2/,1
 MDQ Store,Ufc 4 PS4 & PS5,Juegos PS5,JUEGOS PS4,38500.0,"38.500,00",ARS,https://mdqstore.com/producto/ufc-4/,1
-MDQ Store,EA SPORTS FC 27 ULTIMATE PS5,Juegos PS5,JUEGOS PS5,30.0,30,ARS,https://mdqstore.com/producto/preventa-ea-sports-fc-27-acceso-anticipado-ps5/,1
+MDQ Store,EA SPORTS FC 27 ULTIMATE PS5,Juegos PS5,JUEGOS PS5,85999.0,"85.999,00",ARS,https://mdqstore.com/producto/preventa-ea-sports-fc-27-acceso-anticipado-ps5/,1
 MDQ Store,Call of Duty®: Black Ops 7 PS5,Juegos PS5,JUEGOS PS5,49500.0,"49.500,00",ARS,https://mdqstore.com/producto/call-of-duty-black-ops-7-ps5/,1
 MDQ Store,Dragon Ball Sparking! Zero PS5,Juegos PS5,JUEGOS PS5,55999.0,"55.999,00",ARS,https://mdqstore.com/producto/dragon-ball-sparking-zero-ps5/,1
 MDQ Store,NBA 2K25 PS5,Juegos PS5,JUEGOS PS5,28900.0,"28.900,00",ARS,https://mdqstore.com/producto/nba-2k25-ps5/,1
@@ -381,7 +381,7 @@ MDQ Store,2800 PaVos Fornite,Fortnite,FORNITE,39500.0,"39.500,00",ARS,https://md
 MDQ Store,1000 PaVos Fornite,Fortnite,FORNITE,14999.0,"14.999,00",ARS,https://mdqstore.com/producto/1000-pavos-fornite/,1
 MDQ Store,13500 PaVos Fornite,Fortnite,FORNITE,133000.0,"133.000,00",ARS,https://mdqstore.com/producto/13500-pavos-fornite/,1
 MDQ Store,5000 PaVos Fornite,Fortnite,FORNITE,69500.0,"69.500,00",ARS,https://mdqstore.com/producto/5000-pavos-fornite/,1
-MDQ Store,2000 PaVos Fornite,Fortnite,FORNITE,,,ARS,https://mdqstore.com/producto/2000-pavos-fornite/,1
+MDQ Store,2000 PaVos Fornite,Fortnite,FORNITE,,,,https://mdqstore.com/producto/2000-pavos-fornite/,1
 MDQ Store,Ps Plus 1 Mes Essential Ps4 (Slot),PS Plus,OFERTAS,15000.0,"15.000,00",ARS,https://mdqstore.com/producto/ps-plus-1-mes-essential-slot/,1
 MDQ Store,Ps Plus 12 Meses Essential Ps5 (Slot),PS Plus,OFERTAS,64500.0,"64.500,00",ARS,https://mdqstore.com/producto/ps-plus-12-meses-essential-ps5-slot/,1
 MDQ Store,Ps Plus 12 Meses Essential Ps4 (Slot),PS Plus,OFERTAS,59990.0,"59.990,00",ARS,https://mdqstore.com/producto/ps-plus-12-meses-essential-slot/,1
@@ -402,8 +402,8 @@ MDQ Store,Ps Plus 3 Meses Deluxe Ps5 (Slot),PS Plus,OFERTAS,53500.0,"53.500,00",
 MDQ Store,Ps Plus 1 Mes Deluxe Ps5 (Slot),PS Plus,OFERTAS,24500.0,"24.500,00",ARS,https://mdqstore.com/producto/ps-plus-1-mes-deluxe-ps5-slot/,1
 MDQ Store,Ps Plus 3 Meses Extra Ps5 (Slot),PS Plus,OFERTAS,41500.0,"41.500,00",ARS,https://mdqstore.com/producto/ps-plus-3-meses-extra-ps5-slot/,1
 MDQ Store,Ps Plus 6 Meses Deluxe Ps4 (Slot),PS Plus,OFERTAS,65800.0,"65.800,00",ARS,https://mdqstore.com/producto/ps-plus-6-meses-deluxe-ps4-slot/,1
-MDQ Store,PSN Card 100 USD,PSN Card,PSN CARD,,,ARS,https://mdqstore.com/producto/psn-card-100-usd/,1
-MDQ Store,PSN Card 10 USD,PSN Card,PSN CARD,,,ARS,https://mdqstore.com/producto/psn-card-10-usd/,1
-MDQ Store,PSN Card 60 USD,PSN Card,PSN CARD,,,ARS,https://mdqstore.com/producto/psn-card-60-usd/,1
-MDQ Store,PSN Card 50 USD,PSN Card,PSN CARD,,,ARS,https://mdqstore.com/producto/psn-card-50-usd/,1
-MDQ Store,PSN Card 20 USD,PSN Card,PSN CARD,,,ARS,https://mdqstore.com/producto/psn-card-20-usd/,1
+MDQ Store,PSN Card 100 USD,PSN Card,PSN CARD,,,,https://mdqstore.com/producto/psn-card-100-usd/,1
+MDQ Store,PSN Card 10 USD,PSN Card,PSN CARD,,,,https://mdqstore.com/producto/psn-card-10-usd/,1
+MDQ Store,PSN Card 60 USD,PSN Card,PSN CARD,,,,https://mdqstore.com/producto/psn-card-60-usd/,1
+MDQ Store,PSN Card 50 USD,PSN Card,PSN CARD,,,,https://mdqstore.com/producto/psn-card-50-usd/,1
+MDQ Store,PSN Card 20 USD,PSN Card,PSN CARD,,,,https://mdqstore.com/producto/psn-card-20-usd/,1

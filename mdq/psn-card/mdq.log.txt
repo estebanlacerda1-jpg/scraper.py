@@ -8,7 +8,7 @@ HTTP página 1: 200 - https://mdqstore.com/categoria-producto/juegos-ps3/
 Contenedores página 1: 64
 Productos nuevos página 1: 32
 Total únicos Juegos PS3: 32
-Sin precio explícito de transferencia: 32
+Sin precio explícito de transferencia: 0
 
 === JUEGOS PS4 ===
 URL inicial: https://mdqstore.com/categoria-producto/juegos-ps4/
@@ -24,7 +24,7 @@ HTTP página 3: 200 - https://mdqstore.com/categoria-producto/juegos-ps4/page/3/
 Contenedores página 3: 110
 Productos nuevos página 3: 55
 Total únicos Juegos PS4: 215
-Sin precio explícito de transferencia: 214
+Sin precio explícito de transferencia: 0
 
 === JUEGOS PS5 ===
 URL inicial: https://mdqstore.com/categoria-producto/juegos-ps5/
@@ -37,7 +37,7 @@ HTTP página 2: 200 - https://mdqstore.com/categoria-producto/juegos-ps5/page/2/
 Contenedores página 2: 100
 Productos nuevos página 2: 50
 Total únicos Juegos PS5: 130
-Sin precio explícito de transferencia: 129
+Sin precio explícito de transferencia: 0
 
 === FORTNITE ===
 URL inicial: https://mdqstore.com/categoria-producto/fornite/
@@ -45,7 +45,7 @@ HTTP página 1: 200 - https://mdqstore.com/categoria-producto/fornite/
 Contenedores página 1: 12
 Productos nuevos página 1: 6
 Total únicos Fortnite: 6
-Sin precio explícito de transferencia: 6
+Sin precio explícito de transferencia: 1
 
 === PS PLUS ===
 URL inicial: https://mdqstore.com/categoria-producto/playstation-plus/
@@ -53,7 +53,7 @@ HTTP página 1: 200 - https://mdqstore.com/categoria-producto/playstation-plus/
 Contenedores página 1: 40
 Productos nuevos página 1: 20
 Total únicos PS Plus: 20
-Sin precio explícito de transferencia: 20
+Sin precio explícito de transferencia: 0
 
 === PSN CARD ===
 URL inicial: https://mdqstore.com/categoria-producto/psn-card/
@@ -64,11 +64,11 @@ Total únicos PSN Card: 5
 Sin precio explícito de transferencia: 5
 
 === RESUMEN ===
-Juegos PS3: 32 productos; 0 con precio transferencia
-Juegos PS4: 215 productos; 1 con precio transferencia
-Juegos PS5: 130 productos; 1 con precio transferencia
-Fortnite: 6 productos; 0 con precio transferencia
-PS Plus: 20 productos; 0 con precio transferencia
+Juegos PS3: 32 productos; 32 con precio transferencia
+Juegos PS4: 215 productos; 215 con precio transferencia
+Juegos PS5: 130 productos; 130 con precio transferencia
+Fortnite: 6 productos; 5 con precio transferencia
+PS Plus: 20 productos; 20 con precio transferencia
 PSN Card: 5 productos; 0 con precio transferencia
 TOTAL GENERAL: 408
 RECORRIDO COMPLETO: SI
