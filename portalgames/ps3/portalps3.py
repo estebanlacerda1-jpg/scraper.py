@@ -5,265 +5,438 @@ import random
 import re
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import urljoin, urldefrag
+
+from bs4 import BeautifulSoup
 from playwright.async_api import async_playwright, TimeoutError as PlaywrightTimeoutError
 
-TEST_CATEGORIES = [
-    ('PS3', 'Anime', 'https://portalgames.com.ar/product-category/juegos-ps3/anime/'),
-    ('PS3', 'Aventura', 'https://portalgames.com.ar/product-category/juegos-ps3/aventura/'),
-    ('PS3', 'Baile', 'https://portalgames.com.ar/product-category/juegos-ps3/baile/'),
-    ('PS3', 'Carreras', 'https://portalgames.com.ar/product-category/juegos-ps3/carreras/'),
-    ('PS3', 'Combos', 'https://portalgames.com.ar/product-category/juegos-ps3/combos/'),
-    ('PS3', 'Deportes', 'https://portalgames.com.ar/product-category/juegos-ps3/deportes/'),
-    ('PS3', 'Estrategia', 'https://portalgames.com.ar/product-category/juegos-ps3/estrategia-juegos-ps3/'),
-    ('PS3', 'Ideal para juntadas', 'https://portalgames.com.ar/product-category/juegos-ps3/ideal-para-juntadas/'),
-    ('PS3', 'Lucha', 'https://portalgames.com.ar/product-category/juegos-ps3/lucha/'),
-    ('PS3', 'Multi Jugador Local', 'https://portalgames.com.ar/product-category/juegos-ps3/multi-jugador-local/'),
-    ('PS3', 'Para niños', 'https://portalgames.com.ar/product-category/juegos-ps3/para-ninos/'),
-    ('PS3', 'Plataformas', 'https://portalgames.com.ar/product-category/juegos-ps3/plataformas/'),
-    ('PS3', 'Retro', 'https://portalgames.com.ar/product-category/juegos-ps3/retro/'),
-    ('PS3', 'Shooter', 'https://portalgames.com.ar/product-category/juegos-ps3/shooter/'),
-    ('PS3', 'Terror', 'https://portalgames.com.ar/product-category/juegos-ps3/terror/'),
-    ('PS3', 'Zombies', 'https://portalgames.com.ar/product-category/juegos-ps3/zombies/'),
-    ('PS3', 'DLC', 'https://portalgames.com.ar/product-category/juegos-ps3/dlc/'),
-    ('PS3', 'Season Pass', 'https://portalgames.com.ar/product-category/juegos-ps3/season-pass/'),
-    ('PS4', 'Anime', 'https://portalgames.com.ar/product-category/juegos-ps4/anime-juegos-ps4/'),
-    ('PS4', 'Aventura', 'https://portalgames.com.ar/product-category/juegos-ps4/aventura-juegos-ps4/'),
-    ('PS4', 'Baile', 'https://portalgames.com.ar/product-category/juegos-ps4/baile-juegos-ps4/'),
-    ('PS4', 'Carreras', 'https://portalgames.com.ar/product-category/juegos-ps4/carreras-juegos-ps4/'),
-    ('PS4', 'Combos', 'https://portalgames.com.ar/product-category/juegos-ps4/combos-juegos-ps4/'),
-    ('PS4', 'Deportes', 'https://portalgames.com.ar/product-category/juegos-ps4/deportes-juegos-ps4/'),
-    ('PS4', 'Estrategia', 'https://portalgames.com.ar/product-category/juegos-ps4/estrategia/'),
-    ('PS4', 'Ideal para juntadas', 'https://portalgames.com.ar/product-category/juegos-ps4/ideal-para-juntadas-juegos-ps4/'),
-    ('PS4', 'Lucha', 'https://portalgames.com.ar/product-category/juegos-ps4/lucha-juegos-ps4/'),
-    ('PS4', 'Multijugador Local', 'https://portalgames.com.ar/product-category/juegos-ps4/multijugador-local/'),
-    ('PS4', 'Para niños', 'https://portalgames.com.ar/product-category/juegos-ps4/para-ninos-juegos-ps4/'),
-    ('PS4', 'Plataformas', 'https://portalgames.com.ar/product-category/juegos-ps4/plataformas-juegos-ps4/'),
-    ('PS4', 'Preventas', 'https://portalgames.com.ar/product-category/juegos-ps4/preventas/'),
-    ('PS4', 'Realidad Virtual', 'https://portalgames.com.ar/product-category/juegos-ps4/realidad-virtual/'),
-    ('PS4', 'Retro', 'https://portalgames.com.ar/product-category/juegos-ps4/retro-juegos-ps4/'),
-    ('PS4', 'Shooter', 'https://portalgames.com.ar/product-category/juegos-ps4/shooter-juegos-ps4/'),
-    ('PS4', 'Simuladores', 'https://portalgames.com.ar/product-category/juegos-ps4/simuladores-juegos-ps4/'),
-    ('PS4', 'Terror', 'https://portalgames.com.ar/product-category/juegos-ps4/terror-juegos-ps4/'),
-    ('PS4', 'Zombies', 'https://portalgames.com.ar/product-category/juegos-ps4/zombies-juegos-ps4/'),
-    ('PS5', 'Aventura', 'https://portalgames.com.ar/product-category/juegos-ps5/aventuraps5/'),
-    ('PS5', 'Baile', 'https://portalgames.com.ar/product-category/juegos-ps5/baileps5/'),
-    ('PS5', 'Carreras', 'https://portalgames.com.ar/product-category/juegos-ps5/carrerasps5/'),
-    ('PS5', 'Deportes', 'https://portalgames.com.ar/product-category/juegos-ps5/deportesps5/'),
-    ('PS5', 'Lucha', 'https://portalgames.com.ar/product-category/juegos-ps5/luchaps5/'),
-    ('PS5', 'Para niños', 'https://portalgames.com.ar/product-category/juegos-ps5/ninosps5/'),
-    ('PS5', 'Plataformas', 'https://portalgames.com.ar/product-category/juegos-ps5/plataformasps5/'),
-    ('PS5', 'Shooter', 'https://portalgames.com.ar/product-category/juegos-ps5/shooterps5/'),
-    ('Switch', 'Juegos', 'https://portalgames.com.ar/product-category/nintendo-switch/juegos/')
+# Inventario histórico validado: 18 PS3, 19 PS4, 8 PS5 y 1 Switch.
+CATEGORIES = [
+    ("PS3", "Anime", "https://portalgames.com.ar/product-category/juegos-ps3/anime/"),
+    ("PS3", "Aventura", "https://portalgames.com.ar/product-category/juegos-ps3/aventura/"),
+    ("PS3", "Baile", "https://portalgames.com.ar/product-category/juegos-ps3/baile/"),
+    ("PS3", "Carreras", "https://portalgames.com.ar/product-category/juegos-ps3/carreras/"),
+    ("PS3", "Combos", "https://portalgames.com.ar/product-category/juegos-ps3/combos/"),
+    ("PS3", "Deportes", "https://portalgames.com.ar/product-category/juegos-ps3/deportes/"),
+    ("PS3", "Estrategia", "https://portalgames.com.ar/product-category/juegos-ps3/estrategia-juegos-ps3/"),
+    ("PS3", "Ideal para juntadas", "https://portalgames.com.ar/product-category/juegos-ps3/ideal-para-juntadas/"),
+    ("PS3", "Lucha", "https://portalgames.com.ar/product-category/juegos-ps3/lucha/"),
+    ("PS3", "Multi Jugador Local", "https://portalgames.com.ar/product-category/juegos-ps3/multi-jugador-local/"),
+    ("PS3", "Para niños", "https://portalgames.com.ar/product-category/juegos-ps3/para-ninos/"),
+    ("PS3", "Plataformas", "https://portalgames.com.ar/product-category/juegos-ps3/plataformas/"),
+    ("PS3", "Retro", "https://portalgames.com.ar/product-category/juegos-ps3/retro/"),
+    ("PS3", "Shooter", "https://portalgames.com.ar/product-category/juegos-ps3/shooter/"),
+    ("PS3", "Terror", "https://portalgames.com.ar/product-category/juegos-ps3/terror/"),
+    ("PS3", "Zombies", "https://portalgames.com.ar/product-category/juegos-ps3/zombies/"),
+    ("PS3", "DLC", "https://portalgames.com.ar/product-category/juegos-ps3/dlc/"),
+    ("PS3", "Season Pass", "https://portalgames.com.ar/product-category/juegos-ps3/season-pass/"),
+    ("PS4", "Anime", "https://portalgames.com.ar/product-category/juegos-ps4/anime-juegos-ps4/"),
+    ("PS4", "Aventura", "https://portalgames.com.ar/product-category/juegos-ps4/aventura-juegos-ps4/"),
+    ("PS4", "Baile", "https://portalgames.com.ar/product-category/juegos-ps4/baile-juegos-ps4/"),
+    ("PS4", "Carreras", "https://portalgames.com.ar/product-category/juegos-ps4/carreras-juegos-ps4/"),
+    ("PS4", "Combos", "https://portalgames.com.ar/product-category/juegos-ps4/combos-juegos-ps4/"),
+    ("PS4", "Deportes", "https://portalgames.com.ar/product-category/juegos-ps4/deportes-juegos-ps4/"),
+    ("PS4", "Estrategia", "https://portalgames.com.ar/product-category/juegos-ps4/estrategia/"),
+    ("PS4", "Ideal para juntadas", "https://portalgames.com.ar/product-category/juegos-ps4/ideal-para-juntadas-juegos-ps4/"),
+    ("PS4", "Lucha", "https://portalgames.com.ar/product-category/juegos-ps4/lucha-juegos-ps4/"),
+    ("PS4", "Multijugador Local", "https://portalgames.com.ar/product-category/juegos-ps4/multijugador-local/"),
+    ("PS4", "Para niños", "https://portalgames.com.ar/product-category/juegos-ps4/para-ninos-juegos-ps4/"),
+    ("PS4", "Plataformas", "https://portalgames.com.ar/product-category/juegos-ps4/plataformas-juegos-ps4/"),
+    ("PS4", "Preventas", "https://portalgames.com.ar/product-category/juegos-ps4/preventas/"),
+    ("PS4", "Realidad Virtual", "https://portalgames.com.ar/product-category/juegos-ps4/realidad-virtual/"),
+    ("PS4", "Retro", "https://portalgames.com.ar/product-category/juegos-ps4/retro-juegos-ps4/"),
+    ("PS4", "Shooter", "https://portalgames.com.ar/product-category/juegos-ps4/shooter-juegos-ps4/"),
+    ("PS4", "Simuladores", "https://portalgames.com.ar/product-category/juegos-ps4/simuladores-juegos-ps4/"),
+    ("PS4", "Terror", "https://portalgames.com.ar/product-category/juegos-ps4/terror-juegos-ps4/"),
+    ("PS4", "Zombies", "https://portalgames.com.ar/product-category/juegos-ps4/zombies-juegos-ps4/"),
+    ("PS5", "Aventura", "https://portalgames.com.ar/product-category/juegos-ps5/aventuraps5/"),
+    ("PS5", "Baile", "https://portalgames.com.ar/product-category/juegos-ps5/baileps5/"),
+    ("PS5", "Carreras", "https://portalgames.com.ar/product-category/juegos-ps5/carrerasps5/"),
+    ("PS5", "Deportes", "https://portalgames.com.ar/product-category/juegos-ps5/deportesps5/"),
+    ("PS5", "Lucha", "https://portalgames.com.ar/product-category/juegos-ps5/luchaps5/"),
+    ("PS5", "Para niños", "https://portalgames.com.ar/product-category/juegos-ps5/ninosps5/"),
+    ("PS5", "Plataformas", "https://portalgames.com.ar/product-category/juegos-ps5/plataformasps5/"),
+    ("PS5", "Shooter", "https://portalgames.com.ar/product-category/juegos-ps5/shooterps5/"),
+    ("Switch", "Juegos", "https://portalgames.com.ar/product-category/nintendo-switch/juegos/"),
 ]
+
+BASE_DIR = Path(__file__).resolve().parent
+LOG_FILE = BASE_DIR / "portalgames_definitivo.log.txt"
+SUMMARY_CSV = BASE_DIR / "portalgames_categorias.csv"
+PRODUCTS_CSV = BASE_DIR / "portalgames_productos.csv"
+STATE_FILE = Path(os.getenv("PORTALGAMES_STATE_FILE", "/tmp/portalgames_state.json"))
 
 HEADLESS = os.getenv("HEADLESS", "1") != "0"
 USE_REAL_CHROME = os.getenv("REAL_CHROME", "0") == "1"
-WAIT_BETWEEN_CATEGORIES = (12, 25)
-CHALLENGE_MAX_WAIT = 40
-RETRIES_PER_CATEGORY = 2
+CATEGORY_DELAY = (12, 20)
+PAGE_DELAY = (4, 8)
+MAX_PAGES_PER_CATEGORY = 100
+RETRIES_PER_PAGE = 3
+CHALLENGE_WAIT_SECONDS = 45
 
-LOG_FILE = "portalgames_definitivo.log.txt"
-CSV_FILE = "portalgames_definitivo.csv"
-PRODUCTS_CSV = "portalgames_productos.csv"
-STATE_FILE = "portalgames_state.json"
-
-CF_MARKERS = ["Just a moment", "cf-mitigated", "challenge-platform", "Enable JavaScript and cookies to continue"]
+CF_MARKERS = (
+    "just a moment", "cf-mitigated", "challenge-platform",
+    "checking your browser", "enable javascript and cookies to continue",
+    "attention required", "verify you are human",
+)
 
 def log(message):
     line = f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] {message}"
     print(line, flush=True)
-    with open(LOG_FILE, "a", encoding="utf-8") as f:
+    with LOG_FILE.open("a", encoding="utf-8") as f:
         f.write(line + "\n")
 
-def parse_price(text):
-    cleaned = re.sub(r"[^\d,.\-]", "", (text or "").strip())
-    if not cleaned:
-        return None
-    if "," in cleaned:
-        cleaned = cleaned.replace(".", "").replace(",", ".")
+def normalize_url(url):
+    return urldefrag((url or "").strip())[0]
+
+def parse_amount(raw):
+    text = (raw or "").strip()
+    if not text:
+        return None, ""
+    upper = text.upper()
+    if "U$S" in upper or "USD" in upper or "US$" in upper:
+        currency = "USD"
+    elif "ARS" in upper or "$" in text:
+        # El dominio y la tienda son argentinos; el símbolo $ sin otra marca
+        # se interpreta como ARS, nunca como UYU.
+        currency = "ARS"
+    elif "UYU" in upper or "$U" in upper:
+        currency = "UYU"
     else:
-        cleaned = cleaned.replace(",", "")
+        return None, "NO_IDENTIFICADA"
+
+    cleaned = re.sub(r"[^\d,.\-]", "", text)
+    if not cleaned:
+        return None, currency
+    if "," in cleaned and "." in cleaned:
+        if cleaned.rfind(",") > cleaned.rfind("."):
+            cleaned = cleaned.replace(".", "").replace(",", ".")
+        else:
+            cleaned = cleaned.replace(",", "")
+    elif "," in cleaned:
+        tail = cleaned.rsplit(",", 1)[-1]
+        cleaned = cleaned.replace(",", ".") if len(tail) in (1, 2) else cleaned.replace(",", "")
+    elif "." in cleaned:
+        tail = cleaned.rsplit(".", 1)[-1]
+        if len(tail) == 3:
+            cleaned = cleaned.replace(".", "")
     try:
-        return float(cleaned)
+        return float(cleaned), currency
     except ValueError:
-        return None
+        return None, currency
+
+def stock_status(card):
+    classes = " ".join(card.get("class", [])).lower()
+    text = card.get_text(" ", strip=True).lower()
+    if "outofstock" in classes or "out-of-stock" in classes:
+        return "AGOTADO"
+    if any(x in text for x in ("agotado", "sin stock", "no disponible", "out of stock")):
+        return "AGOTADO"
+    if "instock" in classes or "in-stock" in classes:
+        return "DISPONIBLE"
+    if any(x in text for x in ("disponible", "en stock", "hay existencias")):
+        return "DISPONIBLE"
+    return "NO_VERIFICADO"
+
+def first_attr(node, attrs):
+    if not node:
+        return ""
+    for attr in attrs:
+        value = node.get(attr)
+        if value and not value.startswith("data:image"):
+            return value.strip()
+    return ""
+
+def extract_products(html, page_url, platform, category, page_number):
+    soup = BeautifulSoup(html, "html.parser")
+    cards = soup.select(".product-small, li.product, .product")
+    products = []
+    for card in cards:
+        name_node = card.select_one(
+            ".name.product-title a, .woocommerce-loop-product__title a, "
+            "a.woocommerce-LoopProduct-link, a[href*='/product/']"
+        )
+        if not name_node:
+            continue
+        name = name_node.get_text(" ", strip=True)
+        product_url = normalize_url(urljoin(page_url, name_node.get("href", "")))
+        if not name or not product_url:
+            continue
+
+        price_nodes = card.select(".price ins .woocommerce-Price-amount, .price ins .amount")
+        if not price_nodes:
+            price_nodes = card.select(".price .woocommerce-Price-amount, .price .amount, .woocommerce-Price-amount")
+        price_raw = price_nodes[-1].get_text(" ", strip=True) if price_nodes else ""
+        price, currency = parse_amount(price_raw)
+
+        image = card.select_one("img")
+        image_url = first_attr(image, ("data-src", "data-lazy-src", "data-original", "src"))
+        if image_url:
+            image_url = urljoin(page_url, image_url)
+
+        cat_node = card.select_one(".product-cat, .posted_in, .category")
+        product_category = cat_node.get_text(" ", strip=True) if cat_node else category
+
+        products.append({
+            "platform": platform,
+            "category": category,
+            "name": name,
+            "price": price,
+            "price_raw": price_raw,
+            "currency": currency,
+            "stock": stock_status(card),
+            "url": product_url,
+            "image_url": image_url,
+            "category_origin": category,
+            "page": page_number,
+            "product_category": product_category,
+        })
+    return products, soup
+
+def cloudflare_detected(html, title=""):
+    sample = f"{title}\n{html[:25000]}".lower()
+    return any(marker in sample for marker in CF_MARKERS)
+
+def next_page_url(soup, current_url):
+    selectors = (
+        "a.next.page-numbers", ".woocommerce-pagination a.next",
+        "a[rel='next']", "a.next", "nav.woocommerce-pagination a.next",
+    )
+    for selector in selectors:
+        node = soup.select_one(selector)
+        href = node.get("href") if node else None
+        if href:
+            candidate = normalize_url(urljoin(current_url, href))
+            if candidate != normalize_url(current_url):
+                return candidate
+
+    # Fallback para themes que muestran los números pero no class=next.
+    pagination = soup.select_one(".woocommerce-pagination, nav.pagination, .pagination")
+    if pagination:
+        current = pagination.select_one(".page-numbers.current")
+        current_num = int(current.get_text(strip=True)) if current and current.get_text(strip=True).isdigit() else None
+        if current_num is not None:
+            for node in pagination.select("a.page-numbers"):
+                label = node.get_text(strip=True)
+                if label.isdigit() and int(label) == current_num + 1 and node.get("href"):
+                    return normalize_url(urljoin(current_url, node["href"]))
+    return None
 
 async def close_popups(page):
-    for selector in ["button:has-text('Aceptar')", "button:has-text('Cerrar')", "button:has-text('No, gracias')", ".close", ".mfp-close", "[aria-label='Close']"]:
+    for selector in (
+        "button:has-text('Aceptar')", "button:has-text('Cerrar')",
+        "button:has-text('No, gracias')", ".mfp-close", "[aria-label='Close']",
+    ):
         try:
-            buttons = page.locator(selector)
-            for i in range(min(await buttons.count(), 5)):
-                try:
-                    if await buttons.nth(i).is_visible():
-                        await buttons.nth(i).click(timeout=1500)
-                        await page.wait_for_timeout(500)
-                except Exception:
-                    pass
+            nodes = page.locator(selector)
+            for index in range(min(await nodes.count(), 4)):
+                item = nodes.nth(index)
+                if await item.is_visible():
+                    await item.click(timeout=1200)
         except Exception:
             pass
 
-async def extract_products(page):
-    products = []
-    cards = page.locator(".product-small")
-    for i in range(await cards.count()):
-        card = cards.nth(i)
+async def wait_for_challenge(page):
+    deadline = CHALLENGE_WAIT_SECONDS
+    for _ in range(deadline):
         try:
-            name_locator = card.locator(".name.product-title.woocommerce-loop-product__title a")
-            name = (await name_locator.inner_text()).strip()
-            url = (await name_locator.get_attribute("href") or "").strip()
+            title = await page.title()
+            html = await page.content()
+            if not cloudflare_detected(html, title):
+                return True
         except Exception:
-            name, url = "", ""
-        try:
-            price_raw = (await card.locator(".woocommerce-Price-amount").first.inner_text()).strip()
-        except Exception:
-            price_raw = ""
-        try:
-            category = (await card.locator(".product-cat").first.inner_text()).strip()
-        except Exception:
-            category = ""
-        if name and url:
-            products.append({"name": name, "url": url, "price_ars": parse_price(price_raw), "price_raw": price_raw, "category": category})
-    return list({p["url"]: p for p in products}.values())
-
-async def wait_challenge(page):
-    for _ in range(CHALLENGE_MAX_WAIT):
-        try:
-            title = (await page.title()).lower()
-        except Exception:
-            title = ""
-        if "just a moment" not in title and "un momento" not in title:
-            return True
+            pass
         await page.wait_for_timeout(1000)
     return False
 
-async def scrape_category(page, platform, category, url):
-    log("=" * 70)
-    log(f"INICIO {platform} | {category}")
-    log(f"URL: {url}")
-    result = {"platform": platform, "category": category, "url": url, "http_status": None, "html_chars": 0, "products": []}
-
-    for attempt in range(1, RETRIES_PER_CATEGORY + 1):
-        log(f"Intento {attempt}/{RETRIES_PER_CATEGORY}")
+async def fetch_page(page, url):
+    last_status = None
+    for attempt in range(1, RETRIES_PER_PAGE + 1):
         try:
             response = await page.goto(url, wait_until="domcontentloaded", timeout=90000)
-            status = response.status if response else None
-            result["http_status"] = status
-            log(f"HTTP inicial: {status}")
-
-            passed = await wait_challenge(page)
-            if not passed:
-                log(f"El desafío de Cloudflare no se resolvió en {CHALLENGE_MAX_WAIT}s")
-
-            await page.wait_for_timeout(random.randint(3000, 6000))
+            last_status = response.status if response else None
+            log(f"HTTP {last_status} | intento {attempt}/{RETRIES_PER_PAGE} | {url}")
+            await page.wait_for_timeout(random.randint(1800, 3200))
             await close_popups(page)
 
-            for _ in range(6):
-                await page.mouse.wheel(0, random.randint(600, 1200))
-                await page.wait_for_timeout(random.randint(700, 1500))
-
             html = await page.content()
-            result["html_chars"] = len(html)
-            markers = [m for m in CF_MARKERS if m.lower() in html.lower()]
-            if markers:
-                log("Marcadores Cloudflare presentes: " + ", ".join(markers))
-            else:
-                log("No se detectaron marcadores Cloudflare conocidos.")
+            title = await page.title()
+            if cloudflare_detected(html, title):
+                log(f"Cloudflare/desafío detectado. Esperando hasta {CHALLENGE_WAIT_SECONDS}s.")
+                solved = await wait_for_challenge(page)
+                if not solved:
+                    log("El desafío sigue presente al terminar la espera.")
+                    if attempt < RETRIES_PER_PAGE:
+                        await asyncio.sleep(random.randint(12, 22))
+                        continue
+                    return None, last_status, "CLOUDFLARE_NO_RESUELTO"
+                html = await page.content()
 
-            products = await extract_products(page)
-            result["products"] = products
-            log(f"HTML: {len(html)} caracteres")
-            log(f"PRODUCTOS ENCONTRADOS: {len(products)}")
-            for p in products[:10]:
-                log(f"  - {p['name']} | {p['price_raw']} | {p['url']}")
+            if last_status in (403, 429, 503) and not html:
+                if attempt < RETRIES_PER_PAGE:
+                    await asyncio.sleep(random.randint(12, 22))
+                    continue
+            return html, last_status, ""
+        except PlaywrightTimeoutError as exc:
+            log(f"Timeout navegando {url}: {exc}")
+        except Exception as exc:
+            log(f"Error navegando {url}: {type(exc).__name__}: {exc}")
+        if attempt < RETRIES_PER_PAGE:
+            await asyncio.sleep(random.randint(10, 20))
+    return None, last_status, "ERROR_TRAS_REINTENTOS"
 
-            if products:
-                return result
+async def scrape_category(page, platform, category, start_url):
+    log("=" * 72)
+    log(f"INICIO {platform} | {category} | {start_url}")
+    result = {
+        "platform": platform, "category": category, "url": start_url,
+        "http_status": "", "pages": 0, "products_found": 0,
+        "unique_products": 0, "status": "OK", "products": [],
+    }
+    visited = set()
+    current_url = start_url
+    category_products = {}
 
-            try:
-                log(f"Título de página: {await page.title()}")
-            except Exception:
-                pass
-            try:
-                log("Texto body: " + (await page.locator("body").inner_text())[:1000].replace("\n", " | "))
-            except Exception:
-                pass
+    for page_number in range(1, MAX_PAGES_PER_CATEGORY + 1):
+        current_url = normalize_url(current_url)
+        if not current_url or current_url in visited:
+            log("Paginación detenida: URL vacía o repetida.")
+            break
+        visited.add(current_url)
 
-            if attempt < RETRIES_PER_CATEGORY:
-                espera = random.randint(20, 40)
-                log(f"Sin productos. Reintentando en {espera}s (mismo contexto)...")
-                await asyncio.sleep(espera)
+        if page_number > 1:
+            await asyncio.sleep(random.randint(*PAGE_DELAY))
 
-        except PlaywrightTimeoutError as e:
-            log(f"TIMEOUT: {e}")
-        except Exception as e:
-            log(f"ERROR: {type(e).__name__}: {e}")
+        html, status, error = await fetch_page(page, current_url)
+        result["http_status"] = status if status is not None else ""
+        if html is None:
+            result["status"] = error or "ERROR"
+            log(f"Categoría interrumpida en página {page_number}: {result['status']}")
+            break
 
+        products, soup = extract_products(html, current_url, platform, category, page_number)
+        result["pages"] = page_number
+        result["products_found"] += len(products)
+        for product in products:
+            key = product["url"]
+            if key in category_products:
+                continue
+            category_products[key] = product
+
+        log(f"Página {page_number}: {len(products)} productos; acumulado único categoría: {len(category_products)}")
+        following = next_page_url(soup, current_url)
+        if not following:
+            log("No se encontró enlace de página siguiente; fin de categoría.")
+            break
+        if following in visited:
+            log("El enlace siguiente apunta a una página ya visitada; se corta el ciclo.")
+            break
+        current_url = following
+    else:
+        result["status"] = "LIMITE_PAGINAS"
+
+    result["products"] = list(category_products.values())
+    result["unique_products"] = len(result["products"])
+    if result["pages"] == 0 and result["status"] == "OK":
+        result["status"] = "SIN_PAGINAS"
+    result["products_found"] = result["unique_products"]
+    log(f"FIN {platform} | {category} | páginas={result['pages']} | únicos={result['unique_products']} | estado={result['status']}")
     return result
 
+def write_csvs(results):
+    summary_fields = ["platform", "category", "url", "http_status", "pages", "products_found", "status"]
+    with SUMMARY_CSV.open("w", newline="", encoding="utf-8-sig") as f:
+        writer = csv.DictWriter(f, fieldnames=summary_fields)
+        writer.writeheader()
+        for item in results:
+            writer.writerow({key: item.get(key, "") for key in summary_fields})
+
+    # Deduplicación global por URL, conservando todas las categorías de origen.
+    unique = {}
+    category_sources = {}
+    for result in results:
+        for product in result["products"]:
+            url = product["url"]
+            category_sources.setdefault(url, [])
+            origin = f"{product['platform']} - {product['category']}"
+            if origin not in category_sources[url]:
+                category_sources[url].append(origin)
+            if url not in unique:
+                unique[url] = product
+
+    product_fields = [
+        "platform", "category", "name", "price", "price_raw", "currency",
+        "stock", "url", "image_url", "category_origin", "categories",
+        "page", "product_category",
+    ]
+    with PRODUCTS_CSV.open("w", newline="", encoding="utf-8-sig") as f:
+        writer = csv.DictWriter(f, fieldnames=product_fields)
+        writer.writeheader()
+        for url, product in unique.items():
+            row = dict(product)
+            row["categories"] = " | ".join(category_sources[url])
+            writer.writerow(row)
+    return len(unique)
+
 async def main():
-    Path(LOG_FILE).write_text("", encoding="utf-8")
-    log("PORTALGAMES - SCRAPER DEFINITIVO | 46 CATEGORIAS")
-    log("Un solo navegador/contexto para las 46 categorías (se conserva la cookie cf_clearance)")
-    log(f"Categorías configuradas: {len(TEST_CATEGORIES)} | headless={HEADLESS} | chrome real={USE_REAL_CHROME}")
+    LOG_FILE.write_text("", encoding="utf-8")
+    log("PORTALGAMES - CUARENTENA | SCRAPER COMPLETO")
+    log(f"Categorías configuradas: {len(CATEGORIES)} (PS3=18, PS4=19, PS5=8, Switch=1)")
+    log(f"Headless={HEADLESS} | Chrome real={USE_REAL_CHROME} | límite páginas/categoría={MAX_PAGES_PER_CATEGORY}")
 
-    results = []
     async with async_playwright() as playwright:
-        launch_kwargs = dict(headless=HEADLESS, args=["--disable-blink-features=AutomationControlled", "--no-sandbox", "--disable-dev-shm-usage"])
+        launch = {
+            "headless": HEADLESS,
+            "args": ["--disable-blink-features=AutomationControlled", "--no-sandbox", "--disable-dev-shm-usage"],
+        }
         if USE_REAL_CHROME:
-            launch_kwargs["channel"] = "chrome"
+            launch["channel"] = "chrome"
+        browser = await playwright.chromium.launch(**launch)
 
-        browser = await playwright.chromium.launch(**launch_kwargs)
-        context = await browser.new_context(
-            viewport={"width": 1366, "height": 768},
-            locale="es-AR",
-            timezone_id="America/Argentina/Buenos_Aires",
-            java_script_enabled=True,
-            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
-        )
+        context_options = {
+            "viewport": {"width": 1366, "height": 768},
+            "locale": "es-AR",
+            "timezone_id": "America/Argentina/Buenos_Aires",
+            "java_script_enabled": True,
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+        }
+        if STATE_FILE.exists():
+            try:
+                context_options["storage_state"] = str(STATE_FILE)
+                log("Se carga estado de sesión previo desde almacenamiento temporal.")
+            except Exception as exc:
+                log(f"No se pudo preparar estado previo: {exc}")
+
+        context = await browser.new_context(**context_options)
         await context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined});")
         page = await context.new_page()
-
+        results = []
         try:
-            for i, (platform, category, url) in enumerate(TEST_CATEGORIES):
-                if i > 0:
-                    espera = random.randint(*WAIT_BETWEEN_CATEGORIES)
-                    log(f"Esperando {espera} segundos antes de la siguiente categoría (misma sesión)...")
-                    await asyncio.sleep(espera)
+            for index, (platform, category, url) in enumerate(CATEGORIES):
+                if index:
+                    delay = random.randint(*CATEGORY_DELAY)
+                    log(f"Espera entre categorías: {delay}s")
+                    await asyncio.sleep(delay)
                 results.append(await scrape_category(page, platform, category, url))
                 try:
-                    await context.storage_state(path=STATE_FILE)
-                except Exception:
-                    pass
+                    await context.storage_state(path=str(STATE_FILE))
+                except Exception as exc:
+                    log(f"No se pudo guardar estado de sesión temporal: {exc}")
         finally:
-            try:
-                await context.close()
-            except Exception:
-                pass
-            try:
-                await browser.close()
-            except Exception:
-                pass
+            await context.close()
+            await browser.close()
 
-    with open(CSV_FILE, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=["platform", "category", "url", "http_status", "html_chars", "products_found"])
-        writer.writeheader()
-        for r in results:
-            writer.writerow({"platform": r["platform"], "category": r["category"], "url": r["url"], "http_status": r["http_status"], "html_chars": r["html_chars"], "products_found": len(r["products"])})
-
-    with open(PRODUCTS_CSV, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=["platform", "category", "name", "price_ars", "price_raw", "url"])
-        writer.writeheader()
-        for r in results:
-            for p in r["products"]:
-                writer.writerow({"platform": r["platform"], "category": r["category"], "name": p["name"], "price_ars": p["price_ars"], "price_raw": p["price_raw"], "url": p["url"]})
-
-    log("=" * 70)
-    log("RESULTADO FINAL")
-    for r in results:
-        log(f"{r['platform']} | {r['category']} | HTTP {r['http_status']} | productos: {len(r['products'])} | HTML: {r['html_chars']} chars")
-    log(f"CSV generado: {CSV_FILE}")
-    log(f"Productos: {PRODUCTS_CSV}")
-    log(f"LOG generado: {LOG_FILE}")
+    unique_count = write_csvs(results)
+    log("=" * 72)
+    log("RESUMEN FINAL POR PLATAFORMA")
+    for platform in ("PS3", "PS4", "PS5", "Switch"):
+        subset = [r for r in results if r["platform"] == platform]
+        log(f"{platform}: {sum(r['products_found'] for r in subset)} productos por categoría; {len(subset)} categorías")
+    log(f"Categorías completadas: {sum(1 for r in results if r['status'] == 'OK')}/{len(CATEGORIES)}")
+    log(f"Productos únicos globales por URL: {unique_count}")
+    log(f"CSV categorías: {SUMMARY_CSV}")
+    log(f"CSV productos: {PRODUCTS_CSV}")
+    log(f"LOG: {LOG_FILE}")
 
 if __name__ == "__main__":
     asyncio.run(main())
