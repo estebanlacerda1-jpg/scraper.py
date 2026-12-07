@@ -90,10 +90,31 @@ def obtener_siguiente_pagina(soup, url_actual):
         nodo = soup.select_one(selector)
         href = nodo.get("href") if nodo else None
         if href:
-            siguiente = urljoin(url_actual, href)
-            if urlparse(siguiente).path != urlparse(url_actual).path:
-                return siguiente
-    return None
+            return urljoin(url_actual, href)
+
+    # Algunas plantillas muestran solo números (1, 2, 3) y no un botón "siguiente".
+    ruta = urlparse(url_actual).path.rstrip("/")
+    actual = re.search(r"/page/(\\d+)$", ruta)
+    pagina_actual = int(actual.group(1)) if actual else 1
+    candidatas = []
+    for nodo in soup.select("a.page-numbers, a.page-number, .woocommerce-pagination a"):
+        href = nodo.get("href")
+        if not href:
+            continue
+        absoluta = urljoin(url_actual, href)
+        path = urlparse(absoluta).path.rstrip("/")
+        match = re.search(r"/page/(\\d+)$", path)
+        if match:
+            numero = int(match.group(1))
+        else:
+            query = dict(
+                parte.split("=", 1) for parte in urlparse(absoluta).query.split("&")
+                if "=" in parte
+            )
+            numero = int(query.get("product-page", "1")) if query.get("product-page", "1").isdigit() else 1
+        if numero > pagina_actual:
+            candidatas.append((numero, absoluta))
+    return min(candidatas, key=lambda x: x[0])[1] if candidatas else None
 
 
 def procesar_categoria(nombre_categoria, url_inicial, session, log):
