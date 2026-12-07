@@ -61,45 +61,67 @@ def texto_limpio(nodo):
     return nodo.get_text(" ", strip=True) if nodo else ""
 
 
-def extraer_precio_transferencia(texto):
+def extraer_modalidades_precio(texto):
     """
-    Extrae únicamente un importe claramente asociado a transferencia.
-    Primero busca el patrón habitual de las tarjetas de categoría y luego
-    el bloque detallado de transferencia de la ficha individual.
+    Extrae por separado los tres importes que publica MDQ:
+    precio con tarjeta, transferencia y valor de cada cuota.
+    No convierte porcentajes de descuento en precios.
     """
-    plano = re.sub(r"\s+", " ", texto or " ").strip()
+    plano = re.sub(r"\\s+", " ", texto or " ").strip()
 
-    # En MDQ las tarjetas muestran: "TRANSFERENCIA · 30% OFF $19.500,00".
-    # Si hay descuento, consumimos obligatoriamente el porcentaje completo antes
-    # de capturar el importe. Así nunca confundimos "30" con el precio.
-    patrones_tarjeta = [
-        r"TRANSFERENCIA\s*(?:·|\-|:)?\s*\d+\s*%\s*OFF\s*\$\s*([\d.,]+)",
-        r"TRANSFERENCIA\s*(?:·|\-|:)?\s*\$\s*([\d.,]+)",
-        r"PRECIO\s+FINAL\s+CON\s+TRANSFERENCIA[^$\d]{0,80}\$\s*([\d.,]+)",
-    ]
-    for patron in patrones_tarjeta:
-        match = re.search(patron, plano, flags=re.IGNORECASE)
-        if match:
-            mostrado = match.group(1)
-            valor = normalizar_numero(mostrado)
-            if valor != "":
-                return valor, mostrado
+    def buscar(patrones):
+        for patron in patrones:
+            match = re.search(patron, plano, flags=re.IGNORECASE)
+            if match:
+                mostrado = match.group(1)
+                valor = normalizar_numero(mostrado)
+                if valor != "":
+                    return valor, mostrado
+        return "", ""
 
-    # En algunas fichas la etiqueta muestra el descuento (p.ej. 30% OFF)
-    # y el importe real aparece inmediatamente después. Solo aceptamos este
-    # formato en la ficha y exigimos que luego aparezca "Ahorrás".
-    patron_ficha = (
-        r"TRANSFERENCIA\s*(?:·|\-|:)\s*\d+\s*%\s*OFF\s*"
-        r"\$\s*([\d.,]+)\s+Ahorr(?:á|a)s\b"
+    credito = buscar([
+        r"PRECIO\\s+CON\\s+TARJETA\\s*(?:Desde\\s*)?\\$\\s*([\\d.,]+)",
+    ])
+
+    transferencia = buscar([
+        r"TRANSFERENCIA\\s*(?:·|\\-|:)?\\s*\\d+\\s*%\\s*OFF\\s*(?:Desde\\s*)?\\$\\s*([\\d.,]+)",
+        r"TRANSFERENCIA\\s*(?:·|\\-|:)?\\s*(?:Desde\\s*)?\\$\\s*([\\d.,]+)",
+        r"PRECIO\\s+FINAL\\s+CON\\s+TRANSFERENCIA[^$\\d]{0,80}\\$\\s*([\\d.,]+)",
+    ])
+
+    cuotas = buscar([
+        r"(?:\\d+)\\s*CUOTAS?\\s*SIN\\s*INTER[ÉE]S[^$]{0,120}?(?:Desde\\s*)?\\$\\s*([\\d.,]+)",
+        r"CUOTAS?\\s*SIN\\s*INTER[ÉE]S[^$]{0,120}?\\d+\\s*[x×]\\s*\\$\\s*([\\d.,]+)",
+        r"\\d+\\s*[x×]\\s*\\$\\s*([\\d.,]+)",
+    ])
+
+    cantidad_cuotas = ""
+    match_cantidad = re.search(
+        r"(\\d+)\\s*CUOTAS?\\s*SIN\\s*INTER[ÉE]S|CUOTAS?\\s*SIN\\s*INTER[ÉE]S[^$]{0,120}?(\\d+)\\s*[x×]",
+        plano,
+        flags=re.IGNORECASE,
     )
-    match = re.search(patron_ficha, plano, flags=re.IGNORECASE)
-    if match:
-        mostrado = match.group(1)
-        valor = normalizar_numero(mostrado)
-        if valor != "":
-            return valor, mostrado
+    if match_cantidad:
+        cantidad_cuotas = match_cantidad.group(1) or match_cantidad.group(2) or ""
 
-    return "", ""
+    return {
+        "precio_credito": credito[0],
+        "precio_credito_mostrado": credito[1],
+        "precio_transferencia": transferencia[0],
+        "precio_transferencia_mostrado": transferencia[1],
+        "precio_cuotas": cuotas[0],
+        "precio_cuotas_mostrado": cuotas[1],
+        "cantidad_cuotas": cantidad_cuotas,
+    }
+
+
+def extraer_precio_transferencia(texto):
+    """Compatibilidad con la consulta puntual de fichas especiales."""
+    modalidades = extraer_modalidades_precio(texto)
+    return (
+        modalidades["precio_transferencia"],
+        modalidades["precio_transferencia_mostrado"],
+    )
 
 
 # Únicas fichas autorizadas para consulta individual.
@@ -222,11 +244,15 @@ def procesar_categoria(nombre_categoria, url_inicial, session, log):
                 nombre = texto_limpio(enlace)
 
             texto_tarjeta = texto_limpio(tarjeta)
-            precio, precio_mostrado = extraer_precio_transferencia(texto_tarjeta)
+            modalidades = extraer_modalidades_precio(texto_tarjeta)
+            precio = modalidades["precio_transferencia"]
+            precio_mostrado = modalidades["precio_transferencia_mostrado"]
             if precio == "" and producto_url in FICHAS_PRECIO_ESPECIALES:
                 precio, precio_mostrado = obtener_precio_ficha(
                     producto_url, session, log, nombre
                 )
+                modalidades["precio_transferencia"] = precio
+                modalidades["precio_transferencia_mostrado"] = precio_mostrado
                 if precio != "":
                     log.append(f"  Precio transferencia recuperado en ficha especial: {nombre} = {precio_mostrado}")
 
@@ -244,8 +270,17 @@ def procesar_categoria(nombre_categoria, url_inicial, session, log):
                 "nombre": nombre,
                 "categoria": nombre_categoria,
                 "categoria_visible": categoria_visible,
+                # "precio" se conserva como alias del precio por transferencia
+                # para mantener compatibilidad con el resto del proyecto.
                 "precio": precio,
                 "precio_mostrado": precio_mostrado,
+                "precio_credito": modalidades["precio_credito"],
+                "precio_credito_mostrado": modalidades["precio_credito_mostrado"],
+                "precio_transferencia": modalidades["precio_transferencia"],
+                "precio_transferencia_mostrado": modalidades["precio_transferencia_mostrado"],
+                "precio_cuotas": modalidades["precio_cuotas"],
+                "precio_cuotas_mostrado": modalidades["precio_cuotas_mostrado"],
+                "cantidad_cuotas": modalidades["cantidad_cuotas"],
                 "moneda": moneda,
                 "url": producto_url,
                 "pagina": numero_pagina,
@@ -269,8 +304,8 @@ def procesar_categoria(nombre_categoria, url_inicial, session, log):
 def obtener_productos():
     log = [
         "=== MDQ STORE - SCRAPER MULTICATEGORÍA ===",
-        "Criterio de precio: exclusivamente transferencia.",
-        "No se usan precios con tarjeta, cuotas ni mínimos de rangos.",
+        "Criterio: se guardan por separado tarjeta, transferencia y cuota individual.",
+        "El campo precio se conserva como alias de transferencia para compatibilidad.",
     ]
     session = requests.Session()
     session.headers.update(HEADERS)
@@ -310,6 +345,13 @@ def guardar_csv(productos):
         "categoria_visible",
         "precio",
         "precio_mostrado",
+        "precio_credito",
+        "precio_credito_mostrado",
+        "precio_transferencia",
+        "precio_transferencia_mostrado",
+        "precio_cuotas",
+        "precio_cuotas_mostrado",
+        "cantidad_cuotas",
         "moneda",
         "url",
         "pagina",
