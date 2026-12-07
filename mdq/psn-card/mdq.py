@@ -94,7 +94,7 @@ def obtener_siguiente_pagina(soup, url_actual):
 
     # Algunas plantillas muestran solo números (1, 2, 3) y no un botón "siguiente".
     ruta = urlparse(url_actual).path.rstrip("/")
-    actual = re.search(r"/page/(\\d+)$", ruta)
+    actual = re.search(r"/page/(\d+)$", ruta)
     pagina_actual = int(actual.group(1)) if actual else 1
     candidatas = []
     for nodo in soup.select("a.page-numbers, a.page-number, .woocommerce-pagination a"):
@@ -103,7 +103,7 @@ def obtener_siguiente_pagina(soup, url_actual):
             continue
         absoluta = urljoin(url_actual, href)
         path = urlparse(absoluta).path.rstrip("/")
-        match = re.search(r"/page/(\\d+)$", path)
+        match = re.search(r"/page/(\d+)$", path)
         if match:
             numero = int(match.group(1))
         else:
