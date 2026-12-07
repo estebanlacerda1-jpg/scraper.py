@@ -22,7 +22,7 @@ HTTP página 3: 200 - https://mdqstore.com/categoria-producto/juegos-ps4/page/3/
 Contenedores página 3: 110
 Productos nuevos página 3: 55
 Total únicos Juegos PS4: 215
-Sin precio explícito de transferencia: 0
+Sin precio explícito de transferencia: 1
 
 === JUEGOS PS5 ===
 URL inicial: https://mdqstore.com/categoria-producto/juegos-ps5/
@@ -33,7 +33,7 @@ HTTP página 2: 200 - https://mdqstore.com/categoria-producto/juegos-ps5/page/2/
 Contenedores página 2: 100
 Productos nuevos página 2: 50
 Total únicos Juegos PS5: 130
-Sin precio explícito de transferencia: 0
+Sin precio explícito de transferencia: 1
 
 === FORTNITE ===
 URL inicial: https://mdqstore.com/categoria-producto/fornite/
@@ -61,8 +61,8 @@ Sin precio explícito de transferencia: 5
 
 === RESUMEN ===
 Juegos PS3: 32 productos; 32 con precio transferencia
-Juegos PS4: 215 productos; 215 con precio transferencia
-Juegos PS5: 130 productos; 130 con precio transferencia
+Juegos PS4: 215 productos; 214 con precio transferencia
+Juegos PS5: 130 productos; 129 con precio transferencia
 Fortnite: 6 productos; 5 con precio transferencia
 PS Plus: 20 productos; 20 con precio transferencia
 PSN Card: 5 productos; 0 con precio transferencia
