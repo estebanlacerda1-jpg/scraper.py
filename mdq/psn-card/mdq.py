@@ -68,8 +68,9 @@ def extraer_precio_transferencia(texto):
     """
     plano = re.sub(r"\s+", " ", texto or "")
     patrones = [
-        r"TRANSFERENCIA\s*(?:·|\-|:)?\s*(?:\d+\s*%\s*OFF\s*)?\$?\s*([\d.,]+)",
-        r"PRECIO\s+FINAL\s+CON\s+TRANSFERENCIA[^$\d]{0,80}\$?\s*([\d.,]+)",
+        # El lookahead evita que el regex retroceda y capture "30" de "30% OFF".
+        r"TRANSFERENCIA\s*(?:·|\-|:)?\s*(?:\d+\s*%\s*OFF\s*)?\$?\s*(?!\d+(?:[.,]\d+)?\s*%)([\d.,]+)",
+        r"PRECIO\s+FINAL\s+CON\s+TRANSFERENCIA[^$\d]{0,80}\$?\s*(?!\d+(?:[.,]\d+)?\s*%)([\d.,]+)",
     ]
     for patron in patrones:
         match = re.search(patron, plano, flags=re.IGNORECASE)
