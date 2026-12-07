@@ -6,432 +6,70 @@ No se usan precios con tarjeta, cuotas ni mínimos de rangos.
 URL inicial: https://mdqstore.com/categoria-producto/juegos-ps3/
 HTTP página 1: 200 - https://mdqstore.com/categoria-producto/juegos-ps3/
 Contenedores página 1: 64
-  Ficha individual GTA V (OFFLINE) PS3: HTTP 200
-  Precio transferencia recuperado en ficha: GTA V (OFFLINE) PS3 = 19.500,00
-  Ficha individual Bully (SOLO ING): HTTP 200
-  Precio transferencia recuperado en ficha: Bully (SOLO ING) = 15.500,00
-  Ficha individual Crash Bandicoot Collection (4 JUEGOS): HTTP 200
-  Precio transferencia recuperado en ficha: Crash Bandicoot Collection (4 JUEGOS) = 19.900,00
-  Ficha individual Call of Duty: Ghosts: HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty: Ghosts = 17.500,00
-  Ficha individual Call of Duty: Modern Warfare Trilogy (ESP): HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty: Modern Warfare Trilogy (ESP) = 19.900,00
-  Ficha individual Call of Duty: Advance Warfare: HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty: Advance Warfare = 16.500,00
-  Ficha individual Cars 2: HTTP 200
-  Precio transferencia recuperado en ficha: Cars 2 = 15.500,00
-  Ficha individual Castle Crashers: HTTP 200
-  Precio transferencia recuperado en ficha: Castle Crashers = 15.500,00
-  Ficha individual Counter Strike: Global Offensive: HTTP 200
-  Precio transferencia recuperado en ficha: Counter Strike: Global Offensive = 16.500,00
-  Ficha individual Dantes Inferno: HTTP 200
-  Precio transferencia recuperado en ficha: Dantes Inferno = 14.900,00
-  Ficha individual Call of Duty: Modern Warfare Trilogy (ING): HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty: Modern Warfare Trilogy (ING) = 17.500,00
-  Ficha individual Call of Duty: Black Ops 3 (ING): HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty: Black Ops 3 (ING) = 17.500,00
-  Ficha individual Call of Duty: Black Ops 3 (ESP): HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty: Black Ops 3 (ESP) = 19.500,00
-  Ficha individual Call of Duty: Black Ops 2 (ING): HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty: Black Ops 2 (ING) = 16.800,00
-  Ficha individual Call of Duty: Black Ops 2 (ESP): HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty: Black Ops 2 (ESP) = 18.500,00
-  Ficha individual Call of Duty: Black Ops 1 (ING): HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty: Black Ops 1 (ING) = 19.500,00
-  Ficha individual Call of Duty: Black Ops 1 (ESP): HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty: Black Ops 1 (ESP) = 21.500,00
-  Ficha individual Alien: Colonial Marines: HTTP 200
-  Precio transferencia recuperado en ficha: Alien: Colonial Marines = 16.500,00
-  Ficha individual Alien: Isolation: HTTP 200
-  Precio transferencia recuperado en ficha: Alien: Isolation = 15.500,00
-  Ficha individual Army of Two: The Devils Cartel: HTTP 200
-  Precio transferencia recuperado en ficha: Army of Two: The Devils Cartel = 16.500,00
-  Ficha individual Assassins Creed Rogue: HTTP 200
-  Precio transferencia recuperado en ficha: Assassins Creed Rogue = 15.800,00
-  Ficha individual Assassins Creed Heritage Collection: HTTP 200
-  Precio transferencia recuperado en ficha: Assassins Creed Heritage Collection = 18.500,00
-  Ficha individual Attack on Titan (SOLO INGLES): HTTP 200
-  Precio transferencia recuperado en ficha: Attack on Titan (SOLO INGLES) = 17.500,00
-  Ficha individual Batman Arkham Collection: HTTP 200
-  Precio transferencia recuperado en ficha: Batman Arkham Collection = 16.500,00
-  Ficha individual Battlefield Hardline: HTTP 200
-  Precio transferencia recuperado en ficha: Battlefield Hardline = 17.500,00
-  Ficha individual Battlefield 3: HTTP 200
-  Precio transferencia recuperado en ficha: Battlefield 3 = 17.500,00
-  Ficha individual Battlefield 4 (Offline): HTTP 200
-  Precio transferencia recuperado en ficha: Battlefield 4 (Offline) = 19.500,00
-  Ficha individual Bioshock Trilogy: HTTP 200
-  Precio transferencia recuperado en ficha: Bioshock Trilogy = 16.500,00
-  Ficha individual Bolt Disney: HTTP 200
-  Precio transferencia recuperado en ficha: Bolt Disney = 15.500,00
-  Ficha individual Beyond Two Souls (INGLES): HTTP 200
-  Precio transferencia recuperado en ficha: Beyond Two Souls (INGLES) = 16.500,00
-  Ficha individual Beyond Two Souls (ESPAÑOL): HTTP 200
-  Precio transferencia recuperado en ficha: Beyond Two Souls (ESPAÑOL) = 18.500,00
-  Ficha individual Mortal Kombat 9: Komplete Edition: HTTP 200
-  Precio transferencia recuperado en ficha: Mortal Kombat 9: Komplete Edition = 19.500,00
 Productos nuevos página 1: 32
 Total únicos Juegos PS3: 32
-Sin precio explícito de transferencia: 0
+Sin precio explícito de transferencia: 32
 
 === JUEGOS PS4 ===
 URL inicial: https://mdqstore.com/categoria-producto/juegos-ps4/
 HTTP página 1: 200 - https://mdqstore.com/categoria-producto/juegos-ps4/
 Contenedores página 1: 160
-  Ficha individual GTA V PS4: HTTP 200
-  Precio transferencia recuperado en ficha: GTA V PS4 = 12.500,00
-  Ficha individual EA SPORTS FC 24: HTTP 200
-  Precio transferencia recuperado en ficha: EA SPORTS FC 24 = 21.500,00
-  Ficha individual EA SPORTS FC 25 PS4: HTTP 200
-  Precio transferencia recuperado en ficha: EA SPORTS FC 25 PS4 = 16.999,00
-  Ficha individual EA SPORTS FC 26 PS4: HTTP 200
-  Precio transferencia recuperado en ficha: EA SPORTS FC 26 PS4 = 29.999,00
-  Ficha individual Red Dead Redeption 2: HTTP 200
-  Precio transferencia recuperado en ficha: Red Dead Redeption 2 = 14.500,00
-  Ficha individual EA SPORTS FC 27 PS4: HTTP 200
-  Precio transferencia recuperado en ficha: EA SPORTS FC 27 PS4 = 34.999,00
-  Ficha individual FIFA 23 (LATINO): HTTP 200
-  Precio transferencia recuperado en ficha: FIFA 23 (LATINO) = 25.500,00
-  Ficha individual Injustice 2: HTTP 200
-  Precio transferencia recuperado en ficha: Injustice 2 = 16.500,00
-  Ficha individual Minecraft PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: Minecraft PS4 & PS5 = 15.800,00
-  Ficha individual Mortal Kombat 11 Ultimate PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Mortal Kombat 11 Ultimate PS4 = 9.999,00
-  Ficha individual Resident Evil 4 Remake: HTTP 200
-  Precio transferencia recuperado en ficha: Resident Evil 4 Remake = 18.500,00
-  Ficha individual F1® 24: HTTP 200
-  Precio transferencia recuperado en ficha: F1® 24 = 29.500,00
-  Ficha individual God of War 4: HTTP 200
-  Precio transferencia recuperado en ficha: God of War 4 = 22.600,00
-  Ficha individual FIFA 22: HTTP 200
-  Precio transferencia recuperado en ficha: FIFA 22 = 29.400,00
-  Ficha individual Cuphead: HTTP 200
-  Precio transferencia recuperado en ficha: Cuphead = 14.200,00
-  Ficha individual Gran Turismo 7 PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Gran Turismo 7 PS4 = 17.900,00
-  Ficha individual It Takes Two: HTTP 200
-  Precio transferencia recuperado en ficha: It Takes Two = 28.500,00
-  Ficha individual NBA 2K24: HTTP 200
-  Precio transferencia recuperado en ficha: NBA 2K24 = 28.650,00
-  Ficha individual FIFA 23 (GALLEGO): HTTP 200
-  Precio transferencia recuperado en ficha: FIFA 23 (GALLEGO) = 19.900,00
-  Ficha individual Ufc 4 PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: Ufc 4 PS4 & PS5 = 28.500,00
-  Ficha individual Call of Duty®: Modern Warfare® III PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty®: Modern Warfare® III PS4 = 25.999,00
-  Ficha individual NBA 2K23: HTTP 200
-  Precio transferencia recuperado en ficha: NBA 2K23 = 25.500,00
-  Ficha individual The Last of us Part 2: HTTP 200
-  Precio transferencia recuperado en ficha: The Last of us Part 2 = 19.800,00
-  Ficha individual F1 2022: HTTP 200
-  Precio transferencia recuperado en ficha: F1 2022 = 27.900,00
-  Ficha individual A Way Out: HTTP 200
-  Precio transferencia recuperado en ficha: A Way Out = 29.950,00
-  Ficha individual Assassins Creed® Mirage PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Assassins Creed® Mirage PS4 = 19.999,00
-  Ficha individual God of War Ragnarok: HTTP 200
-  Precio transferencia recuperado en ficha: God of War Ragnarok = 39.900,00
-  Ficha individual Call of Duty®: Modern Warfare® II PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty®: Modern Warfare® II PS4 = 19.550,00
-  Ficha individual Marvel Spiderman: HTTP 200
-  Precio transferencia recuperado en ficha: Marvel Spiderman = 26.990,00
-  Ficha individual The last of us Remastered: HTTP 200
-  Precio transferencia recuperado en ficha: The last of us Remastered = 26.260,00
-  Ficha individual The Forest: HTTP 200
-  Precio transferencia recuperado en ficha: The Forest = 15.200,00
-  Ficha individual Resident Evil Village: HTTP 200
-  Precio transferencia recuperado en ficha: Resident Evil Village = 18.200,00
-  Ficha individual Resident Evil 6: HTTP 200
-  Precio transferencia recuperado en ficha: Resident Evil 6 = 15.250,00
-  Ficha individual Resident Evil 2 Remake: HTTP 200
-  Precio transferencia recuperado en ficha: Resident Evil 2 Remake = 16.800,00
-  Ficha individual Need for speed Payback PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: Need for speed Payback PS4 & PS5 = 21.500,00
-  Ficha individual Horizon zero dawn: HTTP 200
-  Precio transferencia recuperado en ficha: Horizon zero dawn = 25.500,00
-  Ficha individual Plantas vs Zombies: Garden Warfare 2: HTTP 200
-  Precio transferencia recuperado en ficha: Plantas vs Zombies: Garden Warfare 2 = 14.800,00
-  Ficha individual NBA 2K26 PS4: HTTP 200
-  Precio transferencia recuperado en ficha: NBA 2K26 PS4 = 55.500,00
-  Ficha individual Call of Duty®: Black Ops 6: HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty®: Black Ops 6 = 21.500,00
-  Ficha individual WWE 2K24: HTTP 200
-  Precio transferencia recuperado en ficha: WWE 2K24 = 39.800,00
-  Ficha individual Call of Duty®: WWII: HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty®: WWII = 15.999,00
-  Ficha individual Rust Console Edition: HTTP 200
-  Precio transferencia recuperado en ficha: Rust Console Edition = 26.500,00
-  Ficha individual WRC 10: HTTP 200
-  Precio transferencia recuperado en ficha: WRC 10 = 16.500,00
-  Ficha individual Spiderman Miles Morales: HTTP 200
-  Precio transferencia recuperado en ficha: Spiderman Miles Morales = 25.500,00
-  Ficha individual Resident Evil 7 Biohazard: HTTP 200
-  Precio transferencia recuperado en ficha: Resident Evil 7 Biohazard = 16.800,00
-  Ficha individual Resident Evil 4: HTTP 200
-  Precio transferencia recuperado en ficha: Resident Evil 4 = 15.500,00
-  Ficha individual Outlast 2: HTTP 200
-  Precio transferencia recuperado en ficha: Outlast 2 = 19.700,00
-  Ficha individual Need for speed Heat PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: Need for speed Heat PS4 & PS5 = 28.790,00
-  Ficha individual Need for speed PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: Need for speed PS4 & PS5 = 21.880,00
-  Ficha individual Naruto shippuden storm 4 PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Naruto shippuden storm 4 PS4 = 11.500,00
-  Ficha individual Mortal kombat 11: HTTP 200
-  Precio transferencia recuperado en ficha: Mortal kombat 11 = 14.100,00
-  Ficha individual Dragon Ball Z Kakarot PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Dragon Ball Z Kakarot PS4 = 14.900,00
-  Ficha individual Dragon ball xenoverse 2: HTTP 200
-  Precio transferencia recuperado en ficha: Dragon ball xenoverse 2 = 15.800,00
-  Ficha individual Dragon Ball Fighterz PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Dragon Ball Fighterz PS4 = 33.300,00
-  Ficha individual Days Gone: HTTP 200
-  Precio transferencia recuperado en ficha: Days Gone = 25.500,00
-  Ficha individual Crash Bandicoot 4 PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Crash Bandicoot 4 PS4 = 19.800,00
-  Ficha individual Capitan Tsubasa: HTTP 200
-  Precio transferencia recuperado en ficha: Capitan Tsubasa = 17.900,00
-  Ficha individual Assassins Creed Valhalla: HTTP 200
-  Precio transferencia recuperado en ficha: Assassins Creed Valhalla = 18.250,00
-  Ficha individual NBA 2K25 PS4: HTTP 200
-  Precio transferencia recuperado en ficha: NBA 2K25 PS4 = 43.200,00
-  Ficha individual The Crew Motorfest PS4: HTTP 200
-  Precio transferencia recuperado en ficha: The Crew Motorfest PS4 = 13.500,00
-  Ficha individual Bully PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Bully PS4 = 12.990,00
-  Ficha individual Slime Rancher: HTTP 200
-  Precio transferencia recuperado en ficha: Slime Rancher = 14.250,00
-  Ficha individual Top Spin 2K25: HTTP 200
-  Precio transferencia recuperado en ficha: Top Spin 2K25 = 17.250,00
-  Ficha individual MotoGP 23: HTTP 200
-  Precio transferencia recuperado en ficha: MotoGP 23 = 23.990,00
-  Ficha individual Dirt Rally 2.0: HTTP 200
-  Precio transferencia recuperado en ficha: Dirt Rally 2.0 = 14.900,00
-  Ficha individual Wwe 2K22: HTTP 200
-  Precio transferencia recuperado en ficha: Wwe 2K22 = 29.950,00
-  Ficha individual Elden Ring: HTTP 200
-  Precio transferencia recuperado en ficha: Elden Ring = 39.500,00
-  Ficha individual Watch dogs 2: HTTP 200
-  Precio transferencia recuperado en ficha: Watch dogs 2 = 26.780,00
-  Ficha individual Star Wars Battlefront 2: HTTP 200
-  Precio transferencia recuperado en ficha: Star Wars Battlefront 2 = 16.500,00
-  Ficha individual Minecraft Legends: HTTP 200
-  Precio transferencia recuperado en ficha: Minecraft Legends = 22.500,00
-  Ficha individual Mafia 3 Definitive Edition: HTTP 200
-  Precio transferencia recuperado en ficha: Mafia 3 Definitive Edition = 21.950,00
-  Ficha individual Hogwarts Legacy PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Hogwarts Legacy PS4 = 12.999,00
-  Ficha individual Tom Clancy’s Ghost Recon® Wildlands: HTTP 200
-  Precio transferencia recuperado en ficha: Tom Clancy’s Ghost Recon® Wildlands = 17.250,00
-  Ficha individual Gang Beasts: HTTP 200
-  Precio transferencia recuperado en ficha: Gang Beasts = 14.250,00
-  Ficha individual Far cry 5: HTTP 200
-  Precio transferencia recuperado en ficha: Far cry 5 = 16.900,00
-  Ficha individual Stray: HTTP 200
-  Precio transferencia recuperado en ficha: Stray = 26.900,00
-  Ficha individual Cyberpunk 2077: HTTP 200
-  Precio transferencia recuperado en ficha: Cyberpunk 2077 = 35.600,00
-  Ficha individual Call of Duty®: Modern Warfare® PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty®: Modern Warfare® PS4 = 15.500,00
-  Ficha individual Battlefield 1: HTTP 200
-  Precio transferencia recuperado en ficha: Battlefield 1 = 15.810,00
-  Ficha individual Batman arkham knight: HTTP 200
-  Precio transferencia recuperado en ficha: Batman arkham knight = 15.200,00
 Productos nuevos página 1: 80
 HTTP página 2: 200 - https://mdqstore.com/categoria-producto/juegos-ps4/page/2/
 Contenedores página 2: 160
-  Ficha individual ARK: Survival Evolved: HTTP 200
-  Precio transferencia recuperado en ficha: ARK: Survival Evolved = 16.990,00
-  Ficha individual Call of Duty®: Black Ops 2 PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty®: Black Ops 2 PS4 = 34.999,00
-  Ficha individual Call of Duty®: Black Ops 7 PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Call of Duty®: Black Ops 7 PS4 = 27.999,00
-  Ficha individual WWE 2K25 PS4: HTTP 200
-  Precio transferencia recuperado en ficha: WWE 2K25 PS4 = 29.900,00
-  Ficha individual TIEBREAK PS4: HTTP 200
-  Precio transferencia recuperado en ficha: TIEBREAK PS4 = 16.500,00
-  Ficha individual Need for Speed™ Rivals: HTTP 200
-  Precio transferencia recuperado en ficha: Need for Speed™ Rivals = 19.999,00
-  Ficha individual Resident Evil 5: HTTP 200
-  Precio transferencia recuperado en ficha: Resident Evil 5 = 13.800,00
-  Ficha individual Bratz™ PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Bratz™ PS4 = 18.500,00
-  Ficha individual Ratchet & Clank: HTTP 200
-  Precio transferencia recuperado en ficha: Ratchet & Clank = 15.250,00
-  Ficha individual F1® 23: HTTP 200
-  Precio transferencia recuperado en ficha: F1® 23 = 29.790,00
-  Ficha individual Cars 3: Driven to Win: HTTP 200
-  Precio transferencia recuperado en ficha: Cars 3: Driven to Win = 14.600,00
-  Ficha individual Tom Clancy’s Ghost Recon® Breakpoint: HTTP 200
-  Precio transferencia recuperado en ficha: Tom Clancy’s Ghost Recon® Breakpoint = 16.500,00
-  Ficha individual Lego Star Wars The Skywalker Saga: HTTP 200
-  Precio transferencia recuperado en ficha: Lego Star Wars The Skywalker Saga = 16.800,00
-  Ficha individual Uncharted 4: HTTP 200
-  Precio transferencia recuperado en ficha: Uncharted 4 = 19.999,00
-  Ficha individual Five Nights at Freddy’s Security Breach: HTTP 200
-  Precio transferencia recuperado en ficha: Five Nights at Freddy’s Security Breach = 26.500,00
-  Ficha individual Star Wars Jedi fallen orden: HTTP 200
-  Precio transferencia recuperado en ficha: Star Wars Jedi fallen orden = 28.990,00
-  Ficha individual Sonic Mania: HTTP 200
-  Precio transferencia recuperado en ficha: Sonic Mania = 15.650,00
-  Ficha individual Resident Evil 3: HTTP 200
-  Precio transferencia recuperado en ficha: Resident Evil 3 = 17.900,00
-  Ficha individual Sonic Frontiers: HTTP 200
-  Precio transferencia recuperado en ficha: Sonic Frontiers = 35.490,00
-  Ficha individual Mafia: Edición Definitiva: HTTP 200
-  Precio transferencia recuperado en ficha: Mafia: Edición Definitiva = 25.890,00
-  Ficha individual Lego Batman 3: HTTP 200
-  Precio transferencia recuperado en ficha: Lego Batman 3 = 15.500,00
-  Ficha individual Horizon Forbidden West: HTTP 200
-  Precio transferencia recuperado en ficha: Horizon Forbidden West = 29.900,00
-  Ficha individual Jurassic World Evolution 2: HTTP 200
-  Precio transferencia recuperado en ficha: Jurassic World Evolution 2 = 32.390,00
-  Ficha individual Ghost of Tsushima Ps4: HTTP 200
-  Precio transferencia recuperado en ficha: Ghost of Tsushima Ps4 = 29.460,00
-  Ficha individual Far cry 4: HTTP 200
-  Precio transferencia recuperado en ficha: Far cry 4 = 16.250,00
-  Ficha individual Dragon ball xenoverse XV: HTTP 200
-  Precio transferencia recuperado en ficha: Dragon ball xenoverse XV = 14.100,00
-  Ficha individual DOOM: HTTP 200
-  Precio transferencia recuperado en ficha: DOOM = 14.400,00
-  Ficha individual Detroit Became Humane: HTTP 200
-  Precio transferencia recuperado en ficha: Detroit Became Humane = 13.860,00
-  Ficha individual Crash™ Team Racing Nitro-Fueled: HTTP 200
-  Precio transferencia recuperado en ficha: Crash™ Team Racing Nitro-Fueled = 14.800,00
-  Ficha individual Crash bandicoot n-sane trilogy: HTTP 200
-  Precio transferencia recuperado en ficha: Crash bandicoot n-sane trilogy = 15.800,00
-  Ficha individual Assassins Creed Origins: HTTP 200
-  Precio transferencia recuperado en ficha: Assassins Creed Origins = 17.950,00
-  Ficha individual AO Tennis 2: HTTP 200
-  Precio transferencia recuperado en ficha: AO Tennis 2 = 33.450,00
-  Ficha individual Back 4 Blood: HTTP 200
-  Precio transferencia recuperado en ficha: Back 4 Blood = 30.980,00
-  Ficha individual Tomb Raider: Definitive Survivor Trilogy PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Tomb Raider: Definitive Survivor Trilogy PS4 = 9.777,00
-  Ficha individual Marvel’s Midnight Suns PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Marvel’s Midnight Suns PS4 = 14.995,00
-  Ficha individual UNCHARTED The Nathan Drake Collection PS4: HTTP 200
-  Precio transferencia recuperado en ficha: UNCHARTED The Nathan Drake Collection PS4 = 9.730,00
-  Ficha individual Red Dead Redemption + Red Dead Redemption 2 PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Red Dead Redemption + Red Dead Redemption 2 PS4 = 27.470,00
-  Ficha individual Cuphead & The Delicious Last Course PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Cuphead & The Delicious Last Course PS4 = 16.980,00
-  Ficha individual EA SPORTS FC 27 ULTIMATE PS4: HTTP 200
-  Precio transferencia recuperado en ficha: EA SPORTS FC 27 ULTIMATE PS4 = 62.500,00
-  Ficha individual FC 26 + PS PLUS 12 MESES ESSENTIAL PS4: HTTP 200
-  Precio transferencia recuperado en ficha: FC 26 + PS PLUS 12 MESES ESSENTIAL PS4 = 84.999,00
-  Ficha individual MXGP – The Official Motocross Videogame PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: MXGP – The Official Motocross Videogame PS4 & PS5 = 19.900,00
-  Ficha individual OneShot: World PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: OneShot: World PS4 & PS5 = 19.900,00
-  Ficha individual Dakar 18 PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: Dakar 18 PS4 & PS5 = 19.900,00
-  Ficha individual inFAMOUS Second Son PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: inFAMOUS Second Son PS4 & PS5 = 14.200,00
-  Ficha individual The Texas Chain Saw Massacre PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: The Texas Chain Saw Massacre PS4 & PS5 = 14.500,00
-  Ficha individual The Quarry PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: The Quarry PS4 & PS5 = 17.500,00
-  Ficha individual Trackmania Turbo PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: Trackmania Turbo PS4 & PS5 = 18.900,00
-  Ficha individual Paw Patrol La poderosa patrulla CANINA salva Bahía Aventura PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: Paw Patrol La poderosa patrulla CANINA salva Bahía Aventura PS4 & PS5 = 19.900,00
-  Ficha individual ALAN WAKE REMASTERED PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: ALAN WAKE REMASTERED PS4 & PS5 = 16.900,00
-  Ficha individual MONSTER HUNTER: WORLD™ PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: MONSTER HUNTER: WORLD™ PS4 & PS5 = 15.500,00
-  Ficha individual Blood & Truth VR PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: Blood & Truth VR PS4 & PS5 = 29.900,00
-  Ficha individual VR Ping Pong PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: VR Ping Pong PS4 & PS5 = 18.500,00
-  Ficha individual No Man’s Sky PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: No Man’s Sky PS4 & PS5 = 35.500,00
-  Ficha individual INAZUMA ELEVEN: Heroes’ Victory Road  PS4 & PS5: HTTP 200
-  Precio transferencia recuperado en ficha: INAZUMA ELEVEN: Heroes’ Victory Road  PS4 & PS5 = 49.500,00
-  Ficha individual Wobbly Life PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Wobbly Life PS4 = 14.900,00
-  Ficha individual Mortal Kombat: Legacy Kollection PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Mortal Kombat: Legacy Kollection PS4 = 49.900,00
-  Ficha individual Tony Hawk’s™ Pro Skater™ 3+4 PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Tony Hawk’s™ Pro Skater™ 3+4 PS4 = 45.500,00
-  Ficha individual Tralalero Tralala™: Battle Royale PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Tralalero Tralala™: Battle Royale PS4 = 16.500,00
-  Ficha individual Prince of Persia The Lost Crown PS4: HTTP 200
-  Precio transferencia recuperado en ficha: Prince of Persia The Lost Crown PS4 = 13.500,00
-  Ficha individual Mafia Trilogía: HTTP 200
-  Precio transferencia recuperado en ficha: Mafia Trilogía = 13.900,00
-  Ficha individual METAL SLUG XX: HTTP 200
-  Precio transferencia recuperado en ficha: METAL SLUG XX = 9.500,00
-  Ficha individual METAL SLUG 3: HTTP 200
-  Precio transferencia recuperado en ficha: METAL SLUG 3 = 13.800,00
-  Ficha individual METAL SLUG ANTHOLOGY™: HTTP 200
-  Precio transferencia recuperado en ficha: METAL SLUG ANTHOLOGY™ = 14.250,00
-  Ficha individual Hollow Knight: HTTP 200
-  Precio transferencia recuperado en ficha: Hollow Knight = 14.200,00
-  Ficha individual Overcooked! 2: HTTP 200
-  Precio transferencia recuperado en ficha: Overcooked! 2 = 14.200,00
-  Ficha individual SONIC SUPERSTARS: HTTP 200
-  Precio transferencia recuperado en ficha: SONIC SUPERSTARS = 19.999,00
-  Ficha individual Sonic Origins: HTTP 200
-  Precio transferencia recuperado en ficha: Sonic Origins = 34.900,00
-  Ficha individual Sonic Colours Ultimate: HTTP 200
-  Precio transferencia recuperado en ficha: Sonic Colours Ultimate = 42.800,00
-  Ficha individual LEGO® El Hobbit™: HTTP 200
-  Precio transferencia recuperado en ficha: LEGO® El Hobbit™ = 14.500,00
-  Ficha individual LEGO® NINJAGO® La Película: HTTP 200
-  Precio transferencia recuperado en ficha: LEGO® NINJAGO® La Película = 9.700,00
-  Ficha individual LEGO® Los Increíbles: HTTP 200
-  Precio transferencia recuperado en ficha: LEGO® Los Increíbles = 9.500,00
-  Ficha individual LEGO® DC Super-Villains: HTTP 200
-  Precio transferencia recuperado en ficha: LEGO® DC Super-Villains = 9.900,00
-  ERROR ficha individual LEGO® CITY Undercover: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-  Ficha individual LEGO® Brawls: HTTP 403
-  Ficha individual theHunter: Call of the Wild™: HTTP 403
-  Ficha individual Subnautica: HTTP 403
-  Ficha individual Red Dead Redemption: HTTP 403
-  Ficha individual Mortal Kombat X: HTTP 403
-  Ficha individual MotoGP™24: HTTP 403
-  Ficha individual Human Fall Flat: HTTP 403
+  Ficha especial EA SPORTS FC 27 ULTIMATE PS4: HTTP 200
+  Precio transferencia recuperado en ficha especial: EA SPORTS FC 27 ULTIMATE PS4 = 62.500,00
 Productos nuevos página 2: 80
-HTTP página 3: 403 - https://mdqstore.com/categoria-producto/juegos-ps4/page/3/
-ERROR HTTP 403; se detiene esta categoría.
-Total únicos Juegos PS4: 160
-Sin precio explícito de transferencia: 8
+HTTP página 3: 200 - https://mdqstore.com/categoria-producto/juegos-ps4/page/3/
+Contenedores página 3: 110
+Productos nuevos página 3: 55
+Total únicos Juegos PS4: 215
+Sin precio explícito de transferencia: 214
 
 === JUEGOS PS5 ===
 URL inicial: https://mdqstore.com/categoria-producto/juegos-ps5/
-HTTP página 1: 403 - https://mdqstore.com/categoria-producto/juegos-ps5/
-ERROR HTTP 403; se detiene esta categoría.
-Total únicos Juegos PS5: 0
-Sin precio explícito de transferencia: 0
+HTTP página 1: 200 - https://mdqstore.com/categoria-producto/juegos-ps5/
+Contenedores página 1: 160
+  Ficha especial EA SPORTS FC 27 ULTIMATE PS5: HTTP 200
+  Precio transferencia recuperado en ficha especial: EA SPORTS FC 27 ULTIMATE PS5 = 85.999,00
+Productos nuevos página 1: 80
+HTTP página 2: 200 - https://mdqstore.com/categoria-producto/juegos-ps5/page/2/
+Contenedores página 2: 100
+Productos nuevos página 2: 50
+Total únicos Juegos PS5: 130
+Sin precio explícito de transferencia: 129
 
 === FORTNITE ===
 URL inicial: https://mdqstore.com/categoria-producto/fornite/
-HTTP página 1: 403 - https://mdqstore.com/categoria-producto/fornite/
-ERROR HTTP 403; se detiene esta categoría.
-Total únicos Fortnite: 0
-Sin precio explícito de transferencia: 0
+HTTP página 1: 200 - https://mdqstore.com/categoria-producto/fornite/
+Contenedores página 1: 12
+Productos nuevos página 1: 6
+Total únicos Fortnite: 6
+Sin precio explícito de transferencia: 6
 
 === PS PLUS ===
 URL inicial: https://mdqstore.com/categoria-producto/playstation-plus/
-HTTP página 1: 403 - https://mdqstore.com/categoria-producto/playstation-plus/
-ERROR HTTP 403; se detiene esta categoría.
-Total únicos PS Plus: 0
-Sin precio explícito de transferencia: 0
+HTTP página 1: 200 - https://mdqstore.com/categoria-producto/playstation-plus/
+Contenedores página 1: 40
+Productos nuevos página 1: 20
+Total únicos PS Plus: 20
+Sin precio explícito de transferencia: 20
 
 === PSN CARD ===
 URL inicial: https://mdqstore.com/categoria-producto/psn-card/
-HTTP página 1: 403 - https://mdqstore.com/categoria-producto/psn-card/
-ERROR HTTP 403; se detiene esta categoría.
-Total únicos PSN Card: 0
-Sin precio explícito de transferencia: 0
+HTTP página 1: 200 - https://mdqstore.com/categoria-producto/psn-card/
+Contenedores página 1: 10
+Productos nuevos página 1: 5
+Total únicos PSN Card: 5
+Sin precio explícito de transferencia: 5
 
 === RESUMEN ===
-Juegos PS3: 32 productos; 32 con precio transferencia
-Juegos PS4: 160 productos; 152 con precio transferencia
-Juegos PS5: 0 productos; 0 con precio transferencia
-Fortnite: 0 productos; 0 con precio transferencia
-PS Plus: 0 productos; 0 con precio transferencia
-PSN Card: 0 productos; 0 con precio transferencia
-TOTAL GENERAL: 192
+Juegos PS3: 32 productos; 0 con precio transferencia
+Juegos PS4: 215 productos; 1 con precio transferencia
+Juegos PS5: 130 productos; 1 con precio transferencia
+Fortnite: 6 productos; 0 con precio transferencia
+PS Plus: 20 productos; 0 con precio transferencia
+PSN Card: 5 productos; 0 con precio transferencia
+TOTAL GENERAL: 408
+RECORRIDO COMPLETO: SI
+CSV actualizado correctamente: /home/runner/work/scraper.py/scraper.py/mdq/psn-card/mdq.csv
