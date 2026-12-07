@@ -63,21 +63,55 @@ def texto_limpio(nodo):
 
 def extraer_precio_transferencia(texto):
     """
-    Solo devuelve el importe asociado explícitamente a TRANSFERENCIA.
-    Nunca sustituye por tarjeta, cuotas ni el menor valor de un rango.
+    Extrae únicamente un importe claramente asociado a transferencia.
+    Primero busca el patrón habitual de las tarjetas de categoría y luego
+    el bloque detallado de transferencia de la ficha individual.
     """
-    plano = re.sub(r"\s+", " ", texto or "")
-    patrones = [
-        # El lookahead evita que el regex retroceda y capture "30" de "30% OFF".
-        r"TRANSFERENCIA\s*(?:·|\-|:)?\s*(?:\d+\s*%\s*OFF\s*)?\$?\s*(?!\d+(?:[.,]\d+)?\s*%)([\d.,]+)",
-        r"PRECIO\s+FINAL\s+CON\s+TRANSFERENCIA[^$\d]{0,80}\$?\s*(?!\d+(?:[.,]\d+)?\s*%)([\d.,]+)",
+    plano = re.sub(r"\s+", " ", texto or " ").strip()
+
+    # En las tarjetas suele aparecer directamente el importe tras la etiqueta.
+    patrones_tarjeta = [
+        r"TRANSFERENCIA\s*(?:·|\-|:)?\s*\$?\s*([\d.,]+)(?!\s*%)",
+        r"PRECIO\s+FINAL\s+CON\s+TRANSFERENCIA[^$\d]{0,80}\$?\s*([\d.,]+)(?!\s*%)",
     ]
-    for patron in patrones:
+    for patron in patrones_tarjeta:
         match = re.search(patron, plano, flags=re.IGNORECASE)
         if match:
             mostrado = match.group(1)
-            return normalizar_numero(mostrado), mostrado
+            valor = normalizar_numero(mostrado)
+            if valor != "":
+                return valor, mostrado
+
+    # En algunas fichas la etiqueta muestra el descuento (p.ej. 30% OFF)
+    # y el importe real aparece inmediatamente después. Solo aceptamos este
+    # formato en la ficha y exigimos que luego aparezca "Ahorrás".
+    patron_ficha = (
+        r"TRANSFERENCIA\s*(?:·|\-|:)\s*\d+\s*%\s*OFF\s*"
+        r"\$\s*([\d.,]+)\s+Ahorr(?:á|a)s\b"
+    )
+    match = re.search(patron_ficha, plano, flags=re.IGNORECASE)
+    if match:
+        mostrado = match.group(1)
+        valor = normalizar_numero(mostrado)
+        if valor != "":
+            return valor, mostrado
+
     return "", ""
+
+
+def obtener_precio_ficha(producto_url, session, log, nombre):
+    """Consulta la ficha solo cuando la tarjeta no ofrece un precio fiable."""
+    try:
+        response = session.get(producto_url, timeout=TIMEOUT)
+        log.append(f"  Ficha individual {nombre}: HTTP {response.status_code}")
+        if response.status_code != 200:
+            return "", ""
+        soup = BeautifulSoup(response.text, "html.parser")
+        texto = texto_limpio(soup)
+        return extraer_precio_transferencia(texto)
+    except requests.RequestException as exc:
+        log.append(f"  ERROR ficha individual {nombre}: {exc}")
+        return "", ""
 
 
 def obtener_siguiente_pagina(soup, url_actual):
@@ -169,6 +203,12 @@ def procesar_categoria(nombre_categoria, url_inicial, session, log):
 
             texto_tarjeta = texto_limpio(tarjeta)
             precio, precio_mostrado = extraer_precio_transferencia(texto_tarjeta)
+            if precio == "":
+                precio, precio_mostrado = obtener_precio_ficha(
+                    producto_url, session, log, nombre
+                )
+                if precio != "":
+                    log.append(f"  Precio transferencia recuperado en ficha: {nombre} = {precio_mostrado}")
 
             moneda_tag = tarjeta.select_one(".woocommerce-Price-currencySymbol")
             moneda = texto_limpio(moneda_tag)
