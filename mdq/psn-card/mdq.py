@@ -102,6 +102,7 @@ def extraer_precio_transferencia(texto):
 def obtener_precio_ficha(producto_url, session, log, nombre):
     """Consulta la ficha solo cuando la tarjeta no ofrece un precio fiable."""
     try:
+        print(f"[MDQ] Consultando ficha individual: {nombre}", flush=True)
         response = session.get(producto_url, timeout=TIMEOUT)
         log.append(f"  Ficha individual {nombre}: HTTP {response.status_code}")
         if response.status_code != 200:
@@ -170,6 +171,7 @@ def procesar_categoria(nombre_categoria, url_inicial, session, log):
         try:
             response = session.get(url, timeout=TIMEOUT)
             log.append(f"HTTP página {numero_pagina}: {response.status_code} - {url}")
+            print(f"[MDQ] {nombre_categoria}: página {numero_pagina} recibida (HTTP {response.status_code})", flush=True)
         except requests.RequestException as exc:
             log.append(f"ERROR conexión página {numero_pagina}: {exc}")
             break
@@ -241,6 +243,7 @@ def procesar_categoria(nombre_categoria, url_inicial, session, log):
 
     sin_precio = sum(1 for p in productos if p["precio"] == "")
     log.append(f"Total únicos {nombre_categoria}: {len(productos)}")
+    print(f"[MDQ] {nombre_categoria}: {len(productos)} productos; {sin_precio} sin precio", flush=True)
     log.append(f"Sin precio explícito de transferencia: {sin_precio}")
     return productos
 
