@@ -1,6 +1,6 @@
 === MDQ STORE - SCRAPER MULTICATEGORÍA ===
-Criterio de precio: exclusivamente transferencia.
-No se usan precios con tarjeta, cuotas ni mínimos de rangos.
+Criterio: se guardan por separado tarjeta, transferencia y cuota individual.
+El campo precio se conserva como alias de transferencia para compatibilidad.
 
 === JUEGOS PS3 ===
 URL inicial: https://mdqstore.com/categoria-producto/juegos-ps3/
@@ -17,8 +17,6 @@ Contenedores página 1: 160
 Productos nuevos página 1: 80
 HTTP página 2: 200 - https://mdqstore.com/categoria-producto/juegos-ps4/page/2/
 Contenedores página 2: 160
-  Ficha especial EA SPORTS FC 27 ULTIMATE PS4: HTTP 200
-  Precio transferencia recuperado en ficha especial: EA SPORTS FC 27 ULTIMATE PS4 = 62.500,00
 Productos nuevos página 2: 80
 HTTP página 3: 200 - https://mdqstore.com/categoria-producto/juegos-ps4/page/3/
 Contenedores página 3: 110
@@ -30,8 +28,6 @@ Sin precio explícito de transferencia: 0
 URL inicial: https://mdqstore.com/categoria-producto/juegos-ps5/
 HTTP página 1: 200 - https://mdqstore.com/categoria-producto/juegos-ps5/
 Contenedores página 1: 160
-  Ficha especial EA SPORTS FC 27 ULTIMATE PS5: HTTP 200
-  Precio transferencia recuperado en ficha especial: EA SPORTS FC 27 ULTIMATE PS5 = 85.999,00
 Productos nuevos página 1: 80
 HTTP página 2: 200 - https://mdqstore.com/categoria-producto/juegos-ps5/page/2/
 Contenedores página 2: 100
@@ -64,12 +60,12 @@ Total únicos PSN Card: 5
 Sin precio explícito de transferencia: 5
 
 === RESUMEN ===
-Juegos PS3: 32 productos; 32 con precio transferencia
-Juegos PS4: 215 productos; 215 con precio transferencia
-Juegos PS5: 130 productos; 130 con precio transferencia
-Fortnite: 6 productos; 5 con precio transferencia
-PS Plus: 20 productos; 20 con precio transferencia
-PSN Card: 5 productos; 0 con precio transferencia
+Juegos PS3: 32 productos; 32 con precio crédito; 32 con precio transferencia; 32 con precio por cuota
+Juegos PS4: 215 productos; 215 con precio crédito; 215 con precio transferencia; 215 con precio por cuota
+Juegos PS5: 130 productos; 130 con precio crédito; 130 con precio transferencia; 130 con precio por cuota
+Fortnite: 6 productos; 5 con precio crédito; 5 con precio transferencia; 5 con precio por cuota
+PS Plus: 20 productos; 20 con precio crédito; 20 con precio transferencia; 20 con precio por cuota
+PSN Card: 5 productos; 0 con precio crédito; 0 con precio transferencia; 0 con precio por cuota
 TOTAL GENERAL: 408
 RECORRIDO COMPLETO: SI
 CSV actualizado correctamente: /home/runner/work/scraper.py/scraper.py/mdq/psn-card/mdq.csv
