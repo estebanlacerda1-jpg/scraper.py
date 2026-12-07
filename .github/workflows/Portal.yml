@@ -1,4 +1,4 @@
-name: PortalGames PS3 - Cuarentena
+name: PortalGames - Cuarentena
 on:
   workflow_dispatch:
 permissions:
@@ -6,30 +6,35 @@ permissions:
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: |
+      - name: Instalar dependencias
+        run: |
           python -m pip install --upgrade pip
-          pip install requests beautifulsoup4 curl_cffi playwright
+          pip install beautifulsoup4 playwright
           python -m playwright install --with-deps chromium
-      - name: Ejecutar PortalGames PS3
+      - name: Ejecutar PortalGames completo
         working-directory: portalgames/ps3
+        env:
+          HEADLESS: "1"
+          PORTALGAMES_STATE_FILE: /tmp/portalgames_state.json
         run: python portalps3.py
-      - name: Subir resultados
+      - name: Subir resultados como artefacto
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: portalgames-ps3-cuarentena
+          name: portalgames-cuarentena
           path: portalgames/ps3/
           if-no-files-found: ignore
-      - name: Guardar resultados
+      - name: Guardar CSV y log en la rama de cuarentena
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A portalgames/ps3/
-          git diff --cached --quiet || git commit -m "Cuarentena: actualizar PortalGames PS3"
+          git diff --cached --quiet || git commit -m "Cuarentena: actualizar resultados PortalGames"
           git push
