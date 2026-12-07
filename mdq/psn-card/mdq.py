@@ -69,10 +69,13 @@ def extraer_precio_transferencia(texto):
     """
     plano = re.sub(r"\s+", " ", texto or " ").strip()
 
-    # En las tarjetas suele aparecer directamente el importe tras la etiqueta.
+    # En MDQ las tarjetas muestran: "TRANSFERENCIA · 30% OFF $19.500,00".
+    # Si hay descuento, consumimos obligatoriamente el porcentaje completo antes
+    # de capturar el importe. Así nunca confundimos "30" con el precio.
     patrones_tarjeta = [
-        r"TRANSFERENCIA\s*(?:·|\-|:)?\s*\$?\s*([\d.,]+)(?![\d.,]|\s*%)",
-        r"PRECIO\s+FINAL\s+CON\s+TRANSFERENCIA[^$\d]{0,80}\$?\s*([\d.,]+)(?![\d.,]|\s*%)",
+        r"TRANSFERENCIA\s*(?:·|\-|:)?\s*\d+\s*%\s*OFF\s*\$\s*([\d.,]+)",
+        r"TRANSFERENCIA\s*(?:·|\-|:)?\s*\$\s*([\d.,]+)",
+        r"PRECIO\s+FINAL\s+CON\s+TRANSFERENCIA[^$\d]{0,80}\$\s*([\d.,]+)",
     ]
     for patron in patrones_tarjeta:
         match = re.search(patron, plano, flags=re.IGNORECASE)
