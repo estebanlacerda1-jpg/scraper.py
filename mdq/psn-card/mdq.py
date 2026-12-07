@@ -99,19 +99,31 @@ def extraer_precio_transferencia(texto):
     return "", ""
 
 
+# Únicas fichas autorizadas para consulta individual.
+FICHAS_PRECIO_ESPECIALES = {
+    "https://mdqstore.com/producto/preventa-ea-sports-fc-27-acceso-anticipado-ps4/",
+    "https://mdqstore.com/producto/preventa-ea-sports-fc-27-acceso-anticipado-ps5/",
+}
+
+
 def obtener_precio_ficha(producto_url, session, log, nombre):
-    """Consulta la ficha solo cuando la tarjeta no ofrece un precio fiable."""
+    """Consulta exclusivamente las dos fichas FC 27 Ultimate autorizadas."""
+    if producto_url not in FICHAS_PRECIO_ESPECIALES:
+        return "", ""
+
     try:
-        print(f"[MDQ] Consultando ficha individual: {nombre}", flush=True)
+        time.sleep(2.0)
+        print(f"[MDQ] Consultando ficha especial: {nombre}", flush=True)
         response = session.get(producto_url, timeout=TIMEOUT)
-        log.append(f"  Ficha individual {nombre}: HTTP {response.status_code}")
+        log.append(f"  Ficha especial {nombre}: HTTP {response.status_code}")
         if response.status_code != 200:
+            log.append(f"  ERROR: no se pudo consultar ficha especial ({response.status_code}).")
             return "", ""
         soup = BeautifulSoup(response.text, "html.parser")
         texto = texto_limpio(soup)
         return extraer_precio_transferencia(texto)
     except requests.RequestException as exc:
-        log.append(f"  ERROR ficha individual {nombre}: {exc}")
+        log.append(f"  ERROR ficha especial {nombre}: {exc}")
         return "", ""
 
 
@@ -159,6 +171,7 @@ def procesar_categoria(nombre_categoria, url_inicial, session, log):
     paginas_vistas = set()
     url = url_inicial
     numero_pagina = 0
+    categoria_completa = True
 
     log.append("")
     log.append(f"=== {nombre_categoria.upper()} ===")
@@ -174,10 +187,12 @@ def procesar_categoria(nombre_categoria, url_inicial, session, log):
             print(f"[MDQ] {nombre_categoria}: página {numero_pagina} recibida (HTTP {response.status_code})", flush=True)
         except requests.RequestException as exc:
             log.append(f"ERROR conexión página {numero_pagina}: {exc}")
+            categoria_completa = False
             break
 
         if response.status_code != 200:
             log.append(f"ERROR HTTP {response.status_code}; se detiene esta categoría.")
+            categoria_completa = False
             break
 
         soup = BeautifulSoup(response.text, "html.parser")
@@ -205,12 +220,12 @@ def procesar_categoria(nombre_categoria, url_inicial, session, log):
 
             texto_tarjeta = texto_limpio(tarjeta)
             precio, precio_mostrado = extraer_precio_transferencia(texto_tarjeta)
-            if precio == "":
+            if precio == "" and producto_url in FICHAS_PRECIO_ESPECIALES:
                 precio, precio_mostrado = obtener_precio_ficha(
                     producto_url, session, log, nombre
                 )
                 if precio != "":
-                    log.append(f"  Precio transferencia recuperado en ficha: {nombre} = {precio_mostrado}")
+                    log.append(f"  Precio transferencia recuperado en ficha especial: {nombre} = {precio_mostrado}")
 
             moneda_tag = tarjeta.select_one(".woocommerce-Price-currencySymbol")
             moneda = texto_limpio(moneda_tag)
@@ -245,7 +260,7 @@ def procesar_categoria(nombre_categoria, url_inicial, session, log):
     log.append(f"Total únicos {nombre_categoria}: {len(productos)}")
     print(f"[MDQ] {nombre_categoria}: {len(productos)} productos; {sin_precio} sin precio", flush=True)
     log.append(f"Sin precio explícito de transferencia: {sin_precio}")
-    return productos
+    return productos, categoria_completa
 
 
 def obtener_productos():
@@ -258,9 +273,16 @@ def obtener_productos():
     session.headers.update(HEADERS)
 
     todos = []
+    recorrido_completo = True
     for categoria, url in CATEGORIAS.items():
-        productos = procesar_categoria(categoria, url, session, log)
+        productos, categoria_completa = procesar_categoria(categoria, url, session, log)
         todos.extend(productos)
+        if not categoria_completa:
+            recorrido_completo = False
+            log.append(
+                f"ABORTADO: no se continúa con las categorías restantes tras un error en {categoria}."
+            )
+            break
         time.sleep(PAUSA)
 
     # Resumen por categoría
@@ -273,7 +295,8 @@ def obtener_productos():
             f"{sum(1 for p in subset if p['precio'] != '')} con precio transferencia"
         )
     log.append(f"TOTAL GENERAL: {len(todos)}")
-    return todos, log
+    log.append(f"RECORRIDO COMPLETO: {'SI' if recorrido_completo else 'NO'}")
+    return todos, log, recorrido_completo
 
 
 def guardar_csv(productos):
@@ -299,12 +322,21 @@ def guardar_log(log):
 
 
 def main():
-    productos, log = obtener_productos()
-    guardar_csv(productos)
+    productos, log, recorrido_completo = obtener_productos()
+    if recorrido_completo:
+        guardar_csv(productos)
+        log.append(f"CSV actualizado correctamente: {CSV_SALIDA}")
+    else:
+        log.append(
+            "CSV CONSERVADO: el recorrido quedó incompleto; no se sobrescribe el último CSV válido."
+        )
     guardar_log(log)
     print("\n".join(log))
-    print(f"\nCSV generado: {CSV_SALIDA}")
-    print(f"Total productos: {len(productos)}")
+    if recorrido_completo:
+        print(f"\nCSV generado: {CSV_SALIDA}")
+    else:
+        print("\nCSV anterior conservado por seguridad.")
+    print(f"Total productos obtenidos: {len(productos)}")
 
 
 if __name__ == "__main__":
