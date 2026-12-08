@@ -1,0 +1,261 @@
+[2026-12-07 23:42:43] PORTALGAMES - CUARENTENA | SCRAPER COMPLETO
+[2026-12-07 23:42:43] Categorías configuradas: 46 (PS3=18, PS4=19, PS5=8, Switch=1)
+[2026-12-07 23:42:43] Headless=True | Chrome real=False | límite páginas/categoría=100
+[2026-12-07 23:42:44] ========================================================================
+[2026-12-07 23:42:44] INICIO PS3 | Anime | https://portalgames.com.ar/product-category/juegos-ps3/anime/
+[2026-12-07 23:42:45] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/anime/
+[2026-12-07 23:42:47] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:43:32] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:43:52] HTTP 200 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/anime/
+[2026-12-07 23:43:55] Página 1: 0 productos; acumulado único categoría: 0
+[2026-12-07 23:43:55] No se encontró enlace de página siguiente; fin de categoría.
+[2026-12-07 23:43:55] FIN PS3 | Anime | páginas=1 | únicos=0 | estado=OK
+[2026-12-07 23:43:55] Espera entre categorías: 19s
+[2026-12-07 23:44:14] ========================================================================
+[2026-12-07 23:44:14] INICIO PS3 | Aventura | https://portalgames.com.ar/product-category/juegos-ps3/aventura/
+[2026-12-07 23:44:14] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/aventura/
+[2026-12-07 23:44:17] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:45:02] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:45:16] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/aventura/
+[2026-12-07 23:45:18] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:46:03] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:46:19] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/aventura/
+[2026-12-07 23:46:22] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:47:07] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:47:07] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-07 23:47:07] FIN PS3 | Aventura | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-07 23:47:07] Espera entre categorías: 14s
+[2026-12-07 23:47:21] ========================================================================
+[2026-12-07 23:47:21] INICIO PS3 | Baile | https://portalgames.com.ar/product-category/juegos-ps3/baile/
+[2026-12-07 23:47:21] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/baile/
+[2026-12-07 23:47:24] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:48:09] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:48:22] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/baile/
+[2026-12-07 23:48:25] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:49:11] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:49:23] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/baile/
+[2026-12-07 23:49:25] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:50:10] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:50:10] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-07 23:50:10] FIN PS3 | Baile | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-07 23:50:10] Espera entre categorías: 14s
+[2026-12-07 23:50:24] ========================================================================
+[2026-12-07 23:50:24] INICIO PS3 | Carreras | https://portalgames.com.ar/product-category/juegos-ps3/carreras/
+[2026-12-07 23:50:24] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/carreras/
+[2026-12-07 23:50:27] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:51:12] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:51:24] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/carreras/
+[2026-12-07 23:51:27] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:52:13] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:52:33] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/carreras/
+[2026-12-07 23:52:36] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:53:21] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:53:21] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-07 23:53:21] FIN PS3 | Carreras | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-07 23:53:21] Espera entre categorías: 17s
+[2026-12-07 23:53:38] ========================================================================
+[2026-12-07 23:53:38] INICIO PS3 | Combos | https://portalgames.com.ar/product-category/juegos-ps3/combos/
+[2026-12-07 23:53:38] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/combos/
+[2026-12-07 23:53:41] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:54:26] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:54:38] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/combos/
+[2026-12-07 23:54:41] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:55:26] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:55:45] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/combos/
+[2026-12-07 23:55:48] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:56:33] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:56:33] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-07 23:56:33] FIN PS3 | Combos | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-07 23:56:33] Espera entre categorías: 15s
+[2026-12-07 23:56:48] ========================================================================
+[2026-12-07 23:56:48] INICIO PS3 | Deportes | https://portalgames.com.ar/product-category/juegos-ps3/deportes/
+[2026-12-07 23:56:48] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/deportes/
+[2026-12-07 23:56:51] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:57:36] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:57:50] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/deportes/
+[2026-12-07 23:57:53] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:58:39] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:58:57] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/deportes/
+[2026-12-07 23:58:59] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-07 23:59:44] El desafío sigue presente al terminar la espera.
+[2026-12-07 23:59:44] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-07 23:59:44] FIN PS3 | Deportes | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-07 23:59:45] Espera entre categorías: 15s
+[2026-12-08 00:00:00] ========================================================================
+[2026-12-08 00:00:00] INICIO PS3 | Estrategia | https://portalgames.com.ar/product-category/juegos-ps3/estrategia-juegos-ps3/
+[2026-12-08 00:00:00] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/estrategia-juegos-ps3/
+[2026-12-08 00:00:02] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:00:47] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:01:03] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/estrategia-juegos-ps3/
+[2026-12-08 00:01:05] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:01:50] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:02:09] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/estrategia-juegos-ps3/
+[2026-12-08 00:02:12] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:02:57] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:02:57] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:02:57] FIN PS3 | Estrategia | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:02:57] Espera entre categorías: 17s
+[2026-12-08 00:03:14] ========================================================================
+[2026-12-08 00:03:14] INICIO PS3 | Ideal para juntadas | https://portalgames.com.ar/product-category/juegos-ps3/ideal-para-juntadas/
+[2026-12-08 00:03:14] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/ideal-para-juntadas/
+[2026-12-08 00:03:17] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:04:02] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:04:18] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/ideal-para-juntadas/
+[2026-12-08 00:04:20] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:05:06] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:05:24] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/ideal-para-juntadas/
+[2026-12-08 00:05:26] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:06:11] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:06:11] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:06:11] FIN PS3 | Ideal para juntadas | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:06:11] Espera entre categorías: 13s
+[2026-12-08 00:06:24] ========================================================================
+[2026-12-08 00:06:24] INICIO PS3 | Lucha | https://portalgames.com.ar/product-category/juegos-ps3/lucha/
+[2026-12-08 00:06:24] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/lucha/
+[2026-12-08 00:06:27] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:07:12] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:07:29] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/lucha/
+[2026-12-08 00:07:32] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:08:17] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:08:33] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/lucha/
+[2026-12-08 00:08:35] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:09:20] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:09:20] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:09:20] FIN PS3 | Lucha | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:09:20] Espera entre categorías: 12s
+[2026-12-08 00:09:32] ========================================================================
+[2026-12-08 00:09:32] INICIO PS3 | Multi Jugador Local | https://portalgames.com.ar/product-category/juegos-ps3/multi-jugador-local/
+[2026-12-08 00:09:32] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/multi-jugador-local/
+[2026-12-08 00:09:36] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:10:21] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:10:37] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/multi-jugador-local/
+[2026-12-08 00:10:39] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:11:24] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:11:46] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/multi-jugador-local/
+[2026-12-08 00:11:49] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:12:34] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:12:34] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:12:34] FIN PS3 | Multi Jugador Local | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:12:34] Espera entre categorías: 18s
+[2026-12-08 00:12:52] ========================================================================
+[2026-12-08 00:12:52] INICIO PS3 | Para niños | https://portalgames.com.ar/product-category/juegos-ps3/para-ninos/
+[2026-12-08 00:12:53] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/para-ninos/
+[2026-12-08 00:12:55] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:13:40] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:13:53] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/para-ninos/
+[2026-12-08 00:13:56] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:14:41] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:14:57] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/para-ninos/
+[2026-12-08 00:14:59] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:15:44] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:15:44] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:15:44] FIN PS3 | Para niños | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:15:45] Espera entre categorías: 20s
+[2026-12-08 00:16:05] ========================================================================
+[2026-12-08 00:16:05] INICIO PS3 | Plataformas | https://portalgames.com.ar/product-category/juegos-ps3/plataformas/
+[2026-12-08 00:16:05] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/plataformas/
+[2026-12-08 00:16:07] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:16:52] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:17:08] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/plataformas/
+[2026-12-08 00:17:10] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:17:56] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:18:14] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/plataformas/
+[2026-12-08 00:18:17] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:19:02] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:19:02] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:19:02] FIN PS3 | Plataformas | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:19:02] Espera entre categorías: 16s
+[2026-12-08 00:19:18] ========================================================================
+[2026-12-08 00:19:18] INICIO PS3 | Retro | https://portalgames.com.ar/product-category/juegos-ps3/retro/
+[2026-12-08 00:19:18] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/retro/
+[2026-12-08 00:19:20] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:20:05] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:20:17] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/retro/
+[2026-12-08 00:20:20] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:21:05] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:21:20] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/retro/
+[2026-12-08 00:21:22] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:22:08] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:22:08] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:22:08] FIN PS3 | Retro | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:22:08] Espera entre categorías: 13s
+[2026-12-08 00:22:21] ========================================================================
+[2026-12-08 00:22:21] INICIO PS3 | Shooter | https://portalgames.com.ar/product-category/juegos-ps3/shooter/
+[2026-12-08 00:22:21] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/shooter/
+[2026-12-08 00:22:23] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:23:08] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:23:22] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/shooter/
+[2026-12-08 00:23:24] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:24:09] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:24:29] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/shooter/
+[2026-12-08 00:24:31] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:25:16] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:25:16] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:25:16] FIN PS3 | Shooter | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:25:16] Espera entre categorías: 20s
+[2026-12-08 00:25:36] ========================================================================
+[2026-12-08 00:25:36] INICIO PS3 | Terror | https://portalgames.com.ar/product-category/juegos-ps3/terror/
+[2026-12-08 00:25:36] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/terror/
+[2026-12-08 00:25:39] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:26:25] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:26:44] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/terror/
+[2026-12-08 00:26:46] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:27:32] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:27:47] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/terror/
+[2026-12-08 00:27:49] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:28:35] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:28:35] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:28:35] FIN PS3 | Terror | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:28:35] Espera entre categorías: 19s
+[2026-12-08 00:28:54] ========================================================================
+[2026-12-08 00:28:54] INICIO PS3 | Zombies | https://portalgames.com.ar/product-category/juegos-ps3/zombies/
+[2026-12-08 00:28:54] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/zombies/
+[2026-12-08 00:28:57] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:29:42] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:30:03] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/zombies/
+[2026-12-08 00:30:06] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:30:51] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:31:09] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/zombies/
+[2026-12-08 00:31:12] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:31:57] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:31:57] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:31:57] FIN PS3 | Zombies | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:31:58] Espera entre categorías: 17s
+[2026-12-08 00:32:15] ========================================================================
+[2026-12-08 00:32:15] INICIO PS3 | DLC | https://portalgames.com.ar/product-category/juegos-ps3/dlc/
+[2026-12-08 00:32:15] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/dlc/
+[2026-12-08 00:32:17] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:33:02] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:33:14] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/dlc/
+[2026-12-08 00:33:17] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:34:02] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:34:14] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/dlc/
+[2026-12-08 00:34:17] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:35:02] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:35:02] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:35:02] FIN PS3 | DLC | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:35:02] Espera entre categorías: 17s
+[2026-12-08 00:35:19] ========================================================================
+[2026-12-08 00:35:19] INICIO PS3 | Season Pass | https://portalgames.com.ar/product-category/juegos-ps3/season-pass/
+[2026-12-08 00:35:19] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps3/season-pass/
+[2026-12-08 00:35:22] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:36:08] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:36:28] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps3/season-pass/
+[2026-12-08 00:36:30] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:37:15] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:37:27] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps3/season-pass/
+[2026-12-08 00:37:29] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:38:14] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:38:14] Categoría interrumpida en página 1: CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:38:14] FIN PS3 | Season Pass | páginas=0 | únicos=0 | estado=CLOUDFLARE_NO_RESUELTO
+[2026-12-08 00:38:15] Espera entre categorías: 17s
+[2026-12-08 00:38:32] ========================================================================
+[2026-12-08 00:38:32] INICIO PS4 | Anime | https://portalgames.com.ar/product-category/juegos-ps4/anime-juegos-ps4/
+[2026-12-08 00:38:32] HTTP 403 | intento 1/3 | https://portalgames.com.ar/product-category/juegos-ps4/anime-juegos-ps4/
+[2026-12-08 00:38:34] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:39:19] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:39:32] HTTP 403 | intento 2/3 | https://portalgames.com.ar/product-category/juegos-ps4/anime-juegos-ps4/
+[2026-12-08 00:39:34] Cloudflare/desafío detectado. Esperando hasta 45s.
+[2026-12-08 00:40:19] El desafío sigue presente al terminar la espera.
+[2026-12-08 00:40:32] HTTP 403 | intento 3/3 | https://portalgames.com.ar/product-category/juegos-ps4/anime-juegos-ps4/
+[2026-12-08 00:40:35] Cloudflare/desafío detectado. Esperando hasta 45s.
