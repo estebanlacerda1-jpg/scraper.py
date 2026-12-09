@@ -1,4 +1,4 @@
-name: PortalGames - PS3 Cuarentena
+name: PortalGames - Chrome real (Integración)
 
 on:
   workflow_dispatch:
@@ -8,40 +8,75 @@ permissions:
 
 jobs:
   scrape:
+    if: github.ref == 'refs/heads/integracion/portalgames'
     runs-on: ubuntu-latest
+    timeout-minutes: 50
 
     steps:
-
       - name: Descargar repositorio
         uses: actions/checkout@v4
+        with:
+          ref: integracion/portalgames
 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: "3.12"
 
       - name: Instalar dependencias
         run: |
           python -m pip install --upgrade pip
-          pip install requests beautifulsoup4 curl_cffi playwright
-          python -m playwright install chromium --with-deps
+          pip install playwright beautifulsoup4
+          playwright install --with-deps chrome
+          sudo apt-get update
+          sudo apt-get install -y xvfb
 
-      - name: Verificar Playwright
+      - name: Verificar rutas y archivos
         run: |
-          python -c "from playwright.sync_api import sync_playwright; print('Playwright OK')"
+          test -f portalps3_fix.py
+          test -f .github/workflows/Portal.yml
+          echo "Python encontrado en la raíz:"
+          ls -lh portalps3_fix.py
 
-      - name: Ejecutar scraper PortalGames PS3
-        run: |
-          python portalgames.py
+      - name: Ejecutar PortalGames con Chrome real
+        env:
+          HEADLESS: "0"
+          REAL_CHROME: "1"
+          MAX_RUNTIME_SECONDS: "2400"
+          MAX_CONSECUTIVE_BLOCKS: "3"
+        run: xvfb-run -a --server-args="-screen 0 1366x768x24" python portalps3_fix.py
 
-      - name: Guardar resultados
+      - name: Subir resultados como artefactos
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: portalgames-integracion-resultados
+          path: |
+            portalgames_productos.csv
+            portalgames_categorias.csv
+            portalgames_definitivo.log.txt
+          if-no-files-found: warn
+
+      - name: Guardar CSV y log en integración
+        if: always()
         run: |
+          if [ "$GITHUB_REF_NAME" != "integracion/portalgames" ]; then
+            echo "ERROR: se bloquea el commit fuera de integracion/portalgames."
+            exit 1
+          fi
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add catalogo_cuarentena/portalgames_ps3.csv
-          git add catalogo_cuarentena/portalgames_ps3.log.txt
+          for file in portalgames_productos.csv portalgames_categorias.csv portalgames_definitivo.log.txt; do
+            if [ -f "$file" ]; then
+              git add "$file"
+            fi
+          done
 
-          git diff --cached --quiet || git commit -m "PortalGames PS3 - actualizar catálogo"
-
-          git push
+          if git diff --cached --quiet; then
+            echo "No hay resultados nuevos para guardar."
+          else
+            git commit -m "PortalGames: actualizar resultados de scraping"
+            git push origin "HEAD:integracion/portalgames"
+          fi
