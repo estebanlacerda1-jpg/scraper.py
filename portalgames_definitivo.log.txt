@@ -1,0 +1,18 @@
+[2026-12-09 21:20:56] PORTALGAMES - CUARENTENA | SCRAPER COMPLETO
+[2026-12-09 21:20:56] Categorías configuradas: 46 (PS3=18, PS4=19, PS5=8, Switch=1)
+[2026-12-09 21:20:56] Headless=False | Chrome real=True | límite páginas/categoría=100
+[2026-12-09 21:21:00] ========================================================================
+[2026-12-09 21:21:00] INICIO PS3 | Anime | https://portalgames.com.ar/product-category/juegos-ps3/anime/
+[2026-12-09 21:21:00] HTTP 403 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/anime/
+[2026-12-09 21:21:06] Cloudflare/desafío detectado. Esperando hasta 20s.
+[2026-12-09 21:21:26] El desafío sigue presente al terminar la espera.
+[2026-12-09 21:21:47] HTTP 200 | intento 2/2 | https://portalgames.com.ar/product-category/juegos-ps3/anime/
+[2026-12-09 21:21:50] Página 1: 0 productos; acumulado único categoría: 0
+[2026-12-09 21:21:50] No se encontró enlace de página siguiente; fin de categoría.
+[2026-12-09 21:21:50] FIN PS3 | Anime | páginas=1 | únicos=0 | estado=OK
+[2026-12-09 21:21:50] Espera entre categorías: 6s
+[2026-12-09 21:21:56] ========================================================================
+[2026-12-09 21:21:56] INICIO PS3 | Aventura | https://portalgames.com.ar/product-category/juegos-ps3/aventura/
+[2026-12-09 21:21:56] HTTP 403 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/aventura/
+[2026-12-09 21:21:58] Cloudflare/desafío detectado. Esperando hasta 20s.
+[2026-12-09 21:22:18] El desafío sigue presente al terminar la espera.
