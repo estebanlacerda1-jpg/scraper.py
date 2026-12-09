@@ -1,0 +1,45 @@
+name: Diagnóstico PortalGames - PS3 Anime
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  diagnose:
+    if: github.ref == 'refs/heads/integracion/portalgames'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Descargar integración
+        uses: actions/checkout@v4
+        with:
+          ref: integracion/portalgames
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar navegador y dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install playwright beautifulsoup4
+          playwright install --with-deps chrome
+          sudo apt-get update
+          sudo apt-get install -y xvfb
+
+      - name: Ejecutar diagnóstico exclusivo PS3 Anime
+        env:
+          HEADLESS: "0"
+          REAL_CHROME: "1"
+        run: xvfb-run -a --server-args="-screen 0 1366x900x24" python diagnostico_ps3_anime.py
+
+      - name: Subir diagnóstico
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico-portalgames-ps3-anime
+          path: diagnostico_ps3_anime/
+          if-no-files-found: warn
