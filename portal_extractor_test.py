@@ -29,7 +29,7 @@ def image_url(card) -> str:
     return ""
 
 def extract_currency(soup) -> str:
-    currencies = set(re.findall(r'"currency"\\s*:\\s*"([A-Z]{3})"', str(soup)))
+    currencies = set(re.findall(r'"currency"\s*:\s*"([A-Z]{3})"', str(soup)))
     if len(currencies) == 1:
         return next(iter(currencies))
     if len(currencies) > 1:
