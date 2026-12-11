@@ -1,4 +1,4 @@
-name: PortalGames - Prueba extractor PS3 Anime
+name: PortalGames - Prueba extractor PS3 Anime en vivo
 
 on:
   workflow_dispatch:
@@ -7,7 +7,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: portalgames-extractor-ps3-anime
+  group: portalgames-extractor-ps3-anime-live
   cancel-in-progress: false
 
 jobs:
@@ -29,16 +29,9 @@ jobs:
       - name: Instalar dependencias
         run: python -m pip install --upgrade pip beautifulsoup4
 
-      - name: Verificar HTML de prueba
-        run: |
-          test -s fixtures/portalgames/ps3portsl.html || {
-            echo "::error::Falta fixtures/portalgames/ps3portsl.html en integracion/portalgames"
-            exit 1
-          }
-
       - name: Ejecutar extractor
         run: |
-          python portal_extractor_test.py fixtures/portalgames/ps3portsl.html --out resultados_portalgames_ps3_anime
+          python portal_extractor_test.py https://portalgames.com.ar/product-category/juegos-ps3/anime/ --out resultados_portalgames_ps3_anime
 
       - name: Subir CSV, JSON y HTML usado
         uses: actions/upload-artifact@v4
