@@ -39,6 +39,5 @@ jobs:
           name: portalgames-prueba-extractor-ps3-anime
           path: |
             resultados_portalgames_ps3_anime/
-            fixtures/portalgames/ps3portsl.html
           if-no-files-found: error
           retention-days: 14
