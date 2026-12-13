@@ -117,7 +117,7 @@ def fetch_urllib(url: str) -> bytes:
     except Exception as exc:
         raise SystemExit(f"ERROR_DESCARGA: {type(exc).__name__}: {exc}") from exc
 
-def fetch_browser(url: str, wait_seconds: int = 60) -> bytes:
+def fetch_browser(url: str, wait_seconds: int = 180) -> bytes:
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         browser = p.chromium.launch(
