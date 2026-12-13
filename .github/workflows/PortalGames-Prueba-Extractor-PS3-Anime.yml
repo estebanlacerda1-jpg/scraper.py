@@ -49,6 +49,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: portalgames-prueba-extractor-ps3
-          path: resultados_portalgames_ps3_anime/
+          path: resultados_portalgames_ps3/
           if-no-files-found: warn
           retention-days: 14
