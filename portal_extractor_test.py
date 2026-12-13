@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Extractor aislado de PortalGames para validar HTML guardado.
-No realiza requests ni modifica el scraper general.
+"""Extractor aislado de PortalGames.
+- HTML local: parsea directo.
+- URL: descarga con urllib (suele dar 403 desde GitHub Actions) o, con --browser,
+  usa Chrome real vía Playwright (en CI correr con xvfb-run).
 """
 from __future__ import annotations
 import argparse, csv, json, re, urllib.request, urllib.error
@@ -89,34 +91,72 @@ def parse_html(source: Path) -> list[dict[str, str]]:
         })
     return products
 
+def is_challenge(html: bytes) -> bool:
+    # Solo es bloqueo si hay señales de desafío Y no hay catálogo.
+    # (Antes se buscaba "Cloudflare" a secas, que da falsos positivos.)
+    has_catalog = b"product-small" in html
+    has_challenge = b"Just a moment" in html or b"cf-chl-" in html or b"challenge-platform" in html and not has_catalog
+    return has_challenge and not has_catalog
+
+def fetch_urllib(url: str) -> bytes:
+    request = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "es-AR,es;q=0.9,en;q=0.8",
+    })
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            html = response.read()
+            print(f"Descarga HTTP: {response.status} | Bytes: {len(html)}")
+            return html
+    except urllib.error.HTTPError as exc:
+        raise SystemExit(
+            f"ERROR_HTTP: PortalGames respondió HTTP {exc.code}. "
+            "Cloudflare bloquea clientes sin navegador real; probá con --browser."
+        ) from exc
+    except Exception as exc:
+        raise SystemExit(f"ERROR_DESCARGA: {type(exc).__name__}: {exc}") from exc
+
+def fetch_browser(url: str, wait_seconds: int = 60) -> bytes:
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        browser = p.chromium.launch(
+            channel="chrome",
+            headless=False,  # en CI correr con xvfb-run
+            args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+        )
+        context = browser.new_context(
+            locale="es-AR",
+            timezone_id="America/Argentina/Buenos_Aires",
+            viewport={"width": 1366, "height": 768},
+        )
+        page = context.new_page()
+        try:
+            page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            # El primer status puede ser el del desafío; se espera a que aparezca el catálogo.
+            try:
+                page.wait_for_selector(".products .product-small", timeout=wait_seconds * 1000)
+            except Exception:
+                print("Aviso: no apareció el catálogo dentro del tiempo de espera.")
+            html = page.content().encode("utf-8")
+        finally:
+            browser.close()
+    print(f"Descarga con Chrome real | Bytes: {len(html)}")
+    return html
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("source", help="Ruta a un HTML local o URL de la categoría")
     parser.add_argument("--out", type=Path, default=Path("portal_ps3_anime_prueba"))
+    parser.add_argument("--browser", action="store_true", help="Descargar con Chrome real (Playwright) en vez de urllib")
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     if args.source.startswith(("http://", "https://")):
-        request = urllib.request.Request(args.source, headers={
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
-            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-            "Accept-Language": "es-AR,es;q=0.9,en;q=0.8",
-        })
-        try:
-            with urllib.request.urlopen(request, timeout=30) as response:
-                html = response.read()
-                status = response.status
-                content_type = response.headers.get("Content-Type", "")
-        except urllib.error.HTTPError as exc:
-            raise SystemExit(f"ERROR_HTTP: PortalGames respondió HTTP {exc.code}") from exc
-        except Exception as exc:
-            raise SystemExit(f"ERROR_DESCARGA: {type(exc).__name__}: {exc}") from exc
-        if status != 200:
-            raise SystemExit(f"ERROR_HTTP: respuesta HTTP {status}")
-        if b"Just a moment" in html or b"cf-chl-" in html or b"Cloudflare" in html:
-            raise SystemExit("BLOQUEO_CLOUDFLARE: PortalGames devolvió una página de protección, no el catálogo.")
+        html = fetch_browser(args.source) if args.browser else fetch_urllib(args.source)
         source = args.out / "html_descargado.html"
-        source.write_bytes(html)
-        print(f"Descarga HTTP: {status} | Content-Type: {content_type} | Bytes: {len(html)}")
+        source.write_bytes(html)  # se guarda siempre, para poder inspeccionar qué llegó
+        if is_challenge(html):
+            raise SystemExit("BLOQUEO_CLOUDFLARE: PortalGames devolvió una página de protección, no el catálogo.")
     else:
         source = Path(args.source)
         if not source.is_file():
