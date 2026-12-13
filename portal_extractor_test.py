@@ -7,7 +7,7 @@
 from __future__ import annotations
 import argparse, csv, json, re, urllib.request, urllib.error
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit, urlunsplit
 from bs4 import BeautifulSoup
 
 BASE_URL = "https://portalgames.com.ar/"
@@ -144,25 +144,66 @@ def fetch_browser(url: str, wait_seconds: int = 180) -> bytes:
     print(f"Descarga con Chrome real | Bytes: {len(html)}")
     return html
 
+def paginated_url(base_url: str, page_number: int) -> str:
+    parts = urlsplit(base_url)
+    path = parts.path.rstrip("/")
+    if page_number > 1:
+        path = f"{path}/page/{page_number}"
+    return urlunsplit((parts.scheme, parts.netloc, path + "/", parts.query, parts.fragment))
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("source", help="Ruta a un HTML local o URL de la categoría")
     parser.add_argument("--out", type=Path, default=Path("portal_ps3_anime_prueba"))
     parser.add_argument("--browser", action="store_true", help="Descargar con Chrome real (Playwright) en vez de urllib")
+    parser.add_argument("--max-pages", type=int, default=20, help="Máximo de páginas a recorrer para evitar bucles")
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
+
     if args.source.startswith(("http://", "https://")):
-        html = fetch_browser(args.source) if args.browser else fetch_urllib(args.source)
-        source = args.out / "html_descargado.html"
-        source.write_bytes(html)  # se guarda siempre, para poder inspeccionar qué llegó
-        if is_challenge(html):
-            raise SystemExit("BLOQUEO_CLOUDFLARE: PortalGames devolvió una página de protección, no el catálogo.")
+        products_by_url = {}
+        for page_number in range(1, args.max_pages + 1):
+            page_url = args.source if page_number == 1 else paginated_url(args.source, page_number)
+            html = fetch_browser(page_url) if args.browser else fetch_urllib(page_url)
+            source = args.out / f"html_pagina_{page_number}.html"
+            source.write_bytes(html)  # conservar cada respuesta para auditar la paginación
+
+            if is_challenge(html):
+                raise SystemExit(
+                    f"BLOQUEO_CLOUDFLARE: PortalGames devolvió una página de protección "
+                    f"al consultar la página {page_number}."
+                )
+
+            try:
+                page_products = parse_html(source)
+            except ValueError as exc:
+                if page_number == 1:
+                    raise
+                print(f"Fin de paginación en página {page_number}: {exc}")
+                break
+
+            new_count = 0
+            for product in page_products:
+                if product["url"] not in products_by_url:
+                    products_by_url[product["url"]] = product
+                    new_count += 1
+
+            print(
+                f"Página {page_number}: {len(page_products)} productos detectados, "
+                f"{new_count} nuevos."
+            )
+            if not page_products or new_count == 0:
+                print(f"Fin de paginación: no aparecieron productos nuevos en página {page_number}.")
+                break
+        products = list(products_by_url.values())
     else:
         source = Path(args.source)
         if not source.is_file():
             raise SystemExit(f"No se encontró el HTML de prueba: {source}")
         print(f"Fuente local: {source}")
-    products = parse_html(source)
+        products = parse_html(source)
+
     if not products:
         raise SystemExit("El extractor no encontró productos; se considera fallo de la prueba.")
     (args.out / "productos.json").write_text(json.dumps(products, ensure_ascii=False, indent=2), encoding="utf-8")
