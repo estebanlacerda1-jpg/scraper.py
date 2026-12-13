@@ -144,13 +144,28 @@ def fetch_browser(url: str, wait_seconds: int = 180) -> bytes:
     print(f"Descarga con Chrome real | Bytes: {len(html)}")
     return html
 
-def paginated_url(base_url: str, page_number: int) -> str:
-    parts = urlsplit(base_url)
-    path = parts.path.rstrip("/")
-    if page_number > 1:
-        path = f"{path}/page/{page_number}"
-    return urlunsplit((parts.scheme, parts.netloc, path + "/", parts.query, parts.fragment))
-
+def next_page_url(html: bytes, current_url: str) -> str | None:
+    """Obtiene el siguiente enlace real de WooCommerce; no inventa rutas /page/N/."""
+    soup = BeautifulSoup(html, "html.parser")
+    selectors = (
+        "a.next.page-numbers[href]",
+        ".woocommerce-pagination a.next[href]",
+        "a[rel='next'][href]",
+        "nav.woocommerce-pagination a.next[href]",
+    )
+    for selector in selectors:
+        link = soup.select_one(selector)
+        if link:
+            candidate = urljoin(current_url, link.get("href", "").strip())
+            if candidate and candidate != current_url:
+                return candidate
+    # Algunos temas solo publican rel=next en el <head>.
+    link = soup.find("link", rel=lambda value: value and "next" in value, href=True)
+    if link:
+        candidate = urljoin(current_url, link.get("href", "").strip())
+        if candidate and candidate != current_url:
+            return candidate
+    return None
 
 def main() -> None:
     parser = argparse.ArgumentParser()
@@ -163,11 +178,18 @@ def main() -> None:
 
     if args.source.startswith(("http://", "https://")):
         products_by_url = {}
+        page_url = args.source
+        visited_pages = set()
+
         for page_number in range(1, args.max_pages + 1):
-            page_url = args.source if page_number == 1 else paginated_url(args.source, page_number)
+            if page_url in visited_pages:
+                print(f"Fin de paginación: URL repetida en página {page_number}.")
+                break
+            visited_pages.add(page_url)
+
             html = fetch_browser(page_url) if args.browser else fetch_urllib(page_url)
-            source = args.out / f"html_pagina_{page_number}.html"
-            source.write_bytes(html)  # conservar cada respuesta para auditar la paginación
+            html_path = args.out / f"html_pagina_{page_number}.html"
+            html_path.write_bytes(html)  # conservar cada respuesta para auditar la paginación
 
             if is_challenge(html):
                 raise SystemExit(
@@ -175,14 +197,7 @@ def main() -> None:
                     f"al consultar la página {page_number}."
                 )
 
-            try:
-                page_products = parse_html(source)
-            except ValueError as exc:
-                if page_number == 1:
-                    raise
-                print(f"Fin de paginación en página {page_number}: {exc}")
-                break
-
+            page_products = parse_html(html_path)
             new_count = 0
             for product in page_products:
                 if product["url"] not in products_by_url:
@@ -193,9 +208,15 @@ def main() -> None:
                 f"Página {page_number}: {len(page_products)} productos detectados, "
                 f"{new_count} nuevos."
             )
-            if not page_products or new_count == 0:
-                print(f"Fin de paginación: no aparecieron productos nuevos en página {page_number}.")
+
+            next_url = next_page_url(html, page_url)
+            if not next_url:
+                print(f"Fin de paginación: página {page_number} sin enlace siguiente.")
                 break
+            page_url = next_url
+        else:
+            print(f"Aviso: se alcanzó el límite de {args.max_pages} páginas.")
+
         products = list(products_by_url.values())
     else:
         source = Path(args.source)
