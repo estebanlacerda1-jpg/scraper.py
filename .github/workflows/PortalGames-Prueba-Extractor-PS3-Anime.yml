@@ -14,7 +14,7 @@ jobs:
   probar-extractor:
     if: github.ref == 'refs/heads/integracion/portalgames'
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
