@@ -1,13 +1,19 @@
-name: PortalGames - Prueba extractor PS3 Anime en vivo
+name: PortalGames - Prueba extractor PS3 en vivo
 
 on:
   workflow_dispatch:
+    inputs:
+      category_url:
+        description: "URL de la categoría de PortalGames"
+        required: false
+        default: "https://portalgames.com.ar/product-category/juegos-ps3/deportes/"
+        type: string
 
 permissions:
   contents: read
 
 concurrency:
-  group: portalgames-extractor-ps3-anime-live
+  group: portalgames-extractor-ps3-live
   cancel-in-progress: false
 
 jobs:
@@ -35,14 +41,14 @@ jobs:
       - name: Ejecutar extractor (Chrome real + pantalla virtual)
         run: |
           xvfb-run -a --server-args="-screen 0 1366x768x24" \
-            python portal_extractor_test.py https://portalgames.com.ar/product-category/juegos-ps3/anime/ \
-            --browser --out resultados_portalgames_ps3_anime
+            python portal_extractor_test.py "${{ inputs.category_url }}" \
+            --browser --out resultados_portalgames_ps3
 
       - name: Subir CSV, JSON y HTML usado
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: portalgames-prueba-extractor-ps3-anime
+          name: portalgames-prueba-extractor-ps3
           path: resultados_portalgames_ps3_anime/
           if-no-files-found: warn
           retention-days: 14
