@@ -191,7 +191,12 @@ def extract_category(url: str, out_dir: Path, args, browser_page=None) -> tuple[
             break
         visited_pages.add(page_url)
 
-        html = fetch_browser(browser_page, page_url, args.wait_seconds) if args.browser else fetch_urllib(page_url)
+        try:
+            html = fetch_browser(browser_page, page_url, args.wait_seconds) if args.browser else fetch_urllib(page_url)
+        except Exception as exc:
+            status = f"ERROR_DESCARGA: {type(exc).__name__}: {exc}"
+            print(status)
+            break
         (out_dir / f"html_pagina_{page_number}.html").write_bytes(html)
 
         if is_challenge(html):
