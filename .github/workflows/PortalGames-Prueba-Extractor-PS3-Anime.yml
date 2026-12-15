@@ -1,26 +1,20 @@
-name: PortalGames - Prueba extractor PS3 en vivo
+name: PortalGames - Inventario de categorías
 
 on:
   workflow_dispatch:
-    inputs:
-      category_url:
-        description: "URL de la categoría de PortalGames"
-        required: false
-        default: "https://portalgames.com.ar/product-category/juegos-ps3/deportes/"
-        type: string
 
 permissions:
   contents: read
 
 concurrency:
-  group: portalgames-extractor-ps3-live
+  group: portalgames-extractor-lote
   cancel-in-progress: false
 
 jobs:
-  probar-extractor:
+  probar-categorias:
     if: github.ref == 'refs/heads/integracion/portalgames'
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 300
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
@@ -38,17 +32,17 @@ jobs:
           playwright install --with-deps chrome
           sudo apt-get install -y xvfb
 
-      - name: Ejecutar extractor (Chrome real + pantalla virtual)
+      - name: Ejecutar lote completo con Chrome persistente
         run: |
           xvfb-run -a --server-args="-screen 0 1366x768x24" \
-            python portal_extractor_test.py "${{ inputs.category_url }}" \
-            --browser --out resultados_portalgames_ps3
+            python portal_extractor_test.py --categories-file portal_categories.json \
+            --browser --wait-seconds 180 --max-pages 20 --out resultados_portalgames
 
-      - name: Subir CSV, JSON y HTML usado
+      - name: Subir CSV, JSON y HTML para auditoría
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: portalgames-prueba-extractor-ps3
-          path: resultados_portalgames_ps3/
+          name: portalgames-inventario-categorias
+          path: resultados_portalgames/
           if-no-files-found: warn
           retention-days: 14
