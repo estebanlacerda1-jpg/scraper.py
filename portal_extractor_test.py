@@ -176,60 +176,147 @@ def next_page_url(html: bytes, current_url: str) -> str | None:
             return candidate
     return None
 
+def extract_category(url: str, out_dir: Path, args, browser_page=None) -> tuple[list[dict[str, str]], str]:
+    """Extrae una categoría completa; devuelve productos y estado sin detener el lote."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    products_by_url = {}
+    page_url = url
+    visited_pages = set()
+    status = "OK"
+
+    for page_number in range(1, args.max_pages + 1):
+        if page_url in visited_pages:
+            status = "URL_REPETIDA"
+            print(f"Fin de paginación: URL repetida en página {page_number}.")
+            break
+        visited_pages.add(page_url)
+
+        html = fetch_browser(browser_page, page_url, args.wait_seconds) if args.browser else fetch_urllib(page_url)
+        (out_dir / f"html_pagina_{page_number}.html").write_bytes(html)
+
+        if is_challenge(html):
+            status = "BLOQUEO_CLOUDFLARE"
+            print(f"{status}: desafío detectado en página {page_number}; se continúa con la siguiente categoría.")
+            break
+
+        try:
+            page_products = parse_html(out_dir / f"html_pagina_{page_number}.html")
+        except Exception as exc:
+            status = f"ERROR_PARSE: {type(exc).__name__}: {exc}"
+            print(status)
+            break
+
+        new_count = 0
+        for product in page_products:
+            if product["url"] not in products_by_url:
+                products_by_url[product["url"]] = product
+                new_count += 1
+
+        print(f"Página {page_number}: {len(page_products)} productos detectados, {new_count} nuevos.")
+        next_url = next_page_url(html, page_url)
+        if not next_url:
+            print(f"Fin de paginación: página {page_number} sin enlace siguiente.")
+            break
+        page_url = next_url
+    else:
+        status = "LIMITE_PAGINAS"
+        print(f"Aviso: se alcanzó el límite de {args.max_pages} páginas.")
+
+    products = list(products_by_url.values())
+    if products:
+        (out_dir / "productos.json").write_text(
+            json.dumps(products, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+        with (out_dir / "productos.csv").open("w", newline="", encoding="utf-8-sig") as f:
+            writer = csv.DictWriter(f, fieldnames=list(products[0]))
+            writer.writeheader()
+            writer.writerows(products)
+    elif status == "OK":
+        status = "SIN_PRODUCTOS"
+    return products, status
+
+
+def save_batch_report(out_dir: Path, report: list[dict]) -> None:
+    (out_dir / "informe_categorias.json").write_text(
+        json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    with (out_dir / "informe_categorias.csv").open("w", newline="", encoding="utf-8-sig") as f:
+        fields = ["plataforma", "categoria", "url", "estado", "productos_unicos", "disponibles", "agotados", "sin_precio", "sin_imagen"]
+        writer = csv.DictWriter(f, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(report)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("source", help="Ruta a un HTML local o URL de la categoría")
-    parser.add_argument("--out", type=Path, default=Path("portal_ps3_anime_prueba"))
-    parser.add_argument("--browser", action="store_true", help="Descargar con Chrome real (Playwright) en vez de urllib")
-    parser.add_argument("--max-pages", type=int, default=20, help="Máximo de páginas a recorrer para evitar bucles")
+    parser.add_argument("source", nargs="?", help="Ruta a HTML local o URL de una categoría")
+    parser.add_argument("--categories-file", type=Path, help="JSON con categorías para prueba masiva")
+    parser.add_argument("--out", type=Path, default=Path("resultados_portalgames"))
+    parser.add_argument("--browser", action="store_true", help="Usar Chrome real (Playwright)")
+    parser.add_argument("--max-pages", type=int, default=20, help="Máximo de páginas por categoría")
+    parser.add_argument("--wait-seconds", type=int, default=180, help="Espera máxima del catálogo por página")
     args = parser.parse_args()
-    args.out.mkdir(parents=True, exist_ok=True)
 
-    if args.source.startswith(("http://", "https://")):
-        products_by_url = {}
-        page_url = args.source
-        visited_pages = set()
-
+    if args.categories_file:
+        categories = json.loads(args.categories_file.read_text(encoding="utf-8"))
+        if not isinstance(categories, list) or not categories:
+            raise SystemExit("El archivo de categorías debe contener una lista JSON no vacía.")
+        report = []
+        all_products = {}
         session = browser_session() if args.browser else nullcontext(None)
         with session as browser_page:
-            for page_number in range(1, args.max_pages + 1):
-                if page_url in visited_pages:
-                    print(f"Fin de paginación: URL repetida en página {page_number}.")
-                    break
-                visited_pages.add(page_url)
-    
-                html = fetch_browser(browser_page, page_url) if args.browser else fetch_urllib(page_url)
-                html_path = args.out / f"html_pagina_{page_number}.html"
-                html_path.write_bytes(html)  # conservar cada respuesta para auditar la paginación
-    
-                if is_challenge(html):
-                    raise SystemExit(
-                        f"BLOQUEO_CLOUDFLARE: PortalGames devolvió una página de protección "
-                        f"al consultar la página {page_number}."
-                    )
-    
-                page_products = parse_html(html_path)
-                new_count = 0
-                for product in page_products:
-                    if product["url"] not in products_by_url:
-                        products_by_url[product["url"]] = product
-                        new_count += 1
-    
-                print(
-                    f"Página {page_number}: {len(page_products)} productos detectados, "
-                    f"{new_count} nuevos."
+            for index, category in enumerate(categories, start=1):
+                name = category["categoria"]
+                platform = category["plataforma"]
+                url = category["url"]
+                slug = re.sub(r"[^a-z0-9]+", "-", f"{platform}-{name}".lower()).strip("-")
+                print(f"\n===== [{index}/{len(categories)}] {platform} | {name} =====")
+                products, status = extract_category(
+                    url, args.out / slug, args, browser_page
                 )
-    
-                next_url = next_page_url(html, page_url)
-                if not next_url:
-                    print(f"Fin de paginación: página {page_number} sin enlace siguiente.")
-                    break
-                page_url = next_url
-            else:
-                print(f"Aviso: se alcanzó el límite de {args.max_pages} páginas.")
-    
+                for product in products:
+                    all_products.setdefault(product["url"], product)
+                report.append({
+                    "plataforma": platform,
+                    "categoria": name,
+                    "url": url,
+                    "estado": status,
+                    "productos_unicos": len(products),
+                    "disponibles": sum(p["disponibilidad"] == "disponible" for p in products),
+                    "agotados": sum(p["disponibilidad"] == "agotado" for p in products),
+                    "sin_precio": sum(not p["precio_mostrado"] for p in products),
+                    "sin_imagen": sum(not p["imagen"] for p in products),
+                })
+                print(f"Resultado categoría: {status} | {len(products)} productos únicos")
 
-        products = list(products_by_url.values())
+        args.out.mkdir(parents=True, exist_ok=True)
+        save_batch_report(args.out, report)
+        merged = list(all_products.values())
+        if merged:
+            (args.out / "todos_los_productos.json").write_text(
+                json.dumps(merged, ensure_ascii=False, indent=2), encoding="utf-8"
+            )
+            with (args.out / "todos_los_productos.csv").open("w", newline="", encoding="utf-8-sig") as f:
+                writer = csv.DictWriter(f, fieldnames=list(merged[0]))
+                writer.writeheader()
+                writer.writerows(merged)
+        print("\n===== RESUMEN DEL LOTE =====")
+        print(f"Categorías procesadas: {len(report)}")
+        print(f"Categorías OK: {sum(x['estado'] == 'OK' for x in report)}")
+        print(f"Con bloqueo Cloudflare: {sum(x['estado'] == 'BLOQUEO_CLOUDFLARE' for x in report)}")
+        print(f"Sin productos: {sum(x['estado'] == 'SIN_PRODUCTOS' for x in report)}")
+        print(f"Productos únicos globales: {len(merged)}")
+        return
+
+    if not args.source:
+        parser.error("Indicá una URL/HTML o --categories-file.")
+    args.out.mkdir(parents=True, exist_ok=True)
+    if args.source.startswith(("http://", "https://")):
+        session = browser_session() if args.browser else nullcontext(None)
+        with session as browser_page:
+            products, status = extract_category(args.source, args.out, args, browser_page)
+        if not products:
+            raise SystemExit(f"El extractor no encontró productos. Estado: {status}")
     else:
         source = Path(args.source)
         if not source.is_file():
