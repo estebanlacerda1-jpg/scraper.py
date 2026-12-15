@@ -6,6 +6,7 @@
 """
 from __future__ import annotations
 import argparse, csv, json, re, urllib.request, urllib.error
+from contextlib import contextmanager, nullcontext
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urlunsplit
 from bs4 import BeautifulSoup
@@ -117,7 +118,9 @@ def fetch_urllib(url: str) -> bytes:
     except Exception as exc:
         raise SystemExit(f"ERROR_DESCARGA: {type(exc).__name__}: {exc}") from exc
 
-def fetch_browser(url: str, wait_seconds: int = 180) -> bytes:
+@contextmanager
+def browser_session():
+    """Mantiene un único Chrome, contexto y página durante toda la extracción."""
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         browser = p.chromium.launch(
@@ -132,16 +135,22 @@ def fetch_browser(url: str, wait_seconds: int = 180) -> bytes:
         )
         page = context.new_page()
         try:
-            page.goto(url, wait_until="domcontentloaded", timeout=45000)
-            # El primer status puede ser el del desafío; se espera a que aparezca el catálogo.
-            try:
-                page.wait_for_selector(".products .product-small", timeout=wait_seconds * 1000)
-            except Exception:
-                print("Aviso: no apareció el catálogo dentro del tiempo de espera.")
-            html = page.content().encode("utf-8")
+            yield page
         finally:
+            context.close()
             browser.close()
-    print(f"Descarga con Chrome real | Bytes: {len(html)}")
+
+def fetch_browser(page, url: str, wait_seconds: int = 180) -> bytes:
+    """Navega usando la página persistente, conservando cookies y sesión."""
+    page.goto(url, wait_until="domcontentloaded", timeout=45000)
+    # Espera el catálogo; si el sitio presenta un desafío, se conserva la respuesta
+    # para auditarla y el flujo principal informa el bloqueo sin intentar evadirlo.
+    try:
+        page.wait_for_selector(".products .product-small", timeout=wait_seconds * 1000)
+    except Exception:
+        print(f"Aviso: no apareció el catálogo en {wait_seconds} segundos para {url}.")
+    html = page.content().encode("utf-8")
+    print(f"Descarga con Chrome real | Bytes: {len(html)} | URL: {url}")
     return html
 
 def next_page_url(html: bytes, current_url: str) -> str | None:
@@ -181,41 +190,44 @@ def main() -> None:
         page_url = args.source
         visited_pages = set()
 
-        for page_number in range(1, args.max_pages + 1):
-            if page_url in visited_pages:
-                print(f"Fin de paginación: URL repetida en página {page_number}.")
-                break
-            visited_pages.add(page_url)
-
-            html = fetch_browser(page_url) if args.browser else fetch_urllib(page_url)
-            html_path = args.out / f"html_pagina_{page_number}.html"
-            html_path.write_bytes(html)  # conservar cada respuesta para auditar la paginación
-
-            if is_challenge(html):
-                raise SystemExit(
-                    f"BLOQUEO_CLOUDFLARE: PortalGames devolvió una página de protección "
-                    f"al consultar la página {page_number}."
+        session = browser_session() if args.browser else nullcontext(None)
+        with session as browser_page:
+            for page_number in range(1, args.max_pages + 1):
+                if page_url in visited_pages:
+                    print(f"Fin de paginación: URL repetida en página {page_number}.")
+                    break
+                visited_pages.add(page_url)
+    
+                html = fetch_browser(browser_page, page_url) if args.browser else fetch_urllib(page_url)
+                html_path = args.out / f"html_pagina_{page_number}.html"
+                html_path.write_bytes(html)  # conservar cada respuesta para auditar la paginación
+    
+                if is_challenge(html):
+                    raise SystemExit(
+                        f"BLOQUEO_CLOUDFLARE: PortalGames devolvió una página de protección "
+                        f"al consultar la página {page_number}."
+                    )
+    
+                page_products = parse_html(html_path)
+                new_count = 0
+                for product in page_products:
+                    if product["url"] not in products_by_url:
+                        products_by_url[product["url"]] = product
+                        new_count += 1
+    
+                print(
+                    f"Página {page_number}: {len(page_products)} productos detectados, "
+                    f"{new_count} nuevos."
                 )
-
-            page_products = parse_html(html_path)
-            new_count = 0
-            for product in page_products:
-                if product["url"] not in products_by_url:
-                    products_by_url[product["url"]] = product
-                    new_count += 1
-
-            print(
-                f"Página {page_number}: {len(page_products)} productos detectados, "
-                f"{new_count} nuevos."
-            )
-
-            next_url = next_page_url(html, page_url)
-            if not next_url:
-                print(f"Fin de paginación: página {page_number} sin enlace siguiente.")
-                break
-            page_url = next_url
-        else:
-            print(f"Aviso: se alcanzó el límite de {args.max_pages} páginas.")
+    
+                next_url = next_page_url(html, page_url)
+                if not next_url:
+                    print(f"Fin de paginación: página {page_number} sin enlace siguiente.")
+                    break
+                page_url = next_url
+            else:
+                print(f"Aviso: se alcanzó el límite de {args.max_pages} páginas.")
+    
 
         products = list(products_by_url.values())
     else:
