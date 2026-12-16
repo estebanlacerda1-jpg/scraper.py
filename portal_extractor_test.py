@@ -5,7 +5,7 @@
   usa Chrome real vía Playwright (en CI correr con xvfb-run).
 """
 from __future__ import annotations
-import argparse, csv, json, re, urllib.request, urllib.error
+import argparse, csv, json, re, time, urllib.request, urllib.error
 from contextlib import contextmanager, nullcontext
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urlunsplit
@@ -93,11 +93,28 @@ def parse_html(source: Path) -> list[dict[str, str]]:
     return products
 
 def is_challenge(html: bytes) -> bool:
-    # Solo es bloqueo si hay señales de desafío Y no hay catálogo.
-    # (Antes se buscaba "Cloudflare" a secas, que da falsos positivos.)
-    has_catalog = b"product-small" in html
-    has_challenge = b"Just a moment" in html or b"cf-chl-" in html or b"challenge-platform" in html and not has_catalog
-    return has_challenge and not has_catalog
+    """Detecta páginas de bloqueo/desafío, sin confundirlas con un catálogo."""
+    text = html.decode("utf-8", errors="ignore").lower()
+    has_catalog = "product-small" in text
+    signals = (
+        "access denied", "attention required", "just a moment",
+        "checking your browser", "verify you are human",
+        "cf-chl-", "challenge-platform", "cloudflare ray id",
+    )
+    return (not has_catalog) and any(signal in text for signal in signals)
+
+
+def save_category_products(out_dir: Path, products: list[dict[str, str]]) -> None:
+    """Guarda el avance después de cada página para no perder resultados parciales."""
+    if not products:
+        return
+    (out_dir / "productos.json").write_text(
+        json.dumps(products, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    with (out_dir / "productos.csv").open("w", newline="", encoding="utf-8-sig") as f:
+        writer = csv.DictWriter(f, fieldnames=list(products[0]))
+        writer.writeheader()
+        writer.writerows(products)
 
 def fetch_urllib(url: str) -> bytes:
     request = urllib.request.Request(url, headers={
@@ -140,7 +157,7 @@ def browser_session():
             context.close()
             browser.close()
 
-def fetch_browser(page, url: str, wait_seconds: int = 180) -> bytes:
+def fetch_browser(page, url: str, wait_seconds: int = 35) -> bytes:
     """Navega usando la página persistente, conservando cookies y sesión."""
     page.goto(url, wait_until="domcontentloaded", timeout=45000)
     # Espera el catálogo; si el sitio presenta un desafío, se conserva la respuesta
@@ -184,6 +201,7 @@ def extract_category(url: str, out_dir: Path, args, browser_page=None) -> tuple[
     visited_pages = set()
     status = "OK"
 
+    last_page = 0
     for page_number in range(1, args.max_pages + 1):
         if page_url in visited_pages:
             status = "URL_REPETIDA"
@@ -191,18 +209,34 @@ def extract_category(url: str, out_dir: Path, args, browser_page=None) -> tuple[
             break
         visited_pages.add(page_url)
 
-        try:
-            html = fetch_browser(browser_page, page_url, args.wait_seconds) if args.browser else fetch_urllib(page_url)
-        except Exception as exc:
-            status = f"ERROR_DESCARGA: {type(exc).__name__}: {exc}"
-            print(status)
+        html = b""
+        page_ok = False
+        for attempt in range(1, args.retries + 1):
+            try:
+                html = fetch_browser(browser_page, page_url, args.wait_seconds) if args.browser else fetch_urllib(page_url)
+                (out_dir / f"html_pagina_{page_number}_intento_{attempt}.html").write_bytes(html)
+                if is_challenge(html):
+                    print(f"Cloudflare/bloqueo detectado | página {page_number} | intento {attempt}/{args.retries}.")
+                    if attempt < args.retries:
+                        time.sleep(args.retry_delay * attempt)
+                        continue
+                    status = "BLOQUEO_CLOUDFLARE"
+                    break
+                page_ok = True
+                break
+            except Exception as exc:
+                print(f"Error de descarga | página {page_number} | intento {attempt}/{args.retries}: {type(exc).__name__}: {exc}")
+                if attempt < args.retries:
+                    time.sleep(args.retry_delay * attempt)
+                else:
+                    status = f"ERROR_DESCARGA: {type(exc).__name__}: {exc}"
+        if not page_ok:
+            if status == "OK":
+                status = "ERROR_DESCARGA"
+            print(f"{status}: se conserva lo recuperado y se pasa a la siguiente categoría.")
             break
-        (out_dir / f"html_pagina_{page_number}.html").write_bytes(html)
 
-        if is_challenge(html):
-            status = "BLOQUEO_CLOUDFLARE"
-            print(f"{status}: desafío detectado en página {page_number}; se continúa con la siguiente categoría.")
-            break
+        (out_dir / f"html_pagina_{page_number}.html").write_bytes(html)
 
         try:
             page_products = parse_html(out_dir / f"html_pagina_{page_number}.html")
@@ -217,7 +251,9 @@ def extract_category(url: str, out_dir: Path, args, browser_page=None) -> tuple[
                 products_by_url[product["url"]] = product
                 new_count += 1
 
+        last_page = page_number
         print(f"Página {page_number}: {len(page_products)} productos detectados, {new_count} nuevos.")
+        save_category_products(out_dir, list(products_by_url.values()))
         next_url = next_page_url(html, page_url)
         if not next_url:
             print(f"Fin de paginación: página {page_number} sin enlace siguiente.")
@@ -229,15 +265,10 @@ def extract_category(url: str, out_dir: Path, args, browser_page=None) -> tuple[
 
     products = list(products_by_url.values())
     if products:
-        (out_dir / "productos.json").write_text(
-            json.dumps(products, ensure_ascii=False, indent=2), encoding="utf-8"
-        )
-        with (out_dir / "productos.csv").open("w", newline="", encoding="utf-8-sig") as f:
-            writer = csv.DictWriter(f, fieldnames=list(products[0]))
-            writer.writeheader()
-            writer.writerows(products)
+        save_category_products(out_dir, products)
     elif status == "OK":
         status = "SIN_PRODUCTOS"
+    print(f"Última página procesada correctamente: {last_page}")
     return products, status
 
 
@@ -259,7 +290,9 @@ def main() -> None:
     parser.add_argument("--out", type=Path, default=Path("resultados_portalgames"))
     parser.add_argument("--browser", action="store_true", help="Usar Chrome real (Playwright)")
     parser.add_argument("--max-pages", type=int, default=20, help="Máximo de páginas por categoría")
-    parser.add_argument("--wait-seconds", type=int, default=180, help="Espera máxima del catálogo por página")
+    parser.add_argument("--wait-seconds", type=int, default=35, help="Espera máxima del catálogo por intento")
+    parser.add_argument("--retries", type=int, default=3, help="Intentos máximos por página")
+    parser.add_argument("--retry-delay", type=int, default=8, help="Pausa base entre reintentos, en segundos")
     args = parser.parse_args()
 
     if args.categories_file:
