@@ -35,14 +35,14 @@ jobs:
       - name: Ejecutar lote completo con Chrome persistente
         run: |
           xvfb-run -a --server-args="-screen 0 1366x768x24" \
-            python portal_extractor_test.py --categories-file portal_categories.json \
-            --browser --wait-seconds 180 --max-pages 20 --out resultados_portalgames
+            python portal_extractor_test.py --categories-file portal_categories_retry_test.json \
+            --browser --wait-seconds 35 --retries 3 --retry-delay 8 --max-pages 20 --out resultados_portalgames
 
       - name: Subir CSV, JSON y HTML para auditoría
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: portalgames-inventario-categorias
+          name: portalgames-reintentos-ps4
           path: resultados_portalgames/
           if-no-files-found: warn
           retention-days: 14
