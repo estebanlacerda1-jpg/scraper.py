@@ -63,7 +63,18 @@ def parse_html(source: Path) -> list[dict[str, str]]:
     currency = extract_currency(soup)
     container = soup.select_one(".products")
     if not container:
-        raise ValueError("No se encontró .products; el archivo no parece ser HTML de catálogo.")
+        page_text = clean_text(soup).lower()
+        empty_markers = (
+            "no se han encontrado productos",
+            "no se encontraron productos",
+            "no hay productos",
+            "no products were found",
+            "no products found",
+            "no products were found matching your selection",
+        )
+        if any(marker in page_text for marker in empty_markers):
+            return []
+        raise ValueError("No se encontró .products ni un mensaje explícito de catálogo vacío; HTML inesperado.")
     cards = container.select(":scope > .product-small")
     if not cards:
         cards = container.select(".product-small.col.product")
@@ -267,7 +278,8 @@ def extract_category(url: str, out_dir: Path, args, browser_page=None) -> tuple[
     if products:
         save_category_products(out_dir, products)
     elif status == "OK":
-        status = "SIN_PRODUCTOS"
+        status = "VACIA"
+        print("Categoría vacía: página válida sin productos.")
     print(f"Última página procesada correctamente: {last_page}")
     return products, status
 
