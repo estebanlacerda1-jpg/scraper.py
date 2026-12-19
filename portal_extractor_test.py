@@ -146,38 +146,55 @@ def fetch_urllib(url: str) -> bytes:
     except Exception as exc:
         raise SystemExit(f"ERROR_DESCARGA: {type(exc).__name__}: {exc}") from exc
 
+class BrowserSession:
+    """Chrome persistente con contexto renovable entre categorías y reintentos."""
+    def __init__(self, browser):
+        self.browser = browser
+        self.context = None
+        self.page = None
+        self.reset()
+
+    def reset(self):
+        # Cierra cookies/sesión anteriores y crea un contexto limpio.
+        if self.context:
+            self.context.close()
+        self.context = self.browser.new_context(
+            locale="es-AR",
+            timezone_id="America/Argentina/Buenos_Aires",
+            viewport={"width": 1366, "height": 768},
+        )
+        self.page = self.context.new_page()
+
+    def close(self):
+        if self.context:
+            self.context.close()
+
+
 @contextmanager
 def browser_session():
-    """Mantiene un único Chrome, contexto y página durante toda la extracción."""
+    """Mantiene Chrome abierto y renueva el contexto cuando hace falta."""
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         browser = p.chromium.launch(
             channel="chrome",
             headless=False,  # en CI correr con xvfb-run
-            args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+            args=["--no-sandbox"],
         )
-        context = browser.new_context(
-            locale="es-AR",
-            timezone_id="America/Argentina/Buenos_Aires",
-            viewport={"width": 1366, "height": 768},
-        )
-        page = context.new_page()
+        session = BrowserSession(browser)
         try:
-            yield page
+            yield session
         finally:
-            context.close()
+            session.close()
             browser.close()
 
-def fetch_browser(page, url: str, wait_seconds: int = 35) -> bytes:
-    """Navega usando la página persistente, conservando cookies y sesión."""
-    page.goto(url, wait_until="domcontentloaded", timeout=45000)
-    # Espera el catálogo; si el sitio presenta un desafío, se conserva la respuesta
-    # para auditarla y el flujo principal informa el bloqueo sin intentar evadirlo.
+def fetch_browser(session, url: str, wait_seconds: int = 35) -> bytes:
+    """Carga una página con Chrome; el contexto puede renovarse entre intentos."""
+    session.page.goto(url, wait_until="domcontentloaded", timeout=60000)
     try:
-        page.wait_for_selector(".products .product-small", timeout=wait_seconds * 1000)
+        session.page.wait_for_selector(".products .product-small", timeout=wait_seconds * 1000)
     except Exception:
         print(f"Aviso: no apareció el catálogo en {wait_seconds} segundos para {url}.")
-    html = page.content().encode("utf-8")
+    html = session.page.content().encode("utf-8")
     print(f"Descarga con Chrome real | Bytes: {len(html)} | URL: {url}")
     return html
 
@@ -229,7 +246,12 @@ def extract_category(url: str, out_dir: Path, args, browser_page=None) -> tuple[
                 if is_challenge(html):
                     print(f"Cloudflare/bloqueo detectado | página {page_number} | intento {attempt}/{args.retries}.")
                     if attempt < args.retries:
-                        time.sleep(args.retry_delay * attempt)
+                        # Renovar contexto y dar tiempo al servidor antes del siguiente intento.
+                        if args.browser and browser_page is not None:
+                            browser_page.reset()
+                        pause = args.retry_delay * attempt
+                        print(f"Renovando sesión y esperando {pause}s antes de reintentar.")
+                        time.sleep(pause)
                         continue
                     status = "BLOQUEO_CLOUDFLARE"
                     break
@@ -238,7 +260,9 @@ def extract_category(url: str, out_dir: Path, args, browser_page=None) -> tuple[
             except Exception as exc:
                 print(f"Error de descarga | página {page_number} | intento {attempt}/{args.retries}: {type(exc).__name__}: {exc}")
                 if attempt < args.retries:
-                    time.sleep(args.retry_delay * attempt)
+                    pause = args.retry_delay * attempt
+                    print(f"Esperando {pause}s antes del siguiente intento.")
+                    time.sleep(pause)
                 else:
                     status = f"ERROR_DESCARGA: {type(exc).__name__}: {exc}"
         if not page_ok:
@@ -321,6 +345,9 @@ def main() -> None:
                 url = category["url"]
                 slug = re.sub(r"[^a-z0-9]+", "-", f"{platform}-{name}".lower()).strip("-")
                 print(f"\n===== [{index}/{len(categories)}] {platform} | {name} =====")
+                # Cada categoría empieza con un contexto limpio para aislar sesiones.
+                if args.browser and browser_page is not None:
+                    browser_page.reset()
                 products, status = extract_category(
                     url, args.out / slug, args, browser_page
                 )
@@ -354,7 +381,9 @@ def main() -> None:
         print(f"Categorías procesadas: {len(report)}")
         print(f"Categorías OK: {sum(x['estado'] == 'OK' for x in report)}")
         print(f"Con bloqueo Cloudflare: {sum(x['estado'] == 'BLOQUEO_CLOUDFLARE' for x in report)}")
-        print(f"Sin productos: {sum(x['estado'] == 'SIN_PRODUCTOS' for x in report)}")
+        print(f"Categorías vacías: {sum(x['estado'] == 'VACIA' for x in report)}")
+        print(f"Sin productos (estado legado): {sum(x['estado'] == 'SIN_PRODUCTOS' for x in report)}")
+        print(f"Con errores de descarga/parseo: {sum(x['estado'].startswith(('ERROR_', 'URL_REPETIDA', 'LIMITE_')) for x in report)}")
         print(f"Productos únicos globales: {len(merged)}")
         return
 
