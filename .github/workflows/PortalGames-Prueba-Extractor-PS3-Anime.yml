@@ -32,11 +32,11 @@ jobs:
           playwright install --with-deps chrome
           sudo apt-get install -y xvfb
 
-      - name: Ejecutar lote completo con Chrome persistente
+      - name: Ejecutar inventario general con recuperación de sesión
         run: |
           xvfb-run -a --server-args="-screen 0 1366x768x24" \
             python portal_extractor_test.py --categories-file portal_categories.json \
-            --browser --wait-seconds 35 --retries 3 --retry-delay 8 --max-pages 20 --out resultados_portalgames
+            --browser --wait-seconds 35 --retries 3 --retry-delay 20 --max-pages 20 --out resultados_portalgames
 
       - name: Subir CSV, JSON y HTML para auditoría
         if: always()
