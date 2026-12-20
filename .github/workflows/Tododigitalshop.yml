@@ -1,19 +1,26 @@
-name: ABC Gaming - TodoDigital PS4 TEST
+name: ABC Gaming - TodoDigital PS4 aislado
 
 on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: tododigital-ps4-aislado
+  cancel-in-progress: false
 
 jobs:
   tododigital-ps4:
+    if: github.ref == 'refs/heads/prueba/tododigital-ps4'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
 
     steps:
-      - name: Descargar repositorio
+      - name: Descargar rama aislada
         uses: actions/checkout@v4
+        with:
+          ref: prueba/tododigital-ps4
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -22,41 +29,17 @@ jobs:
 
       - name: Instalar dependencias
         run: |
+          python -m pip install --upgrade pip
           pip install requests beautifulsoup4
 
-      - name: Ejecutar scraper TodoDigital PS4
-        run: |
-          python tododigital_ps4_test.py
+      - name: Ejecutar scraper PS4
+        run: python tododigital/ps4/tododigital_ps4.py
 
-      - name: Mostrar log
-        if: always()
-        run: |
-          echo "===== LOG TODO DIGITAL PS4 ====="
-          cat tododigital_ps4_test.log.txt || true
-
-      - name: Mostrar CSV
-        if: always()
-        run: |
-          echo "===== PRIMERAS FILAS DEL CSV ====="
-          head -20 tododigital_ps4_test.csv || true
-
-      - name: Subir resultados como artefactos
+      - name: Subir resultados
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: tododigital-ps4-test
-          path: |
-            tododigital_ps4_test.csv
-            tododigital_ps4_test.log.txt
-
-      - name: Guardar resultados en GitHub
-        if: success()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add tododigital_ps4_test.csv tododigital_ps4_test.log.txt
-
-          git diff --cached --quiet || git commit -m "Test TodoDigital PS4"
-
-          git push
+          name: tododigital-ps4-aislado
+          path: resultados_tododigital_ps4/
+          if-no-files-found: warn
+          retention-days: 14
