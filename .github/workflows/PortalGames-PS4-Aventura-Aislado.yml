@@ -1,0 +1,47 @@
+name: PortalGames - Prueba aislada PS4 Aventura
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: portalgames-ps4-aventura-aislado
+  cancel-in-progress: false
+
+jobs:
+  probar-ps4-aventura:
+    if: github.ref == 'refs/heads/prueba/portalgames-ps4-aventura'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Descargar repositorio de prueba
+        uses: actions/checkout@v4
+        with:
+          ref: prueba/portalgames-ps4-aventura
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip beautifulsoup4 playwright
+          playwright install --with-deps chrome
+          sudo apt-get install -y xvfb
+
+      - name: Ejecutar únicamente PS4 Aventura
+        run: |
+          xvfb-run -a --server-args="-screen 0 1366x768x24" \
+            python portalgames/ps4/aventura/portal_ps4_aventura.py
+
+      - name: Subir resultados y HTML para auditoría
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: portalgames-ps4-aventura-aislado
+          path: resultados_ps4_aventura/
+          if-no-files-found: warn
+          retention-days: 14
