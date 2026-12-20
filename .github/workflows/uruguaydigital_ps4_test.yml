@@ -1,20 +1,25 @@
-name: ABC Gaming - UruguayDigital PS4 TEST
+name: ABC Gaming - UruguayDigital PS4 aislado
 
 on:
   workflow_dispatch: {}
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: uruguaydigital-ps4-aislado
+  cancel-in-progress: false
 
 jobs:
   scrape:
+    if: github.ref == 'refs/heads/prueba/uruguaydigital-ps4'
     runs-on: ubuntu-latest
-    # PS4 tiene ~1070 productos y muchas páginas. Dejamos margen amplio.
-    timeout-minutes: 360
-
+    timeout-minutes: 90
     steps:
-      - name: Checkout
+      - name: Checkout rama aislada
         uses: actions/checkout@v4
+        with:
+          ref: prueba/uruguaydigital-ps4
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -26,45 +31,31 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests beautifulsoup4
 
-      - name: Ejecutar scraper UruguayDigital PS4
-        run: python uruguaydigital_ps4_test.py
+      - name: Ejecutar scraper PS4
+        run: python uruguaydigital/ps4/uruguaydigital_ps4.py
 
-      - name: Mostrar log
+      - name: Mostrar log y resumen
         if: always()
         run: |
           echo '===== LOG ====='
-          [ -f uruguaydigital_ps4_test.log.txt ] && cat uruguaydigital_ps4_test.log.txt || echo 'No se encontró el log.'
-
-      - name: Mostrar resumen CSV
-        if: always()
-        run: |
+          if [ -f resultados_uruguaydigital_ps4/uruguaydigital_ps4.log.txt ]; then
+            cat resultados_uruguaydigital_ps4/uruguaydigital_ps4.log.txt
+          else
+            echo 'No se encontró el log.'
+          fi
           echo '===== CSV ====='
-          if [ -f uruguaydigital_ps4_test.csv ]; then
-            wc -l uruguaydigital_ps4_test.csv
-            head -10 uruguaydigital_ps4_test.csv
+          if [ -f resultados_uruguaydigital_ps4/uruguaydigital_ps4.csv ]; then
+            wc -l resultados_uruguaydigital_ps4/uruguaydigital_ps4.csv
+            head -10 resultados_uruguaydigital_ps4/uruguaydigital_ps4.csv
           else
             echo 'No se encontró el CSV.'
           fi
 
-      - name: Subir resultados como artefactos
+      - name: Subir resultados
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: uruguaydigital-ps4-test
-          path: |
-            uruguaydigital_ps4_test.csv
-            uruguaydigital_ps4_test.log.txt
+          name: uruguaydigital-ps4-aislado
+          path: resultados_uruguaydigital_ps4/
           if-no-files-found: warn
-
-      - name: Commit y push de resultados
-        if: success()
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add uruguaydigital_ps4_test.csv uruguaydigital_ps4_test.log.txt
-          if git diff --cached --quiet; then
-            echo 'No hay cambios para commitear.'
-          else
-            git commit -m 'ABC Gaming: UruguayDigital PS4 test'
-            git push
-          fi
+          retention-days: 14
