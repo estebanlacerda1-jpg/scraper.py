@@ -44,7 +44,7 @@ def setup_logger():
 def parse_price(price_text):
     if not price_text:
         return None
-    cleaned = re.sub(r"[^0-9,.\\-]", "", price_text.replace("\\xa0", " "))
+    cleaned = re.sub(r"[^0-9,.-]", "", price_text.replace("\xa0", " "))
     if not cleaned:
         return None
     # WooCommerce normalmente presenta coma decimal o punto de miles.
