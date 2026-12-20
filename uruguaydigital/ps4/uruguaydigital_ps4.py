@@ -174,7 +174,21 @@ def main():
                 log.info("[PS4] HTTP %s en página posterior: fin de paginación", response.status_code)
             break
 
+        # Guardar el HTML original recibido para inspeccionar la estructura real del sitio.
+        html_path = f"{OUT_DIR}/uruguaydigital_ps4_pagina_{page_number}.html"
+        with open(html_path, "w", encoding="utf-8") as html_file:
+            html_file.write(response.text)
+        log.info("[PS4] HTML guardado para diagnóstico: %s | bytes=%s", html_path, len(response.content))
+        log.info("[PS4] URL final: %s | Content-Type: %s", response.url, response.headers.get("Content-Type", ""))
+
         soup, products, card_count = extract_products(response.text)
+        log.info("[PS4] Diagnóstico HTML | title=%r | .product-small=%s | li.product=%s | article=%s | .products=%s | body=%s",
+                 clean(soup.title.get_text(" ", strip=True)) if soup.title else "",
+                 len(soup.select(".product-small")),
+                 len(soup.select("li.product")),
+                 len(soup.select("article")),
+                 len(soup.select(".products")),
+                 len(soup.select("body")))
         successful_pages += 1
         if not products:
             log.error("[PS4] Página accesible pero sin productos extraíbles. Cards detectadas: %s", card_count)
