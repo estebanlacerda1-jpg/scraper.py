@@ -70,6 +70,9 @@ def parse_price(text):
             number = number.replace(",", "")
     elif "," in number:
         number = number.replace(",", ".")
+    elif "." in number:
+        # En esta tienda el punto separa miles: 1.247 UYU = 1247 UYU.
+        number = number.replace(".", "")
     try:
         normalized = f"{float(number):.2f}"
     except (ValueError, TypeError):
@@ -96,7 +99,8 @@ def fetch(session, url):
 def extract_products(html):
     soup = BeautifulSoup(html, "html.parser")
     products = []
-    cards = soup.select(".product-small")
+    # Solo tarjetas principales; cada una contiene un .product-small.box interno.
+    cards = soup.select(".products > .product-small.product")
     for card in cards:
         anchor = card.select_one(
             ".woocommerce-loop-product__title a, "
@@ -116,9 +120,18 @@ def extract_products(html):
             name = clean(title.get_text(" ", strip=True)) if title else ""
             url = absolute_url(anchor.get("href")) if anchor else ""
 
-        price_node = card.select_one(".woocommerce-Price-amount, .price .amount, .price")
+        price_node = card.select_one(".price")
+        if price_node:
+            # El importe vigente está fuera de <del>; allí queda el precio anterior.
+            current_amount = price_node.select_one(":scope > .woocommerce-Price-amount")
+            if current_amount is None:
+                current_amount = price_node.select_one("ins .woocommerce-Price-amount")
+            if current_amount is None:
+                current_amount = price_node.select_one(".woocommerce-Price-amount")
+        else:
+            current_amount = None
         price_value, currency, raw_price = parse_price(
-            price_node.get_text(" ", strip=True) if price_node else ""
+            current_amount.get_text(" ", strip=True) if current_amount else ""
         )
         if name and url:
             products.append({
@@ -184,7 +197,7 @@ def main():
         soup, products, card_count = extract_products(response.text)
         log.info("[PS4] Diagnóstico HTML | title=%r | .product-small=%s | li.product=%s | article=%s | .products=%s | body=%s",
                  clean(soup.title.get_text(" ", strip=True)) if soup.title else "",
-                 len(soup.select(".product-small")),
+                 len(soup.select(".products > .product-small.product")),
                  len(soup.select("li.product")),
                  len(soup.select("article")),
                  len(soup.select(".products")),
