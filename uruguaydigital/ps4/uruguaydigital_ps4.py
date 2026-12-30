@@ -27,8 +27,6 @@ CATEGORIES = [
     ("Nintendo", "/product-category/juegos-nintendo/"),
     ("Gift Cards", "/product-category/gift-cards/"),
     ("PlayStation Plus", "/product-category/gift-cards/psn-plus-usa/"),
-    ("Xbox Game Pass", "/product-category/xbox-game-pass/"),
-    ("Robux", "/product-category/robux/"),
 ]
 
 HEADERS = {
