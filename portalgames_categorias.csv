@@ -1,0 +1,7 @@
+﻿platform,category,url,http_status,pages,products_found,status
+PS3,Anime,https://portalgames.com.ar/product-category/juegos-ps3/anime/,200,1,0,OK
+PS3,Aventura,https://portalgames.com.ar/product-category/juegos-ps3/aventura/,200,7,0,OK
+PS3,Baile,https://portalgames.com.ar/product-category/juegos-ps3/baile/,200,1,0,OK
+PS3,Carreras,https://portalgames.com.ar/product-category/juegos-ps3/carreras/,429,0,0,HTTP_429_SIN_PRODUCTOS
+PS3,Combos,https://portalgames.com.ar/product-category/juegos-ps3/combos/,429,0,0,HTTP_429_SIN_PRODUCTOS
+PS3,Deportes,https://portalgames.com.ar/product-category/juegos-ps3/deportes/,429,0,0,HTTP_429_SIN_PRODUCTOS

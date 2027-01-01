@@ -1,18 +1,77 @@
-[2026-12-09 21:20:56] PORTALGAMES - CUARENTENA | SCRAPER COMPLETO
-[2026-12-09 21:20:56] Categorías configuradas: 46 (PS3=18, PS4=19, PS5=8, Switch=1)
-[2026-12-09 21:20:56] Headless=False | Chrome real=True | límite páginas/categoría=100
-[2026-12-09 21:21:00] ========================================================================
-[2026-12-09 21:21:00] INICIO PS3 | Anime | https://portalgames.com.ar/product-category/juegos-ps3/anime/
-[2026-12-09 21:21:00] HTTP 403 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/anime/
-[2026-12-09 21:21:06] Cloudflare/desafío detectado. Esperando hasta 20s.
-[2026-12-09 21:21:26] El desafío sigue presente al terminar la espera.
-[2026-12-09 21:21:47] HTTP 200 | intento 2/2 | https://portalgames.com.ar/product-category/juegos-ps3/anime/
-[2026-12-09 21:21:50] Página 1: 0 productos; acumulado único categoría: 0
-[2026-12-09 21:21:50] No se encontró enlace de página siguiente; fin de categoría.
-[2026-12-09 21:21:50] FIN PS3 | Anime | páginas=1 | únicos=0 | estado=OK
-[2026-12-09 21:21:50] Espera entre categorías: 6s
-[2026-12-09 21:21:56] ========================================================================
-[2026-12-09 21:21:56] INICIO PS3 | Aventura | https://portalgames.com.ar/product-category/juegos-ps3/aventura/
-[2026-12-09 21:21:56] HTTP 403 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/aventura/
-[2026-12-09 21:21:58] Cloudflare/desafío detectado. Esperando hasta 20s.
-[2026-12-09 21:22:18] El desafío sigue presente al terminar la espera.
+[2027-01-01 02:01:08] PORTALGAMES - CUARENTENA | SCRAPER COMPLETO
+[2027-01-01 02:01:08] Categorías configuradas: 46 (PS3=18, PS4=19, PS5=8, Switch=1)
+[2027-01-01 02:01:08] Headless=False | Chrome real=True | límite páginas/categoría=100
+[2027-01-01 02:01:09] ========================================================================
+[2027-01-01 02:01:09] INICIO PS3 | Anime | https://portalgames.com.ar/product-category/juegos-ps3/anime/
+[2027-01-01 02:01:10] HTTP 403 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/anime/
+[2027-01-01 02:01:13] Cloudflare/desafío detectado. Esperando hasta 20s.
+[2027-01-01 02:01:33] El desafío sigue presente al terminar la espera.
+[2027-01-01 02:01:51] HTTP 200 | intento 2/2 | https://portalgames.com.ar/product-category/juegos-ps3/anime/
+[2027-01-01 02:01:53] Página 1: 0 productos; acumulado único categoría: 0
+[2027-01-01 02:01:53] No se encontró enlace de página siguiente; fin de categoría.
+[2027-01-01 02:01:53] FIN PS3 | Anime | páginas=1 | únicos=0 | estado=OK
+[2027-01-01 02:01:53] Espera entre categorías: 5s
+[2027-01-01 02:01:58] ========================================================================
+[2027-01-01 02:01:58] INICIO PS3 | Aventura | https://portalgames.com.ar/product-category/juegos-ps3/aventura/
+[2027-01-01 02:01:59] HTTP 200 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/aventura/
+[2027-01-01 02:02:02] Página 1: 0 productos; acumulado único categoría: 0
+[2027-01-01 02:02:08] HTTP 200 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/aventura/page/2/
+[2027-01-01 02:02:10] Página 2: 0 productos; acumulado único categoría: 0
+[2027-01-01 02:02:15] HTTP 200 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/aventura/page/3/
+[2027-01-01 02:02:17] Página 3: 0 productos; acumulado único categoría: 0
+[2027-01-01 02:02:21] HTTP 200 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/aventura/page/4/
+[2027-01-01 02:02:23] Página 4: 0 productos; acumulado único categoría: 0
+[2027-01-01 02:02:29] HTTP 200 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/aventura/page/5/
+[2027-01-01 02:02:31] Página 5: 0 productos; acumulado único categoría: 0
+[2027-01-01 02:02:36] HTTP 200 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/aventura/page/6/
+[2027-01-01 02:02:40] Página 6: 0 productos; acumulado único categoría: 0
+[2027-01-01 02:02:44] HTTP 200 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/aventura/page/7/
+[2027-01-01 02:02:47] Página 7: 0 productos; acumulado único categoría: 0
+[2027-01-01 02:02:47] No se encontró enlace de página siguiente; fin de categoría.
+[2027-01-01 02:02:47] FIN PS3 | Aventura | páginas=7 | únicos=0 | estado=OK
+[2027-01-01 02:02:47] Espera entre categorías: 7s
+[2027-01-01 02:02:54] ========================================================================
+[2027-01-01 02:02:54] INICIO PS3 | Baile | https://portalgames.com.ar/product-category/juegos-ps3/baile/
+[2027-01-01 02:02:55] HTTP 200 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/baile/
+[2027-01-01 02:02:57] Página 1: 0 productos; acumulado único categoría: 0
+[2027-01-01 02:02:57] No se encontró enlace de página siguiente; fin de categoría.
+[2027-01-01 02:02:57] FIN PS3 | Baile | páginas=1 | únicos=0 | estado=OK
+[2027-01-01 02:02:57] Espera entre categorías: 7s
+[2027-01-01 02:03:04] ========================================================================
+[2027-01-01 02:03:04] INICIO PS3 | Carreras | https://portalgames.com.ar/product-category/juegos-ps3/carreras/
+[2027-01-01 02:03:04] HTTP 429 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/carreras/
+[2027-01-01 02:03:07] HTTP 429 sin tarjetas de producto; respuesta bloqueada o incompleta.
+[2027-01-01 02:03:21] HTTP 429 | intento 2/2 | https://portalgames.com.ar/product-category/juegos-ps3/carreras/
+[2027-01-01 02:03:24] HTTP 429 sin tarjetas de producto; respuesta bloqueada o incompleta.
+[2027-01-01 02:03:24] Categoría interrumpida en página 1: HTTP_429_SIN_PRODUCTOS
+[2027-01-01 02:03:24] FIN PS3 | Carreras | páginas=0 | únicos=0 | estado=HTTP_429_SIN_PRODUCTOS
+[2027-01-01 02:03:24] Espera entre categorías: 9s
+[2027-01-01 02:03:33] ========================================================================
+[2027-01-01 02:03:33] INICIO PS3 | Combos | https://portalgames.com.ar/product-category/juegos-ps3/combos/
+[2027-01-01 02:03:33] HTTP 429 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/combos/
+[2027-01-01 02:03:36] HTTP 429 sin tarjetas de producto; respuesta bloqueada o incompleta.
+[2027-01-01 02:03:56] HTTP 429 | intento 2/2 | https://portalgames.com.ar/product-category/juegos-ps3/combos/
+[2027-01-01 02:03:58] HTTP 429 sin tarjetas de producto; respuesta bloqueada o incompleta.
+[2027-01-01 02:03:58] Categoría interrumpida en página 1: HTTP_429_SIN_PRODUCTOS
+[2027-01-01 02:03:58] FIN PS3 | Combos | páginas=0 | únicos=0 | estado=HTTP_429_SIN_PRODUCTOS
+[2027-01-01 02:03:58] Espera entre categorías: 5s
+[2027-01-01 02:04:03] ========================================================================
+[2027-01-01 02:04:03] INICIO PS3 | Deportes | https://portalgames.com.ar/product-category/juegos-ps3/deportes/
+[2027-01-01 02:04:03] HTTP 429 | intento 1/2 | https://portalgames.com.ar/product-category/juegos-ps3/deportes/
+[2027-01-01 02:04:06] HTTP 429 sin tarjetas de producto; respuesta bloqueada o incompleta.
+[2027-01-01 02:04:18] HTTP 429 | intento 2/2 | https://portalgames.com.ar/product-category/juegos-ps3/deportes/
+[2027-01-01 02:04:20] HTTP 429 sin tarjetas de producto; respuesta bloqueada o incompleta.
+[2027-01-01 02:04:20] Categoría interrumpida en página 1: HTTP_429_SIN_PRODUCTOS
+[2027-01-01 02:04:20] FIN PS3 | Deportes | páginas=0 | únicos=0 | estado=HTTP_429_SIN_PRODUCTOS
+[2027-01-01 02:04:20] 3 categorías seguidas bloqueadas por Cloudflare/HTTP; se aborta y se guarda lo parcial.
+[2027-01-01 02:04:20] ========================================================================
+[2027-01-01 02:04:20] RESUMEN FINAL POR PLATAFORMA
+[2027-01-01 02:04:20] PS3: 0 productos por categoría; 6 categorías
+[2027-01-01 02:04:20] PS4: 0 productos por categoría; 0 categorías
+[2027-01-01 02:04:20] PS5: 0 productos por categoría; 0 categorías
+[2027-01-01 02:04:20] Switch: 0 productos por categoría; 0 categorías
+[2027-01-01 02:04:20] Categorías completadas: 3/46
+[2027-01-01 02:04:20] Productos únicos globales por URL: 0
+[2027-01-01 02:04:20] CSV categorías: /home/runner/work/scraper.py/scraper.py/portalgames_categorias.csv
+[2027-01-01 02:04:20] CSV productos: /home/runner/work/scraper.py/scraper.py/portalgames_productos.csv
+[2027-01-01 02:04:20] LOG: /home/runner/work/scraper.py/scraper.py/portalgames_definitivo.log.txt
