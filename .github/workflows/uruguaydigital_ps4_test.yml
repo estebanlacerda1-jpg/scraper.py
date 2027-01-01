@@ -1,4 +1,4 @@
-name: ABC Gaming - UruguayDigital mult categoría (prueba)
+name: ABC Gaming - UruguayDigital multicategoría
 
 on:
   workflow_dispatch: {}
@@ -7,19 +7,19 @@ permissions:
   contents: read
 
 concurrency:
-  group: uruguaydigital-multicategoria-prueba
+  group: uruguaydigital-multicategoria
   cancel-in-progress: false
 
 jobs:
   scrape:
-    if: github.ref == 'refs/heads/prueba/uruguaydigital-ps4'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
-      - name: Checkout rama aislada
+      - name: Checkout Main
         uses: actions/checkout@v4
         with:
-          ref: prueba/uruguaydigital-ps4
+          ref: main
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -31,7 +31,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests beautifulsoup4
 
-      - name: Ejecutar scraper mult categoría
+      - name: Ejecutar scraper multicategoría
         run: python uruguaydigital/ps4/uruguaydigital_ps4.py
 
       - name: Mostrar resumen
@@ -55,7 +55,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: uruguaydigital-multicategoria-prueba
+          name: uruguaydigital-multicategoria
           path: resultados_uruguaydigital/
           if-no-files-found: warn
           retention-days: 14
