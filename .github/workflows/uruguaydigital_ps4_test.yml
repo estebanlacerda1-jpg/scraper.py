@@ -1,4 +1,4 @@
-name: ABC Gaming - UruguayDigital PS4 aislado
+name: ABC Gaming - UruguayDigital multicategoría
 
 on:
   workflow_dispatch: {}
@@ -7,19 +7,19 @@ permissions:
   contents: read
 
 concurrency:
-  group: uruguaydigital-ps4-aislado
+  group: uruguaydigital-multicategoria
   cancel-in-progress: false
 
 jobs:
   scrape:
-    if: github.ref == 'refs/heads/prueba/uruguaydigital-ps4'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
-      - name: Checkout rama aislada
+      - name: Checkout Main
         uses: actions/checkout@v4
         with:
-          ref: prueba/uruguaydigital-ps4
+          ref: main
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -31,22 +31,22 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests beautifulsoup4
 
-      - name: Ejecutar scraper PS4
+      - name: Ejecutar scraper multicategoría
         run: python uruguaydigital/ps4/uruguaydigital_ps4.py
 
-      - name: Mostrar log y resumen
+      - name: Mostrar resumen
         if: always()
         run: |
           echo '===== LOG ====='
-          if [ -f resultados_uruguaydigital_ps4/uruguaydigital_ps4.log.txt ]; then
-            cat resultados_uruguaydigital_ps4/uruguaydigital_ps4.log.txt
+          if [ -f resultados_uruguaydigital/uruguaydigital.log.txt ]; then
+            cat resultados_uruguaydigital/uruguaydigital.log.txt
           else
             echo 'No se encontró el log.'
           fi
           echo '===== CSV ====='
-          if [ -f resultados_uruguaydigital_ps4/uruguaydigital_ps4.csv ]; then
-            wc -l resultados_uruguaydigital_ps4/uruguaydigital_ps4.csv
-            head -10 resultados_uruguaydigital_ps4/uruguaydigital_ps4.csv
+          if [ -f resultados_uruguaydigital/uruguaydigital.csv ]; then
+            wc -l resultados_uruguaydigital/uruguaydigital.csv
+            head -10 resultados_uruguaydigital/uruguaydigital.csv
           else
             echo 'No se encontró el CSV.'
           fi
@@ -55,7 +55,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: uruguaydigital-ps4-aislado
-          path: resultados_uruguaydigital_ps4/
+          name: uruguaydigital-multicategoria
+          path: resultados_uruguaydigital/
           if-no-files-found: warn
           retention-days: 14
